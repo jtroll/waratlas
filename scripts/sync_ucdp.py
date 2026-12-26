@@ -121,14 +121,40 @@ UCDP_MAP = {
 }
 
 
+ALLOWED_HOSTS = {"ucdp.uu.se"}
+MAX_DOWNLOAD_BYTES = 50 * 1024 * 1024   # 50 MB per HTTP download
+MAX_UNZIPPED_BYTES = 100 * 1024 * 1024  # 100 MB zip-bomb cap
+MAX_SANE_CASUALTIES = 50_000_000        # sanity ceiling against poisoned rows
+
+
+def _assert_allowed_url(url: str) -> None:
+    from urllib.parse import urlparse
+    parsed = urlparse(url)
+    if parsed.scheme != "https" or parsed.hostname not in ALLOWED_HOSTS:
+        raise ValueError(f"Refusing untrusted UCDP URL: {url!r}")
+
+
 def fetch_bytes(url: str, retries: int = 3) -> bytes:
     import time
+    _assert_allowed_url(url)
     last_err = None
     for attempt in range(retries):
         try:
             req = urllib.request.Request(url, headers=UA)
             with urllib.request.urlopen(req, timeout=30) as resp:
-                return resp.read()
+                # Re-verify after any HTTP redirect to block cross-host SSRF.
+                _assert_allowed_url(resp.geturl())
+                chunks = []
+                total = 0
+                while True:
+                    chunk = resp.read(65536)
+                    if not chunk:
+                        break
+                    total += len(chunk)
+                    if total > MAX_DOWNLOAD_BYTES:
+                        raise ValueError(f"Download exceeded {MAX_DOWNLOAD_BYTES} bytes: {url}")
+                    chunks.append(chunk)
+                return b"".join(chunks)
         except Exception as err:
             last_err = err
             if attempt < retries - 1:
@@ -139,7 +165,7 @@ def fetch_bytes(url: str, retries: int = 3) -> bytes:
 def discover_ucdp_urls():
     html = fetch_bytes(DOWNLOADS_URL).decode("utf-8", "ignore")
     brd_matches = sorted(
-        set(re.findall(r'https?://ucdp\.uu\.se/downloads/brd/ucdp-brd-conf-(\d+)-csv\.zip', html, re.I)),
+        set(re.findall(r'https://ucdp\.uu\.se/downloads/brd/ucdp-brd-conf-(\d+)-csv\.zip', html, re.I)),
         key=lambda v: int(v),
     )
     if not brd_matches:
@@ -149,11 +175,13 @@ def discover_ucdp_urls():
     brd_ver = f"{latest_ver_raw[:-1]}.{latest_ver_raw[-1]}" if len(latest_ver_raw) >= 2 else latest_ver_raw
 
     cand_urls = sorted(
-        set(re.findall(r'https?://ucdp\.uu\.se/downloads/candidateged/GEDEvent_v[^\s"\'<>]+\.csv', html, re.I))
+        set(re.findall(r'https://ucdp\.uu\.se/downloads/candidateged/GEDEvent_v[A-Za-z0-9_.-]+\.csv', html, re.I))
     )
     # Keep only the latest major version's candidate files (e.g. v26_*)
     major = latest_ver_raw[:-1]
     cand_urls = [u for u in cand_urls if f"_v{major}_" in u]
+    for u in cand_urls:
+        _assert_allowed_url(u)
     return brd_ver, brd_url, cand_urls
 
 
@@ -188,7 +216,12 @@ def main():
     # 1. Load BRD yearly totals: (cid, year) -> (low, best, high)
     zbytes = fetch_bytes(brd_url)
     zf = zipfile.ZipFile(io.BytesIO(zbytes))
-    csv_name = [n for n in zf.namelist() if n.endswith(".csv")][0]
+    csv_infos = [info for info in zf.infolist() if info.filename.endswith(".csv")]
+    if not csv_infos:
+        raise RuntimeError("UCDP BRD zip contained no CSV file")
+    if csv_infos[0].file_size > MAX_UNZIPPED_BYTES:
+        raise ValueError(f"UCDP BRD CSV exceeds {MAX_UNZIPPED_BYTES} bytes (zip-bomb guard)")
+    csv_name = csv_infos[0].filename
     brd_by_cid_year = defaultdict(lambda: [0, 0, 0])
     brd_max_year = 0
     for r in csv.DictReader(io.TextIOWrapper(zf.open(csv_name), encoding="utf-8-sig")):
@@ -200,6 +233,8 @@ def main():
         lo = int(float(r.get("bd_low") or 0))
         be = int(float(r.get("bd_best") or 0))
         hi = int(float(r.get("bd_high") or 0))
+        if lo < 0 or be < 0 or hi < 0 or hi > MAX_SANE_CASUALTIES:
+            raise ValueError(f"Suspicious UCDP BRD casualty row for cid={cid} year={yr}: {lo}/{be}/{hi}")
         lo = min(lo, be)
         hi = max(hi, be)
         slot = brd_by_cid_year[(cid, yr)]

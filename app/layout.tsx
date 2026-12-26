@@ -5,6 +5,7 @@ import { SpeedInsights } from '@vercel/speed-insights/next';
 import './globals.css';
 import stats from '@/lib/generated/stats.json';
 import { getSiteUrl } from '@/lib/site-url';
+import { safeJsonLd } from '@/lib/security';
 
 /**
  * Editorial type families per redesign handoff.
@@ -109,7 +110,7 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
+            __html: safeJsonLd({
               '@context': 'https://schema.org',
               '@graph': [
                 {

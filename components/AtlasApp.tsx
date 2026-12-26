@@ -42,6 +42,7 @@ import SkipLink from '@/components/SkipLink';
 import YearLedger from '@/components/YearLedger';
 import CommandPalette from '@/components/CommandPalette';
 import { empireFamilyIds, formatCasualties, formatYear } from '@/lib/format';
+import { safeRecordGet } from '@/lib/security';
 const MAX_YEAR = new Date().getFullYear();
 
 // Components we don't own but render with stable props — memoised here so
@@ -82,8 +83,8 @@ function empireFlyPadding(): { top: number; bottom: number; left: number; right:
 function resolveConflictId(id: string): string {
   let cur = id;
   for (let i = 0; i < 8; i++) {
-    const next = ID_REDIRECTS[cur];
-    if (!next || next === cur) break;
+    const next = safeRecordGet(ID_REDIRECTS, cur);
+    if (typeof next !== 'string' || !next || next === cur) break;
     cur = next;
   }
   return cur;
@@ -1445,11 +1446,16 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
           />
 
           {/* Embed pop-out chip — lets iframe readers jump straight to the
-              full atlas preserving the current hash state. */}
+              full atlas preserving the current sanitized hash state. */}
           {embed && !previousSelection && (
             <div data-avoid="wrap" style={{ display: 'contents' }}>
               <a
-                href={`/${typeof window !== 'undefined' ? window.location.hash : ''}`}
+                href={`/${buildHash(
+                  renderYear,
+                  selectedConflict?.id ?? null,
+                  selectedConflict ? null : selectedEmpire?.id ?? null,
+                  { exhibitId: exhibitForHash, camera: cameraRef.current },
+                )}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-ui inline-flex absolute top-[62px] left-6 z-20 items-center gap-1.5 h-8 px-3 hover:text-wars-text transition-colors"

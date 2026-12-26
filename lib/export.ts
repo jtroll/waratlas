@@ -76,12 +76,13 @@ function csvEscape(s: string | undefined | null): string {
   return str;
 }
 
-/** Text cells starting with = + - @ get a leading quote so spreadsheet apps
- *  don't evaluate them as formulas (CSV injection). Numbers pass through. */
+/** Text cells starting with = + - @ | \t \r (or leading whitespace before a
+ *  formula trigger) get a leading quote so spreadsheet apps don't evaluate
+ *  them as formulas (OWASP CSV injection defense). Numbers pass through. */
 function csvCell(v: string | number | null | undefined): string {
   if (v === null || v === undefined) return '';
   if (typeof v === 'number') return csvEscape(String(v));
-  const guarded = /^[=+\-@]/.test(v) ? `'${v}` : v;
+  const guarded = /^[\t\r]|^\s*[=+\-@|]/.test(v) ? `'${v}` : v;
   return csvEscape(guarded);
 }
 

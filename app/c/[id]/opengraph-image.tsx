@@ -2,11 +2,19 @@ import { ImageResponse } from 'next/og';
 import { findConflict, resolveConflictId } from '@/lib/server/conflict-index';
 import { formatCasualties, formatYearRange, importanceLabel } from '@/lib/format';
 import { formatWorldPopShare } from '@/lib/population';
+import { isValidSlug } from '@/lib/security';
 
 export const runtime = 'nodejs';
 export const alt = 'War Atlas — Conflict Card';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
+
+const OG_CACHE_HEADERS = {
+  'Cache-Control': 'public, max-age=86400, s-maxage=31536000, stale-while-revalidate=604800',
+};
+const NOT_FOUND_HEADERS = {
+  'Cache-Control': 'public, max-age=3600, s-maxage=3600',
+};
 
 /** Simple equirectangular projection into a 320×160 locator box. */
 function projectPoint(lon: number, lat: number, w: number, h: number): { x: number; y: number } {
@@ -18,37 +26,37 @@ function projectPoint(lon: number, lat: number, w: number, h: number): { x: numb
   };
 }
 
-export default function ConflictOgImage({ params }: { params: { id: string } }) {
-  const conflict = findConflict(resolveConflictId(params.id));
+export default async function ConflictOgImage({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params;
+  if (!isValidSlug(id)) {
+    return new Response('Not found', { status: 404, headers: NOT_FOUND_HEADERS });
+  }
+  const conflict = findConflict(resolveConflictId(id));
+  if (!conflict) {
+    return new Response('Not found', { status: 404, headers: NOT_FOUND_HEADERS });
+  }
 
-  const title = conflict?.name ?? 'War Atlas';
-  const span = conflict ? formatYearRange(conflict.startYear, conflict.endYear) : '3100 BCE – Present';
-  const importance = conflict ? importanceLabel(conflict.importance).toUpperCase() : 'ARCHIVE';
+  const title = conflict.name;
+  const span = formatYearRange(conflict.startYear, conflict.endYear);
+  const importance = importanceLabel(conflict.importance).toUpperCase();
   const summary =
-    conflict?.hook ??
-    conflict?.description ??
+    conflict.hook ??
+    conflict.description ??
     'An interactive cartography of thousands of named wars across 5,000 years of human history.';
   const trimmedSummary = summary.length > 165 ? `${summary.slice(0, 162)}…` : summary;
 
-  const hasRange = !!conflict?.casualtyRange && conflict.casualtyRange.high > conflict.casualtyRange.low;
-  const casualtyText = !conflict
-    ? null
-    : hasRange
-      ? `${formatCasualties(conflict.casualtyRange!.low)} – ${formatCasualties(conflict.casualtyRange!.high)} dead`
-      : conflict.casualties != null
-        ? `${formatCasualties(conflict.casualties)} est. dead`
-        : 'Casualties unrecorded';
-  const popShareRaw = conflict
-    ? formatWorldPopShare(conflict.casualties, conflict.startYear, conflict.casualtyRange)
-    : null;
+  const hasRange = !!conflict.casualtyRange && conflict.casualtyRange.high > conflict.casualtyRange.low;
+  const casualtyText = hasRange
+    ? `${formatCasualties(conflict.casualtyRange!.low)} – ${formatCasualties(conflict.casualtyRange!.high)} dead`
+    : conflict.casualties != null
+      ? `${formatCasualties(conflict.casualties)} est. dead`
+      : 'Casualties unrecorded';
+  const popShareRaw = formatWorldPopShare(conflict.casualties, conflict.startYear, conflict.casualtyRange);
   const popShare = popShareRaw ? popShareRaw.replace(/≈/g, '~') : null;
-  const footerTag = `WAR ATLAS · /C/${(conflict?.id ?? params.id).toUpperCase().slice(0, 32)}`;
+  const footerTag = `WAR ATLAS · /C/${conflict.id.toUpperCase().slice(0, 32)}`;
 
-  const pin = conflict
-    ? projectPoint(conflict.coordinates[0], conflict.coordinates[1], 320, 160)
-    : { x: 160, y: 80 };
-
-  const belligerents = (conflict?.countries ?? []).slice(0, 4).join(' · ');
+  const pin = projectPoint(conflict.coordinates[0], conflict.coordinates[1], 320, 160);
+  const belligerents = (conflict.countries ?? []).slice(0, 4).join(' · ');
 
   return new ImageResponse(
     (
@@ -263,6 +271,6 @@ export default function ConflictOgImage({ params }: { params: { id: string } }) 
         </div>
       </div>
     ),
-    { ...size },
+    { ...size, headers: OG_CACHE_HEADERS },
   );
 }

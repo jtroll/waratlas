@@ -78,6 +78,59 @@ export default function ChangelogPage() {
 
         {/* ───── Entries (newest first) ───── */}
 
+        <Entry date="26 Dec 2026" tag="v0.3.1 · security hardening">
+          <p>
+            A security and AI-threat hardening pass across dependencies, HTTP
+            headers, dynamic routes, dataset validation, and GitHub Actions.
+          </p>
+          <ul>
+            <li>
+              <strong>Zero known dependency vulnerabilities.</strong> Upgraded
+              Next.js from 14.2.35 to 15.5.31, Vitest to 5.1.2, and patched
+              PostCSS and transitive packages — dropping <code>npm audit</code>{' '}
+              from 21+ advisories (4 critical, 7 high) to 0 vulnerabilities.
+            </li>
+            <li>
+              <strong>Enforcing CSP &amp; hardened headers.</strong> Promoted{' '}
+              <code>Content-Security-Policy</code> from Report-Only to active
+              enforcement (with Mapbox and Vercel Analytics allowlisted),
+              disabled <code>X-Powered-By</code> fingerprinting and the unused{' '}
+              <code>/_next/image</code> optimizer, and added{' '}
+              <code>Cross-Origin-Opener-Policy</code>,{' '}
+              <code>X-Permitted-Cross-Domain-Policies</code>, and{' '}
+              <code>X-DNS-Prefetch-Control</code>.
+            </li>
+            <li>
+              <strong>Serverless &amp; AI-crawler DoS protection.</strong> Added
+              strict slug validation and cached HTTP 404 short-circuits on
+              dynamic conflict/empire pages and OpenGraph image routes so
+              automated scanners cannot force PNG rendering on bogus URLs, plus
+              explicit bulk AI-crawler rules in <code>/robots.txt</code>.
+            </li>
+            <li>
+              <strong>Indirect prompt-injection &amp; XSS defenses.</strong>{' '}
+              Added <code>scripts/validate-security.mjs</code> to CI and{' '}
+              <code>npm run validate</code> to block invisible Unicode tag
+              characters, BiDi overrides, embedded HTML/script payloads,
+              non-HTTP URLs, and prompt-injection strings across all datasets;
+              escaped JSON-LD payloads against <code>&lt;/script&gt;</code>{' '}
+              breakout; validated external link schemes; fixed{' '}
+              <code>Object.prototype</code> key lookups; and tightened CSV
+              formula-injection neutralization.
+            </li>
+            <li>
+              <strong>Supply-chain &amp; sync pipeline hardening.</strong>{' '}
+              Pinned all GitHub Actions to verified commit SHAs with minimal
+              token permissions and <code>persist-credentials: false</code>,
+              enforced HTTPS-only <code>ucdp.uu.se</code> host allowlisting
+              (pre- and post-redirect), download/zip-bomb size caps, and sanity
+              bounds in <code>scripts/sync_ucdp.py</code>, and added{' '}
+              <code>SECURITY.md</code> and{' '}
+              <code>/.well-known/security.txt</code>.
+            </li>
+          </ul>
+        </Entry>
+
         <Entry date="26 Dec 2026" tag="r16 · v0.3.0 · accuracy, modern states & UX">
           <p>
             The atlas moves to <strong>version 0.3.0</strong>: a major accuracy,

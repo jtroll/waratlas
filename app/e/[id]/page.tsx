@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import {
   conflictsDuringEmpire,
@@ -23,6 +24,7 @@ import {
 } from '@/lib/format';
 import { getEmpireDescription } from '@/lib/empire-descriptions';
 import { getSiteUrl } from '@/lib/site-url';
+import { isValidSlug, safeHttpUrl, safeJsonLd } from '@/lib/security';
 import { Wordmark } from '@/components/LoadingScreen';
 
 // ISR: empire data changes on deploy, not per request.
@@ -37,7 +39,7 @@ export function generateStaticParams(): { id: string }[] {
 }
 
 interface RouteProps {
-  params: { id: string };
+  params: Promise<{ id: string }>;
 }
 
 function isoYear(y: number): string {
@@ -45,7 +47,8 @@ function isoYear(y: number): string {
 }
 
 export async function generateMetadata({ params }: RouteProps): Promise<Metadata> {
-  const empire = findEmpire(params.id);
+  const { id } = await params;
+  const empire = isValidSlug(id) ? findEmpire(id) : null;
   if (!empire) {
     return {
       title: 'Empire not found · War Atlas',
@@ -87,8 +90,10 @@ export async function generateMetadata({ params }: RouteProps): Promise<Metadata
  * ("Wars of this empire"), and a link into the atlas with the polygon
  * fitted and the flyout open.
  */
-export default function EmpirePage({ params }: RouteProps) {
-  const empire = findEmpire(params.id);
+export default async function EmpirePage({ params }: RouteProps) {
+  const { id } = await params;
+  if (!isValidSlug(id)) notFound();
+  const empire = findEmpire(id);
   if (!empire) notFound();
   const e = empire;
 
@@ -97,6 +102,7 @@ export default function EmpirePage({ params }: RouteProps) {
   const canonical = `${getSiteUrl()}/e/${e.id}`;
   const desc = getEmpireDescription(e.id);
   const wiki = getEmpireWikipedia(e.id);
+  const safeWikiUrl = safeHttpUrl(wiki?.url);
   const isDashed = isEmpireDashed(e);
   // Bordered states read "Empire" like the flyout; the other polity types
   // are named for what they were.
@@ -124,14 +130,14 @@ export default function EmpirePage({ params }: RouteProps) {
           box: `${e.bbox[1]} ${e.bbox[0]} ${e.bbox[3]} ${e.bbox[2]}`,
         }
       : undefined,
-    sameAs: wiki?.url ?? undefined,
+    sameAs: safeWikiUrl ?? undefined,
   };
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }}
       />
       <style>{`html, body { overflow: auto !important; height: auto !important; }`}</style>
       <main
@@ -149,9 +155,9 @@ export default function EmpirePage({ params }: RouteProps) {
               className="flex items-baseline justify-between gap-4"
               style={{ paddingBottom: 12, borderBottom: '1px solid var(--rule)' }}
             >
-              <a href="/" style={{ textDecoration: 'none', display: 'inline-block' }} aria-label="War Atlas home">
+              <Link href="/" style={{ textDecoration: 'none', display: 'inline-block' }} aria-label="War Atlas home">
                 <Wordmark size={22} />
-              </a>
+              </Link>
               <a
                 href={appHref}
                 className="font-mono"
@@ -258,8 +264,8 @@ export default function EmpirePage({ params }: RouteProps) {
             <Section eyebrow={desc ? 'From Wikipedia' : 'Overview'}>
               <p style={{ margin: 0, fontSize: 15, lineHeight: 1.65 }}>{wiki.extract}</p>
               <p className="font-mono" style={{ margin: '10px 0 0', fontSize: 11, color: 'var(--ink-faint)', letterSpacing: '0.02em' }}>
-                {wiki.url ? (
-                  <a href={wiki.url} target="_blank" rel="noopener noreferrer">Wikipedia: {wiki.title}</a>
+                {safeWikiUrl ? (
+                  <a href={safeWikiUrl} target="_blank" rel="noopener noreferrer">Wikipedia: {wiki.title}</a>
                 ) : (
                   <span>Wikipedia: {wiki.title}</span>
                 )}

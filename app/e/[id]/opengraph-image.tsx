@@ -2,25 +2,41 @@ import { ImageResponse } from 'next/og';
 import { findEmpire, getEmpireWikipedia, warsOfEmpire } from '@/lib/server/conflict-index';
 import { getEmpireDescription } from '@/lib/empire-descriptions';
 import { formatYearRange, isEmpireDashed, polityTypeLabel } from '@/lib/format';
+import { isValidSlug } from '@/lib/security';
 
 export const runtime = 'nodejs';
 export const alt = 'War Atlas — Polity Card';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
-export default function EmpireOgImage({ params }: { params: { id: string } }) {
-  const empire = findEmpire(params.id);
-  const desc = empire ? getEmpireDescription(empire.id) : null;
-  const wiki = empire ? getEmpireWikipedia(empire.id) : null;
-  const warsCount = empire ? warsOfEmpire(empire.id).length : 0;
+const OG_CACHE_HEADERS = {
+  'Cache-Control': 'public, max-age=86400, s-maxage=31536000, stale-while-revalidate=604800',
+};
+const NOT_FOUND_HEADERS = {
+  'Cache-Control': 'public, max-age=3600, s-maxage=3600',
+};
 
-  const title = empire?.name ?? 'War Atlas';
-  const span = empire ? formatYearRange(empire.startYear, empire.endYear) : '3100 BCE – Present';
-  const dashed = empire ? isEmpireDashed(empire) : false;
-  const kind = empire
-    ? (empire.polityType === 'state' || !empire.polityType ? 'EMPIRE' : polityTypeLabel(empire.polityType).toUpperCase())
-    : 'POLITY';
-  const color = empire?.color && /^#[0-9a-f]{3,8}$/i.test(empire.color) ? empire.color : '#de4f44';
+export default async function EmpireOgImage({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params;
+  if (!isValidSlug(id)) {
+    return new Response('Not found', { status: 404, headers: NOT_FOUND_HEADERS });
+  }
+  const empire = findEmpire(id);
+  if (!empire) {
+    return new Response('Not found', { status: 404, headers: NOT_FOUND_HEADERS });
+  }
+  const desc = getEmpireDescription(empire.id);
+  const wiki = getEmpireWikipedia(empire.id);
+  const warsCount = warsOfEmpire(empire.id).length;
+
+  const title = empire.name;
+  const span = formatYearRange(empire.startYear, empire.endYear);
+  const dashed = isEmpireDashed(empire);
+  const kind =
+    empire.polityType === 'state' || !empire.polityType
+      ? 'EMPIRE'
+      : polityTypeLabel(empire.polityType).toUpperCase();
+  const color = empire.color && /^#[0-9a-f]{3,8}$/i.test(empire.color) ? empire.color : '#de4f44';
 
   const summary =
     desc?.hook ??
@@ -29,7 +45,7 @@ export default function EmpireOgImage({ params }: { params: { id: string } }) {
   const trimmedSummary = summary.length > 175 ? `${summary.slice(0, 172)}…` : summary;
 
   // Map empire bbox into a 320×160 equirectangular locator box
-  const box = empire?.bbox
+  const box = empire.bbox
     ? {
         x0: Math.max(4, ((empire.bbox[0] + 180) / 360) * 320),
         x1: Math.min(316, ((empire.bbox[2] + 180) / 360) * 320),
@@ -184,11 +200,11 @@ export default function EmpireOgImage({ params }: { params: { id: string } }) {
             {warsCount > 0 ? `${warsCount} linked ${warsCount === 1 ? 'conflict' : 'conflicts'} in the atlas` : 'Explore shifting borders in War Atlas'}
           </div>
           <div style={{ display: 'flex', fontSize: 14, fontFamily: 'monospace', letterSpacing: '0.08em', color: '#7c7870' }}>
-            {`WAR ATLAS · /E/${(empire?.id ?? params.id).toUpperCase().slice(0, 32)}`}
+            {`WAR ATLAS · /E/${empire.id.toUpperCase().slice(0, 32)}`}
           </div>
         </div>
       </div>
     ),
-    { ...size },
+    { ...size, headers: OG_CACHE_HEADERS },
   );
 }

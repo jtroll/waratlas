@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import Link from 'next/link';
 import { notFound, redirect } from 'next/navigation';
 import {
   childrenOf,
@@ -19,6 +20,7 @@ import {
 } from '@/lib/format';
 import { getSiteUrl } from '@/lib/site-url';
 import { formatWorldPopShare } from '@/lib/population';
+import { isValidSlug, safeHttpUrl, safeJsonLd } from '@/lib/security';
 import { Wordmark } from '@/components/LoadingScreen';
 
 // ISR: the conflict dataset changes on deploy, not per request. Cache each
@@ -37,7 +39,7 @@ export function generateStaticParams(): { id: string }[] {
 }
 
 interface RouteProps {
-  params: { id: string };
+  params: Promise<{ id: string }>;
 }
 
 /** ISO-8601 year for schema.org (six-digit, signed for BCE). */
@@ -46,7 +48,8 @@ function isoYear(y: number): string {
 }
 
 export async function generateMetadata({ params }: RouteProps): Promise<Metadata> {
-  const conflict = findConflict(resolveConflictId(params.id));
+  const { id } = await params;
+  const conflict = isValidSlug(id) ? findConflict(resolveConflictId(id)) : null;
   if (!conflict) {
     return {
       title: 'Conflict not found · War Atlas',
@@ -91,9 +94,13 @@ export async function generateMetadata({ params }: RouteProps): Promise<Metadata
  * document. Unknown ids 404; ids that were merged or renamed
  * (scripts/data/id_redirects.json) 307 to the canonical permalink.
  */
-export default function ConflictPage({ params }: RouteProps) {
-  const canonicalId = resolveConflictId(params.id);
-  if (canonicalId !== params.id) {
+export default async function ConflictPage({ params }: RouteProps) {
+  const { id } = await params;
+  if (!isValidSlug(id)) {
+    notFound();
+  }
+  const canonicalId = resolveConflictId(id);
+  if (canonicalId !== id) {
     redirect(`/c/${canonicalId}`);
   }
   const conflict = findConflict(canonicalId);
@@ -103,6 +110,7 @@ export default function ConflictPage({ params }: RouteProps) {
   const yearRange = formatYearRange(conflict.startYear, conflict.endYear);
   const appHref = `/#year=${conflict.startYear}&conflict=${encodeURIComponent(conflict.id)}`;
   const canonical = `${getSiteUrl()}/c/${conflict.id}`;
+  const safeWikiUrl = safeHttpUrl(conflict.wikipediaUrl);
 
   const parents = (conflict.partOf ?? []).map((ref) => ({
     label: ref,
@@ -138,14 +146,14 @@ export default function ConflictPage({ params }: RouteProps) {
           .filter((p) => p.record)
           .map((p) => ({ '@type': 'Event', name: p.record!.name, url: `${getSiteUrl()}/c/${p.record!.id}` }))
       : undefined,
-    sameAs: conflict.wikipediaUrl ?? undefined,
+    sameAs: safeWikiUrl ?? undefined,
   };
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }}
       />
       {/* globals.css locks html/body with overflow:hidden for the map page;
           prose pages need normal document scrolling. */}
@@ -165,9 +173,9 @@ export default function ConflictPage({ params }: RouteProps) {
               className="flex items-baseline justify-between gap-4"
               style={{ paddingBottom: 12, borderBottom: '1px solid var(--rule)' }}
             >
-              <a href="/" style={{ textDecoration: 'none', display: 'inline-block' }} aria-label="War Atlas home">
+              <Link href="/" style={{ textDecoration: 'none', display: 'inline-block' }} aria-label="War Atlas home">
                 <Wordmark size={22} />
-              </a>
+              </Link>
               <a
                 href={appHref}
                 className="font-mono"
@@ -376,21 +384,24 @@ export default function ConflictPage({ params }: RouteProps) {
           )}
 
           {/* Sources */}
-          {(sources.length > 0 || conflict.wikipediaUrl) && (
+          {(sources.length > 0 || safeWikiUrl) && (
             <Section eyebrow="Sources">
               <ol style={{ margin: 0, paddingLeft: '1.4em', fontSize: 14, lineHeight: 1.6 }}>
-                {sources.map((s, i) => (
-                  <li key={`${i}-${s.label}`} style={{ padding: '3px 0', borderBottom: '1px dotted var(--rule)' }}>
-                    {s.url ? (
-                      <a href={s.url} target="_blank" rel="noopener noreferrer">{s.label}</a>
-                    ) : (
-                      s.label
-                    )}
-                  </li>
-                ))}
-                {conflict.wikipediaUrl && (
+                {sources.map((s, i) => {
+                  const href = safeHttpUrl(s.url);
+                  return (
+                    <li key={`${i}-${s.label}`} style={{ padding: '3px 0', borderBottom: '1px dotted var(--rule)' }}>
+                      {href ? (
+                        <a href={href} target="_blank" rel="noopener noreferrer">{s.label}</a>
+                      ) : (
+                        s.label
+                      )}
+                    </li>
+                  );
+                })}
+                {safeWikiUrl && (
                   <li style={{ padding: '3px 0' }}>
-                    <a href={conflict.wikipediaUrl} target="_blank" rel="noopener noreferrer">
+                    <a href={safeWikiUrl} target="_blank" rel="noopener noreferrer">
                       Wikipedia
                     </a>
                     <span style={{ color: 'var(--ink-muted)' }}> — text reused under CC BY-SA 4.0</span>

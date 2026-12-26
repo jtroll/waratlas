@@ -4,6 +4,7 @@ import type { Conflict } from '@/lib/types';
 import idRedirects from '@/lib/generated/id-redirects.json';
 import { buildConflictRelations, getConflictChildren, type ConflictRelations } from '@/lib/conflicts';
 import { compareWars, empireFamilyIds } from '@/lib/format';
+import { isValidSlug, safeRecordGet } from '@/lib/security';
 
 /**
  * Server-side, module-level caches of the data files with id indexes.
@@ -44,19 +45,22 @@ export function getConflictIndex(): ConflictIndex {
 const REDIRECTS: Record<string, string> = idRedirects;
 
 /** Follow scripts/data/id_redirects.json (merged / renamed records). Returns
- *  the canonical id, or the input when no redirect exists. Bounded so a
- *  cyclic redirect file can't spin. */
+ *  the canonical id, or the input when no redirect exists. Uses own-property
+ *  lookups so Object.prototype keys ("toString", "constructor", "__proto__")
+ *  can never trigger bogus redirects. */
 export function resolveConflictId(id: string): string {
+  if (!isValidSlug(id)) return id;
   let cur = id;
   for (let i = 0; i < 8; i++) {
-    const next = REDIRECTS[cur];
-    if (!next || next === cur) break;
+    const next = safeRecordGet(REDIRECTS, cur);
+    if (typeof next !== 'string' || !next || next === cur) break;
     cur = next;
   }
   return cur;
 }
 
 export function findConflict(id: string): Conflict | null {
+  if (!isValidSlug(id)) return null;
   return getConflictIndex().byId.get(id) ?? null;
 }
 
@@ -167,10 +171,12 @@ export function getEmpireIndex(): EmpireIndex {
 }
 
 export function findEmpire(id: string): EmpireRecord | null {
+  if (!isValidSlug(id)) return null;
   return getEmpireIndex().byId.get(id) ?? null;
 }
 
 export function getEmpireWikipedia(id: string): EmpireWikipediaEntry | null {
+  if (!isValidSlug(id)) return null;
   if (!wikiCache) {
     const parsed = readJson('empire-wikipedia.json');
     wikiCache =
@@ -178,7 +184,7 @@ export function getEmpireWikipedia(id: string): EmpireWikipediaEntry | null {
         ? (parsed as Record<string, EmpireWikipediaEntry>)
         : {};
   }
-  const entry = wikiCache[id];
+  const entry = safeRecordGet(wikiCache, id);
   return entry && typeof entry.extract === 'string' ? entry : null;
 }
 

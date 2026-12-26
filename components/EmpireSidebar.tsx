@@ -18,6 +18,7 @@ import {
   isEmpireDashed,
 } from '@/lib/format';
 import { getEmpireDescription } from '@/lib/empire-descriptions';
+import { safeHttpUrl } from '@/lib/security';
 import { useFocusTrap } from '@/lib/focus-trap';
 import { SheetActions, DisclosureButton } from './Sidebar';
 
@@ -395,23 +396,26 @@ function EmpireSidebar({
               className="font-mono mt-2.5 text-wars-faint"
               style={{ fontSize: 12, letterSpacing: '0.02em' }}
             >
-              {wiki.url ? (
-                <a
-                  href={wiki.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-wars-text transition-colors"
-                  style={{
-                    color: 'var(--indigo)',
-                    textDecoration: 'none',
-                    borderBottom: '1px solid currentColor',
-                  }}
-                >
-                  Wikipedia: {wiki.title}
-                </a>
-              ) : (
-                <span>Wikipedia: {wiki.title}</span>
-              )}
+              {(() => {
+                const href = safeHttpUrl(wiki.url);
+                return href ? (
+                  <a
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-wars-text transition-colors"
+                    style={{
+                      color: 'var(--indigo)',
+                      textDecoration: 'none',
+                      borderBottom: '1px solid currentColor',
+                    }}
+                  >
+                    Wikipedia: {wiki.title}
+                  </a>
+                ) : (
+                  <span>Wikipedia: {wiki.title}</span>
+                );
+              })()}
               <span className="text-wars-faint mx-1.5">·</span>
               <span>{wiki.license}</span>
             </p>

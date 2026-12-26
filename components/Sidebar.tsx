@@ -20,6 +20,7 @@ import {
   importanceLabel,
 } from '@/lib/format';
 import { useFocusTrap } from '@/lib/focus-trap';
+import { safeHttpUrl } from '@/lib/security';
 import { CasualtyRange } from './CasualtyBar';
 
 interface SidebarProps {
@@ -364,23 +365,26 @@ function Sidebar({
                   >
                     {String(i + 1).padStart(2, '0')}
                   </span>
-                  {s.url ? (
-                    <a
-                      href={s.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-wars-text-2 hover:text-wars-text transition-colors"
-                      style={{
-                        textDecoration: 'none',
-                        borderBottom: '1px solid var(--rule-strong)',
-                        paddingBottom: 1,
-                      }}
-                    >
-                      {s.label}
-                    </a>
-                  ) : (
-                    <span>{s.label}</span>
-                  )}
+                  {(() => {
+                    const href = safeHttpUrl(s.url);
+                    return href ? (
+                      <a
+                        href={href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-wars-text-2 hover:text-wars-text transition-colors"
+                        style={{
+                          textDecoration: 'none',
+                          borderBottom: '1px solid var(--rule-strong)',
+                          paddingBottom: 1,
+                        }}
+                      >
+                        {s.label}
+                      </a>
+                    ) : (
+                      <span>{s.label}</span>
+                    );
+                  })()}
                 </li>
               ))}
             </ol>
@@ -422,6 +426,7 @@ export function SheetActions({
   closeRef,
   closeLabel = 'Close',
 }: SheetActionsProps) {
+  const safeWikiUrl = safeHttpUrl(wikipediaUrl);
   return (
     <div className="flex items-center gap-1 flex-shrink-0 -mr-1" role="group" aria-label="Entry actions">
       <button
@@ -456,9 +461,9 @@ export function SheetActions({
           />
         </svg>
       </a>
-      {wikipediaUrl && (
+      {safeWikiUrl && (
         <a
-          href={wikipediaUrl}
+          href={safeWikiUrl}
           target="_blank"
           rel="noopener noreferrer"
           className="icon-btn font-display"

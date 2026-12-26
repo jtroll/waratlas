@@ -148,7 +148,9 @@ export const EMPIRE_SOURCE_LABELS: Record<string, string> = {
 };
 
 export function empireSourceLabel(source: string): string {
-  return EMPIRE_SOURCE_LABELS[source] ?? source;
+  return Object.prototype.hasOwnProperty.call(EMPIRE_SOURCE_LABELS, source)
+    ? EMPIRE_SOURCE_LABELS[source]
+    : source;
 }
 
 /** "Empire", "Tributary network", "Cultural sphere" … the polity-type word
