@@ -4738,7 +4738,9 @@
       "Octavian and Mark Antony",
       "Brutus and Cassius"
     ],
-    "partOf": [],
+    "partOf": [
+      "second-roman-civil-war"
+    ],
     "casualties": 50000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Philippi",
     "importance": 4,
@@ -4828,7 +4830,9 @@
     "polityIds": [
       "roman-republic-late"
     ],
-    "partOf": [],
+    "partOf": [
+      "third-roman-civil-war"
+    ],
     "casualties": 50000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Actium",
     "importance": 5,
@@ -5531,12 +5535,20 @@
       35.0
     ],
     "locations": [
-      "China"
+      "China",
+      "Wei",
+      "Shu",
+      "Wu",
+      "Yellow River",
+      "Yangtze River"
     ],
     "countries": [
       "Wei",
       "Wu",
-      "Shu"
+      "Shu",
+      "Cao Wei",
+      "Shu Han",
+      "Eastern Wu"
     ],
     "polityIds": [
       "asia-three-kingdoms"
@@ -5563,6 +5575,14 @@
       {
         "label": "Clodfelter, Warfare and Armed Conflicts (4th ed., 2017)",
         "url": null
+      },
+      {
+        "label": "Wikipedia: Three Kingdoms Period Wars",
+        "url": "https://en.wikipedia.org/wiki/Three_Kingdoms"
+      },
+      {
+        "label": "Wikipedia: Three Kingdoms Period (China)",
+        "url": "https://en.wikipedia.org/wiki/Three_Kingdoms"
       }
     ]
   },
@@ -6037,105 +6057,6 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Three_Kingdoms",
     "importance": 3,
     "description": "Cao Cao's capture of strategic Hanzhong province."
-  },
-  {
-    "id": "three-kingdoms-china",
-    "name": "Three Kingdoms Period (China)",
-    "startYear": 220,
-    "endYear": 280,
-    "coordinates": [
-      112.0,
-      35.0
-    ],
-    "locations": [
-      "China",
-      "Yellow River",
-      "Yangtze River"
-    ],
-    "countries": [
-      "Cao Wei",
-      "Eastern Wu",
-      "Shu Han"
-    ],
-    "polityIds": [
-      "asia-three-kingdoms"
-    ],
-    "partOf": [
-      "three-kingdoms-war-184"
-    ],
-    "casualties": 20000000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Three_Kingdoms",
-    "importance": 5,
-    "description": "The period of division and warfare between three major Chinese states, resulting in massive casualties.",
-    "casualtyRange": {
-      "low": 20000000,
-      "high": 36000000,
-      "source": "Wikipedia: Three Kingdoms",
-      "notes": "Sub-period (220-280) of the Three Kingdoms Wars record (184-280); overlapping estimates. Census-based 20-36M population loss is largely unregistered population, not deaths."
-    },
-    "hook": "After Han Dynasty's collapse, three warlord states fought for 90 years, killing millions and inspiring China's greatest novel.",
-    "narrative": "Han Dynasty fell (220 CE), fragmenting into three competing kingdoms: Wei (north), Wu (southeast), and Shu (southwest). Brilliant generals like Cao Cao, Liu Bei, and Sun Quan maneuvered for supremacy. Battle of Red Cliffs (208 CE) saw massive naval warfare; Wu-Shu alliance defeated Wei. For 60 years, the three kingdoms stalemated. Wei reunified north under Cao Cao's descendants; ultimately Jin Dynasty conquered all (279-280 CE). Perhaps 2-4 million died in warfare, with many more dying from famine. Entire regions were depopulated; the north's population never fully recovered.",
-    "significance": "The Three Kingdoms period inspired the 14th-century novel 'Romance of the Three Kingdoms'—perhaps history's most influential literary work, shaping East Asian military imagination. The period demonstrated that even brilliant generals (Zhuge Liang) couldn't overcome structural disadvantages of fragmentation. Military historians study the period's tactics and strategies. The eventual Jin reunification showed that Chinese civilization's default state is political unity. Modern Chinese nationalism partly invokes the period's martial virtue.",
-    "sources": [
-      {
-        "label": "Wikipedia: Three Kingdoms Period (China)",
-        "url": "https://en.wikipedia.org/wiki/Three_Kingdoms"
-      },
-      {
-        "label": "Clodfelter, Warfare and Armed Conflicts (4th ed., 2017)",
-        "url": null
-      }
-    ]
-  },
-  {
-    "id": "three-kingdoms-wars",
-    "name": "Three Kingdoms Period Wars",
-    "startYear": 220,
-    "endYear": 280,
-    "coordinates": [
-      120.15,
-      30.27
-    ],
-    "locations": [
-      "China",
-      "Wei",
-      "Shu",
-      "Wu"
-    ],
-    "countries": [
-      "Cao Wei",
-      "Shu Han",
-      "Eastern Wu"
-    ],
-    "polityIds": [
-      "asia-three-kingdoms"
-    ],
-    "partOf": [
-      "three-kingdoms-war-184"
-    ],
-    "casualties": 20000000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Three_Kingdoms",
-    "importance": 4,
-    "description": "Prolonged civil war between three rival dynasties. Marked by famous generals and strategic battles including Wuzhang Plains.",
-    "casualtyRange": {
-      "low": 20000000,
-      "high": 36000000,
-      "source": "Wikipedia: Three Kingdoms",
-      "notes": "Sub-period (220-280) of the Three Kingdoms Wars record (184-280); overlapping estimates. Census-based 20-36M population loss is largely unregistered population, not deaths."
-    },
-    "hook": "After the Han Dynasty's collapse, warlords fractured China into three competing kingdoms for 60 years.",
-    "narrative": "When the Han Dynasty imploded after the Yellow Turban Rebellion (184-205), ambitious warlords—Cao Cao, Liu Bei, and Sun Ce—carved out regional kingdoms. Cao Cao controlled the north, Liu Bei the southwest, and Sun Ce/Sun Quan the southeast. Battles raged continuously as rivals vied for supremacy. Key conflicts included the Battle of Red Cliffs (208-209), where Liu Bei and Sun Quan defeated Cao Cao's southern invasion attempt. The military campaigns employed chariots, cavalry, archery, and naval forces; generals like Guan Yu and Lü Bu became legendary. Political intrigue, alliances, and betrayals defined the period. By 220, Cao Cao's son established the Wei Dynasty; rival kingdoms followed (Shu, Wu).",
-    "significance": "The Three Kingdoms period was immortalized in the novel 'Romance of the Three Kingdoms,' becoming central to Chinese cultural identity. The era's military innovations—such as crossbows, siege tactics, and cavalry deployment—influenced subsequent Chinese warfare. The period's fragmentation lasted until the Jin Dynasty's brief reunification (266-316), after which China again fractured into the Northern and Southern Dynasties.",
-    "sources": [
-      {
-        "label": "Wikipedia: Three Kingdoms Period Wars",
-        "url": "https://en.wikipedia.org/wiki/Three_Kingdoms"
-      },
-      {
-        "label": "Clodfelter, Warfare and Armed Conflicts (4th ed., 2017)",
-        "url": null
-      }
-    ]
   },
   {
     "id": "yiling-campaign",
@@ -11973,7 +11894,9 @@
       "mongol-empire",
       "song-dynasty-southern"
     ],
-    "partOf": [],
+    "partOf": [
+      "mongol-invasion-china"
+    ],
     "casualties": 15000000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Song_Dynasty",
     "importance": 5,
@@ -12276,7 +12199,9 @@
       "mongol-empire",
       "asia-khwarezmian"
     ],
-    "partOf": [],
+    "partOf": [
+      "khorasan-conquest-genghis"
+    ],
     "casualties": 100000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Bukhara",
     "importance": 2,
@@ -12303,7 +12228,9 @@
       "mongol-empire",
       "asia-khwarezmian"
     ],
-    "partOf": [],
+    "partOf": [
+      "khorasan-conquest-genghis"
+    ],
     "casualties": 200000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Siege_of_Samarkand",
     "importance": 3,
@@ -14072,30 +13999,6 @@
     "description": "Recurring Mossi cavalry raids from the Volta basin into the Niger Bend cities, including the 1330 sack of Timbuktu under Nasaré."
   },
   {
-    "id": "nanboku-cho-war",
-    "name": "Nanboku-cho War",
-    "startYear": 1336,
-    "endYear": 1392,
-    "coordinates": [
-      135.76,
-      35.01
-    ],
-    "locations": [
-      "Japan",
-      "Kyoto",
-      "Northern and Southern Courts"
-    ],
-    "countries": [
-      "Northern Court",
-      "Southern Court"
-    ],
-    "partOf": [],
-    "casualties": 500000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Nanboku-cho_period",
-    "importance": 3,
-    "description": "Long conflict between rival imperial courts. Shogunate emerged from conflict as dominant power."
-  },
-  {
     "id": "taiheiki-wars",
     "name": "Taiheiki Wars Period",
     "startYear": 1336,
@@ -14106,7 +14009,8 @@
     ],
     "locations": [
       "Japan",
-      "Northern and Southern Courts"
+      "Northern and Southern Courts",
+      "Kyoto"
     ],
     "countries": [
       "Northern Court",
@@ -14116,8 +14020,8 @@
     "partOf": [],
     "casualties": 200000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Nanboku-cho_period",
-    "importance": 2,
-    "description": "Civil wars during Northern and Southern Courts period."
+    "importance": 3,
+    "description": "Long conflict between rival imperial courts. Shogunate emerged from conflict as dominant power."
   },
   {
     "id": "vijayanagara-wars",
@@ -14600,11 +14504,14 @@
     ],
     "locations": [
       "Deccan",
-      "South India"
+      "South India",
+      "India",
+      "Southern India"
     ],
     "countries": [
       "Bahmani Sultanate",
-      "Vijayanagara"
+      "Vijayanagara",
+      "Vijayanagara Empire"
     ],
     "polityIds": [
       "asia-bahmani-sultanate",
@@ -14613,42 +14520,11 @@
     "partOf": [],
     "casualties": 700000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Bahmani_Sultanate",
-    "importance": 3,
-    "description": "Centuries-long conflict between Islamic Bahmani and Hindu Vijayanagara.",
+    "importance": 4,
+    "description": "The prolonged conflict between the Hindu Vijayanagara Empire and the Islamic Bahmani Sultanate for control of the Deccan.",
     "hook": "Hindu Vijayanagara Empire and Muslim Bahmani Sultanate contested for control of southern Indian territories.",
     "narrative": "The Bahmani Sultanate, an Islamic power in southern India, conducted sustained warfare against the Hindu Vijayanagara Empire. The conflicts involved siege warfare, cavalry battles, and capture of strategic cities. The wars created a frontier dynamic characterized by periodic major conflicts.",
     "significance": "Bahmani-Vijayanagara conflicts established the pattern of Hindu-Muslim political competition in South India. The conflicts prevented either power from establishing unchallenged dominance."
-  },
-  {
-    "id": "vijayanagara-bahmani-wars",
-    "name": "Vijayanagara-Bahmani Wars",
-    "startYear": 1366,
-    "endYear": 1565,
-    "coordinates": [
-      75.3,
-      15.3
-    ],
-    "locations": [
-      "India",
-      "Deccan",
-      "Southern India"
-    ],
-    "countries": [
-      "Vijayanagara Empire",
-      "Bahmani Sultanate"
-    ],
-    "polityIds": [
-      "vijayanagara-empire",
-      "asia-bahmani-sultanate"
-    ],
-    "partOf": [],
-    "casualties": 500000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Talikota",
-    "importance": 4,
-    "description": "The prolonged conflict between the Hindu Vijayanagara Empire and the Islamic Bahmani Sultanate for control of the Deccan.",
-    "hook": "Hindu Vijayanagara Empire and Muslim Bahmani Sultanate fought multiple wars for southern Indian dominance.",
-    "narrative": "The Vijayanagara Empire, a major Hindu power, conducted sustained warfare against the Bahmani Sultanate. Battles involved large cavalry forces, elephants, and siege warfare. The wars lasted centuries with alternating periods of dominance and peace.",
-    "significance": "Vijayanagara-Bahmani conflicts shaped South Indian political geography and religious-political organization. The wars demonstrated Hindu military capability against Islamic powers."
   },
   {
     "id": "cham-vietnamese-war-1367-1396",
@@ -14711,54 +14587,6 @@
     "significance": "Zhu Yuanzhang's Northern Expedition restored Han Chinese rule over China and established the Ming Dynasty, which ruled China for 276 years. The expedition's success demonstrated the power of peasant military mobilization and meritocratic leadership. The Ming Dynasty's founding through military conquest shaped its authoritarian and military-focused governance. The expedition established Ming control over China and its restoration of Han rule influenced subsequent Chinese national identity. The Ming's subsequent policies and cultural achievements made it one of China's most celebrated dynasties."
   },
   {
-    "id": "timurid-invasions",
-    "name": "Timurid Invasions",
-    "startYear": 1368,
-    "endYear": 1405,
-    "coordinates": [
-      65.0,
-      38.0
-    ],
-    "locations": [
-      "Central Asia",
-      "Persia",
-      "India",
-      "Syria",
-      "Anatolia"
-    ],
-    "countries": [
-      "Timurid Empire",
-      "Various Middle Eastern states"
-    ],
-    "polityIds": [
-      "timurid-empire"
-    ],
-    "partOf": [],
-    "casualties": 5000000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Timurid_Empire",
-    "importance": 5,
-    "description": "Timur's invasion campaigns that devastated Central Asia, the Middle East, and parts of India.",
-    "hook": "Timur the Conqueror carved a vast empire through devastation and strategic genius, reshaping Central Asia and the Middle East.",
-    "narrative": "Timur (Tamerlane), a Mongol-descended warlord from Samarkand, built an empire through ruthless military campaigns (1369-1405). He conquered the Ottoman Empire, defeated the Golden Horde, and invaded India and the Middle East. Timur's armies employed psychological terror—wholesale destruction of cities that resisted, pyramids of skulls—to discourage further opposition. Key victories included defeating the Ottoman Sultan Bayezid I at Ankara (1402) and raiding Delhi (1398). Timur's sons inherited fragments of his empire; his grandson Ulugh Beg became a patron of astronomy and culture in Samarkand.",
-    "significance": "Timur's conquests revitalized the Silk Road and made Samarkand a cosmopolitan center of learning and art. Although destructive, his reign temporarily unified Central Asia and influenced the rise of the Timurid dynasty (15th century) as patrons of Persian culture. Timur's legacy influenced Ottoman political strategy and demonstrated the vulnerability of empires to nomadic invasions.",
-    "sources": [
-      {
-        "label": "Wikipedia: Timurid Invasions",
-        "url": "https://en.wikipedia.org/wiki/Timurid_Empire"
-      },
-      {
-        "label": "Clodfelter, Warfare and Armed Conflicts (4th ed., 2017)",
-        "url": null
-      }
-    ],
-    "casualtyRange": {
-      "low": 1000000,
-      "high": 17000000,
-      "source": "Islamic and Central Asian records; Clodfelter",
-      "notes": "commonly cited 17M (~5% of world population) is an upper estimate"
-    }
-  },
-  {
     "id": "ming-chinese-wars",
     "name": "Ming Dynasty Conflicts",
     "startYear": 1368,
@@ -14799,11 +14627,16 @@
     "locations": [
       "Central Asia",
       "Samarkand",
-      "Transoxiana"
+      "Transoxiana",
+      "Persia",
+      "India",
+      "Syria",
+      "Anatolia"
     ],
     "countries": [
       "Timurid Empire",
-      "Various Central Asian states"
+      "Various Central Asian states",
+      "Various Middle Eastern states"
     ],
     "polityIds": [
       "timurid-empire"
@@ -14811,8 +14644,8 @@
     "partOf": [],
     "casualties": 5000000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Timurid_Empire",
-    "importance": 4,
-    "description": "Timur's conquests created brief empire across Central Asia and into Middle East and India.",
+    "importance": 5,
+    "description": "Timur's invasion campaigns that devastated Central Asia, the Middle East, and parts of India.",
     "hook": "Timur's empire stretched from Anatolia to India, establishing a legacy of military innovation and cultural achievement.",
     "narrative": "Timur (1336-1405) was a military genius who unified fragmented Turco-Mongol tribes through conquest. His campaigns from 1370-1405 conquered Mesopotamia, the Levant, Anatolia (defeating Bayezid I in 1402), Persia, and India. Timur's strategy combined rapid cavalry deployment with siege engineering; his forces sacked Damascus, Baghdad, and Delhi. The conquest of the Ottoman Sultan demonstrated Timur's supremacy even over established empires. His court at Samarkand gathered architects, poets, and scholars. After his death in 1405, his sons divided the empire; the Timurid dynasty (especially under Ulugh Beg and later patrons) became celebrated for astronomy, mathematics, and Persian art.",
     "significance": "Timurid rule established Samarkand as a center of Islamic learning and art (the Timurid Renaissance). The conquest temporarily unified Central Asia and influenced Ottoman administrative practices. Timur's legacy shaped the political development of the Middle East and Central Asia, and his military innovations influenced subsequent empires.",
@@ -14824,6 +14657,10 @@
       {
         "label": "Clodfelter, Warfare and Armed Conflicts (4th ed., 2017)",
         "url": null
+      },
+      {
+        "label": "Wikipedia: Timurid Invasions",
+        "url": "https://en.wikipedia.org/wiki/Timurid_Empire"
       }
     ],
     "casualtyRange": {
@@ -15241,44 +15078,16 @@
       "timurid-empire",
       "delhi-sultanate"
     ],
-    "partOf": [],
+    "partOf": [
+      "timurid-conquests"
+    ],
     "casualties": 200000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Timurid_invasions_of_Asia",
     "importance": 3,
-    "description": "Timur's devastating raid on Delhi, sacking the city and massacring inhabitants.",
+    "description": "Timur's invasion and sack of Delhi that devastated the city and the Indian subcontinent.",
     "hook": "Timurid forces invaded northern India, bringing Central Asian military technology and organization.",
     "narrative": "Timurid invasions of India, particularly Timur's 1398 campaign, devastated the Delhi Sultanate and northern Indian civilization. The invasions demonstrated steppe cavalry superiority and established Timurid power in the region. However, Timurid occupation did not persist.",
     "significance": "Timurid invasions exposed Indian vulnerabilities to Central Asian military superiority. The invasions influenced Indian military and political development."
-  },
-  {
-    "id": "delhi-invasion-timur",
-    "name": "Timur's Invasion of Delhi",
-    "startYear": 1398,
-    "endYear": 1399,
-    "coordinates": [
-      77.2,
-      28.6
-    ],
-    "locations": [
-      "Delhi",
-      "India"
-    ],
-    "countries": [
-      "Timurid Empire",
-      "Delhi Sultanate"
-    ],
-    "polityIds": [
-      "timurid-empire",
-      "delhi-sultanate"
-    ],
-    "partOf": [],
-    "casualties": 100000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Sack_of_Delhi_(1398)",
-    "importance": 3,
-    "description": "Timur's invasion and sack of Delhi that devastated the city and the Indian subcontinent.",
-    "hook": "Timur's 1398 invasion devastated Delhi and demonstrated steppe warrior dominance over settled empires.",
-    "narrative": "Timur's Central Asian forces invaded northern India in 1398, targeting the Delhi Sultanate. Timur's army sacked Delhi, killed vast populations, and captured treasures. The invasion devastated northern Indian civilization. Timur's forces withdrew with plunder.",
-    "significance": "Delhi's sack demonstrated Indian vulnerability to steppe invasion. The invasion presaged subsequent Central Asian incursions into India."
   },
   {
     "id": "yongle-campaigns",
@@ -16918,17 +16727,23 @@
       36.2
     ],
     "locations": [
-      "Japan"
+      "Japan",
+      "Honshu",
+      "Kyoto"
     ],
     "countries": [
       "Various Japanese daimyo",
-      "Warlords"
+      "Warlords",
+      "Japanese daimyo",
+      "Oda clan",
+      "Toyotomi clan",
+      "Tokugawa clan"
     ],
     "partOf": [],
     "casualties": 500000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Sengoku_period",
     "importance": 4,
-    "description": "The period of civil war in Japan between feudal daimyo that ended with unification under the Tokugawa.",
+    "description": "Nearly 150 years of fragmented warfare between Japanese feudal lords (daimyo) saw the rise of powerful warlords who gradually unified Japan. The period ended with the establishment of the Tokugawa shogunate and lasting peace.",
     "hook": "A century of Japanese warlord warfare created the conditions for national unification and samurai dominance.",
     "narrative": "The Sengoku Period (1467-1615) saw Japan fragment into competing domains (daimyo) fighting for supremacy. Major power centers included the Takeda, Uesugi, Imagawa, Oda, Toyotomi, and Tokugawa clans. Innovations included early firearms (introduced 1543), castle warfare, and conscripted peasant armies. Three towering figures emerged: Oda Nobunaga (1534-1582), who unified much of Japan; Toyotomi Hideyoshi (1537-1598), who completed unification; and Tokugawa Ieyasu (1543-1616), who established a dynasty. Famous battles included Sekigahara (1600), where Tokugawa defeated the Toyotomi. The period's warfare was brutal, involving sieges and mass casualties.",
     "significance": "The Sengoku wars unified Japan politically and militarily. The Tokugawa Shogunate (1603-1868) provided unprecedented stability and isolation. The period elevated the samurai class and established bushido (the warrior code). The adoption of firearms transformed Japanese warfare. The period's unification created the conditions for Japan's rapid modernization in the 19th century.",
@@ -16940,6 +16755,10 @@
       {
         "label": "Clodfelter, Warfare and Armed Conflicts (4th ed., 2017)",
         "url": null
+      },
+      {
+        "label": "Wikipedia: Sengoku Period - Warring States Japan",
+        "url": "https://en.wikipedia.org/wiki/Sengoku_period"
       }
     ],
     "casualtyRange": {
@@ -16947,51 +16766,6 @@
       "high": 500000,
       "source": "Japanese sources; Clodfelter",
       "notes": "1467-1615 CE; warring daimyo"
-    }
-  },
-  {
-    "id": "sengoku-period-japan",
-    "name": "Sengoku Period - Warring States Japan",
-    "startYear": 1467,
-    "endYear": 1615,
-    "coordinates": [
-      138.2529,
-      36.2048
-    ],
-    "locations": [
-      "Japan",
-      "Honshu",
-      "Kyoto"
-    ],
-    "countries": [
-      "Japanese daimyo",
-      "Oda clan",
-      "Toyotomi clan",
-      "Tokugawa clan"
-    ],
-    "partOf": [],
-    "casualties": 500000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Sengoku_period",
-    "importance": 4,
-    "description": "Nearly 150 years of fragmented warfare between Japanese feudal lords (daimyo) saw the rise of powerful warlords who gradually unified Japan. The period ended with the establishment of the Tokugawa shogunate and lasting peace.",
-    "hook": "Japanese feudal lords (daimyo) waged unceasing warfare, creating a martial culture that unified the nation.",
-    "narrative": "The Sengoku Period (1467-1615) saw Japan fragment into competing domains ruled by daimyo. The period began with the Onin War (1467-1477), which destroyed the Ashikaga shogunate's authority. Thereafter, daimyo fought constantly for territorial expansion and supremacy. Key military innovations included the adoption of firearms (introduced 1543) and changes in castle architecture to resist cannon fire. Three powerful daimyo eventually emerged: Oda Nobunaga (conquered much of central Japan), Toyotomi Hideyoshi (completed unification), and Tokugawa Ieyasu (established a stable shogunate). The period's warfare was characterized by large armies, complex logistics, and tactical innovation.",
-    "significance": "The Sengoku wars unified Japan politically and militarily under the Tokugawa Shogunate, ushering in 250 years of stability. The period elevated the samurai class to dominance and established bushido (the warrior code). The period's military innovations influenced East Asian warfare. The unification created the conditions for Japan's rapid modernization in the 19th century and its emergence as a major Asian power.",
-    "sources": [
-      {
-        "label": "Wikipedia: Sengoku Period - Warring States Japan",
-        "url": "https://en.wikipedia.org/wiki/Sengoku_period"
-      },
-      {
-        "label": "Clodfelter, Warfare and Armed Conflicts (4th ed., 2017)",
-        "url": null
-      }
-    ],
-    "casualtyRange": {
-      "low": 100000,
-      "high": 500000,
-      "source": "Japanese sources; Clodfelter",
-      "notes": "1467-1615 CE; overlaps with Sengoku Period"
     }
   },
   {
@@ -17475,46 +17249,26 @@
     ],
     "locations": [
       "Granada",
-      "Southern Spain"
+      "Southern Spain",
+      "Andalusia",
+      "Iberia"
     ],
     "countries": [
       "Christian Spain",
-      "Granada Emirate"
+      "Granada Emirate",
+      "Castile",
+      "Aragon",
+      "Nasrid Emirate of Granada"
     ],
     "partOf": [],
     "casualties": 50000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Granada_War",
     "importance": 4,
-    "description": "The final campaign of the Reconquista that conquered the last Islamic emirate in Iberia."
-  },
-  {
-    "id": "spanish-conquest-granada",
-    "name": "Reconquista - Granada War",
-    "startYear": 1482,
-    "endYear": 1492,
-    "coordinates": [
-      -3.5898,
-      36.7372
-    ],
-    "locations": [
-      "Granada",
-      "Andalusia",
-      "Iberia"
-    ],
-    "countries": [
-      "Castile",
-      "Aragon",
-      "Nasrid Emirate of Granada"
-    ],
+    "description": "The final campaign of the Reconquista saw Catholic monarchs Ferdinand and Isabella conquer the last Muslim state in Iberia. This victory consolidated Spanish Christian power and freed resources for overseas expansion.",
     "polityIds": [
       "kingdom-of-castile",
       "kingdom-of-aragon"
-    ],
-    "partOf": [],
-    "casualties": 100000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Granada_War",
-    "importance": 4,
-    "description": "The final campaign of the Reconquista saw Catholic monarchs Ferdinand and Isabella conquer the last Muslim state in Iberia. This victory consolidated Spanish Christian power and freed resources for overseas expansion."
+    ]
   },
   {
     "id": "ottoman-conquest-herzegovina",
@@ -19173,7 +18927,8 @@
       "Portugal",
       "Moluccan sultanates",
       "Dutch",
-      "Spanish"
+      "Spanish",
+      "Indonesian sultanates"
     ],
     "polityIds": [
       "kingdom-of-portugal",
@@ -19185,37 +18940,6 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Portuguese_Moluccas",
     "importance": 3,
     "description": "Portuguese traders and soldiers fought to monopolize the spice trade in the Moluccas, establishing fortified trading posts. Portuguese control gradually declined as the Dutch and British challenged their dominance."
-  },
-  {
-    "id": "portuguese-conquest-moluccas-extended",
-    "name": "Portuguese Conquest of the Spice Islands",
-    "startYear": 1512,
-    "endYear": 1605,
-    "coordinates": [
-      127.7865,
-      0.5597
-    ],
-    "locations": [
-      "Moluccas",
-      "Banda Islands",
-      "Indonesia"
-    ],
-    "countries": [
-      "Portugal",
-      "Dutch",
-      "Spanish",
-      "Indonesian sultanates"
-    ],
-    "polityIds": [
-      "kingdom-of-portugal",
-      "dutch-republic",
-      "spanish-americas"
-    ],
-    "partOf": [],
-    "casualties": 100000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Portuguese_Moluccas",
-    "importance": 3,
-    "description": "Portuguese traders and soldiers fought to monopolize spice trade in the Moluccas, establishing fortified trading posts before being displaced by the Dutch. The Moluccas became the source of Europe's spice wealth."
   },
   {
     "id": "flodden-battle",
@@ -19486,7 +19210,8 @@
     "countries": [
       "Spain",
       "Aztec Empire",
-      "Tlaxcala"
+      "Tlaxcala",
+      "Spanish Empire"
     ],
     "polityIds": [
       "spanish-americas",
@@ -19512,45 +19237,6 @@
         "label": "Wikipedia: Spanish Conquest of Mexico",
         "url": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Aztec_Empire"
       },
-      {
-        "label": "Clodfelter, Warfare and Armed Conflicts (4th ed., 2017)",
-        "url": null
-      }
-    ]
-  },
-  {
-    "id": "spanish-conquest-aztec-empire",
-    "name": "Spanish Conquest of the Aztec Empire",
-    "startYear": 1519,
-    "endYear": 1521,
-    "coordinates": [
-      -99.1332,
-      19.4326
-    ],
-    "importance": 5,
-    "casualties": 240000,
-    "countries": [
-      "Spanish Empire",
-      "Aztec Empire"
-    ],
-    "polityIds": [
-      "spanish-americas",
-      "aztec-empire"
-    ],
-    "description": "Hernán Cortés led Spanish conquest of the Aztec Empire, resulting in the fall of Tenochtitlan and Spanish dominion over Mexico.",
-    "locations": [],
-    "partOf": [],
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Aztec_Empire",
-    "casualtyRange": {
-      "low": 100000,
-      "high": 240000,
-      "source": "Wikipedia: Spanish conquest of the Aztec Empire; Clodfelter",
-      "notes": "combat and siege deaths 1519-1521 only; the 1520 smallpox epidemic (millions) is counted under spanish-conquest-mexico"
-    },
-    "hook": "Cortés' 600 men, indigenous allies, and smallpox toppled the Aztec Empire—killing millions through conquest and disease.",
-    "narrative": "Hernán Cortés landed in Mexico (1519) seeking gold. The Aztec Empire under Montezuma II seemed invincible: 100,000-strong capital Tenochtitlan, millions of subjects, and sophisticated warfare. Cortés exploited indigenous resentment of Aztec tributary demands, recruited tens of thousands of Tlaxcalan and other allied warriors, and besieged Tenochtitlan (1520-1521). Smallpox decimated the population mid-siege. The Aztec surrendered; Cortés razed the city. Conquest killed soldiers and civilians through violence; smallpox killed millions in the following decades as European diseases swept Mesoamerica.",
-    "significance": "Spanish conquest ended Aztec civilization and initiated 300 years of Spanish colonial rule in Mexico. Disease killed more indigenous people than the sword—90% population collapse across Mesoamerica. The conquest redistributed wealth to Spain, funding European Wars for 200 years. It marked the beginning of European global dominance and the end of indigenous American political autonomy. Mestizaje (mixing) and cultural hybridity emerged. Modern Mexico's identity is rooted in this collision.",
-    "sources": [
       {
         "label": "Clodfelter, Warfare and Armed Conflicts (4th ed., 2017)",
         "url": null
@@ -20251,7 +19937,8 @@
     ],
     "countries": [
       "Spain",
-      "Inca Empire"
+      "Inca Empire",
+      "Spanish Empire"
     ],
     "polityIds": [
       "spanish-americas",
@@ -20276,39 +19963,6 @@
         "label": "Wikipedia: Spanish Conquest of Peru",
         "url": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Inca_Empire"
       },
-      {
-        "label": "Clodfelter, Warfare and Armed Conflicts (4th ed., 2017)",
-        "url": null
-      }
-    ]
-  },
-  {
-    "id": "spanish-conquest-inca-empire",
-    "name": "Spanish Conquest of the Inca Empire",
-    "startYear": 1532,
-    "endYear": 1572,
-    "coordinates": [
-      -71.535,
-      -12.0464
-    ],
-    "importance": 4,
-    "casualties": 800000,
-    "countries": [
-      "Spanish Empire",
-      "Inca Empire"
-    ],
-    "polityIds": [
-      "spanish-americas",
-      "americas-inca-tawantinsuyu"
-    ],
-    "description": "Francisco Pizarro's conquest of the Inca Empire, one of history's most consequential conquests, establishing Spanish colonial rule in South America.",
-    "locations": [],
-    "partOf": [],
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Inca_Empire",
-    "hook": "Francisco Pizarro's conquistadors toppled the Inca Empire through treachery, disease, and superior military tactics.",
-    "narrative": "The Spanish Conquest of the Inca Empire (1532-1572) involved Spanish conquistador Francisco Pizarro and a force of about 170 men conquering a vast empire of 10 million people. Pizarro exploited the Inca civil war between brothers Huascar and Atahualpa. At Cajamarca (1532), Pizarro captured Atahualpa through a deceptive ambush and subsequently executed him despite receiving a room full of gold as ransom. Spanish forces, equipped with firearms, horses, and steel weapons, overwhelmed Inca armies initially. However, Spanish consolidation took decades; resistance continued under Manco Inca (1536-1572) and his descendants. Smallpox, introduced by Europeans, devastated the Inca population. By 1572, the last Inca stronghold fell.",
-    "significance": "The Spanish Conquest of the Inca Empire provided Spain with vast wealth (silver from Potosí mines, estimated at 16,000 tons by the 18th century) that financed Spanish power for centuries. The conquest decimated indigenous populations through warfare, enslavement, and disease (estimated 10 million deaths). The conquest imposed Christianity, Spanish language, and feudal labor systems (encomienda and later hacienda) on the Inca peoples. The conquest fundamentally transformed South America's political, cultural, and economic structure. Peru's indigenous heritage, while suppressed, persisted and influenced post-colonial identity.",
-    "sources": [
       {
         "label": "Clodfelter, Warfare and Armed Conflicts (4th ed., 2017)",
         "url": null
@@ -21312,12 +20966,15 @@
       "France",
       "Paris",
       "Loire Valley",
-      "Burgundy"
+      "Burgundy",
+      "Brittany"
     ],
     "countries": [
       "Catholic France",
       "French Huguenots",
-      "Monarchy"
+      "Monarchy",
+      "French Catholics",
+      "Nobility"
     ],
     "partOf": [],
     "casualties": 4000000,
@@ -21335,44 +20992,10 @@
       {
         "label": "Clodfelter, Warfare and Armed Conflicts (4th ed., 2017)",
         "url": null
-      }
-    ]
-  },
-  {
-    "id": "french-huguenot-wars",
-    "name": "French Wars of Religion - Huguenot Conflicts",
-    "startYear": 1562,
-    "endYear": 1598,
-    "coordinates": [
-      2.3522,
-      48.8566
-    ],
-    "locations": [
-      "France",
-      "Loire Valley",
-      "Brittany"
-    ],
-    "countries": [
-      "French Catholics",
-      "French Huguenots",
-      "Nobility"
-    ],
-    "partOf": [],
-    "casualties": 3000000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/French_Wars_of_Religion",
-    "importance": 4,
-    "description": "Eight civil wars between Catholics and Huguenots devastated France, ending with the Edict of Nantes granting religious tolerance. The wars weakened French power and enabled other European states to rise.",
-    "hook": "Religious violence between Catholic and Reformed faiths triggered nearly 40 years of French civil warfare.",
-    "narrative": "The Wars of Religion (1562-1598) stemmed from the rise of French Protestantism and noble family rivalries. The Guise family championed Catholicism; the Bourbon and Montmorency families supported Huguenot rights. The massacre of Protestants at Wassy (1562) sparked the First War. Eight wars followed, with armies clashing in numerous campaigns (Dreux, Moncontour, Coutras). The St. Bartholomew's massacre (1572) attempted to decapitate the Huguenot leadership but instead solidified Protestant resistance. Naval warfare in the Atlantic complemented land campaigns. Henry of Navarre's survival and military victories made him indispensable; his conversion and subsequent reign as Henry IV established the Bourbon dynasty and the Edict of Nantes.",
-    "significance": "The Wars of Religion killed 2-3 million people and devastated France's economy and population. They established religious toleration as a principle of governance (via the Edict of Nantes). The Bourbon dynasty's rise reshaped European power dynamics. The wars demonstrated how religious schism could fracture states and the necessity of political compromise.",
-    "sources": [
+      },
       {
         "label": "Wikipedia: French Wars of Religion - Huguenot Conflicts",
         "url": "https://en.wikipedia.org/wiki/French_Wars_of_Religion"
-      },
-      {
-        "label": "Clodfelter, Warfare and Armed Conflicts (4th ed., 2017)",
-        "url": null
       }
     ]
   },
@@ -21727,51 +21350,28 @@
     ],
     "locations": [
       "Netherlands",
-      "Low Countries"
-    ],
-    "countries": [
-      "Dutch Republic",
-      "Spanish Empire"
-    ],
-    "polityIds": [
-      "dutch-republic",
-      "spanish-americas"
-    ],
-    "partOf": [],
-    "casualties": 500000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Eighty_Years%27_War",
-    "importance": 4,
-    "description": "80-year conflict establishing Dutch independence from Spain.",
-    "id": "eighty-years-war"
-  },
-  {
-    "id": "dutch-revolt-start",
-    "name": "Eighty Years' War - Revolt of the Netherlands",
-    "startYear": 1568,
-    "endYear": 1648,
-    "coordinates": [
-      5.2913,
-      52.1326
-    ],
-    "locations": [
-      "Netherlands",
+      "Low Countries",
       "Flanders",
       "Spanish Netherlands"
     ],
     "countries": [
+      "Dutch Republic",
+      "Spanish Empire",
       "Spain",
       "Dutch Rebels",
       "England"
     ],
     "polityIds": [
+      "dutch-republic",
       "spanish-americas",
       "kingdom-of-england"
     ],
     "partOf": [],
-    "casualties": 1000000,
+    "casualties": 500000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Eighty_Years%27_War",
     "importance": 4,
     "description": "The Dutch Revolt against Spanish rule initiated an 80-year conflict that resulted in Dutch independence and the rise of the Dutch as a major naval and commercial power. This struggle profoundly shaped European history and colonialism.",
+    "id": "eighty-years-war",
     "hook": "Dutch rebels fought Spanish rule for 80 years, establishing an independent Dutch republic and a major sea power.",
     "narrative": "The Eighty Years' War (1568-1648) began as a revolt of the Dutch Netherlands against Spanish Habsburg rule. The Dutch, motivated by religious (Calvinist Protestant) and economic grievances, rebelled under leaders like William of Orange. The conflict combined land warfare in the Low Countries with naval conflicts across the Atlantic and Mediterranean. The Dutch developed superior naval technology and tactics, enabling them to project power globally. The Spanish Army of Flanders was one of Europe's finest armies, but Dutch resilience and resourcefulness enabled the Northern Netherlands to eventually establish independence. The Peace of Westphalia (1648) recognized Dutch independence, making the Dutch Republic a sovereign nation.",
     "significance": "The Eighty Years' War resulted in the establishment of the Dutch Republic, a powerful European nation and major sea power. Dutch victory demonstrated that sustained resistance could overthrow established empires. The war's outcome established Protestantism in northern Europe and enabled Dutch religious pluralism. Dutch naval and commercial dominance in the 17th century was a direct consequence of their military victory. The war reshaped European power dynamics and established the Netherlands as a major colonial power.",
@@ -21842,59 +21442,6 @@
     "description": "Oda Nobunaga's campaign against Azai clan."
   },
   {
-    "id": "cyprus-war-1570",
-    "name": "Cyprus War (Ottoman-Venetian)",
-    "startYear": 1570,
-    "endYear": 1573,
-    "coordinates": [
-      33.0,
-      34.5
-    ],
-    "locations": [
-      "Cyprus"
-    ],
-    "countries": [
-      "Ottoman Empire",
-      "Venice"
-    ],
-    "polityIds": [
-      "ottoman-peak",
-      "europe-venetian-republic"
-    ],
-    "partOf": [],
-    "casualties": 100000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Cypriot_War_(1570%E2%80%931573)",
-    "importance": 3,
-    "description": "Ottoman conquest of Cyprus from Venice, establishing Ottoman control of eastern Mediterranean."
-  },
-  {
-    "id": "ottoman-conquest-cyprus",
-    "name": "Ottoman Conquest of Cyprus",
-    "startYear": 1570,
-    "endYear": 1573,
-    "coordinates": [
-      33.4343,
-      35.1264
-    ],
-    "locations": [
-      "Cyprus",
-      "Mediterranean"
-    ],
-    "countries": [
-      "Ottoman Empire",
-      "Venice"
-    ],
-    "polityIds": [
-      "ottoman-peak",
-      "europe-venetian-republic"
-    ],
-    "partOf": [],
-    "casualties": 100000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ottoman_conquest_of_Cyprus",
-    "importance": 2,
-    "description": "Ottoman forces conquered Cyprus from Venice despite Christian naval victory at Lepanto, establishing Ottoman control of the eastern Mediterranean. Cyprus remained Ottoman for over 300 years."
-  },
-  {
     "id": "ottoman-venetian-war-1570",
     "name": "Third Venetian-Ottoman War",
     "startYear": 1570,
@@ -21924,7 +21471,7 @@
     "casualties": 100000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Venetian%E2%80%93Ottoman_War_(1570%E2%80%931573)",
     "importance": 3,
-    "description": "Ottoman forces conquered Cyprus from Venice, though the Holy League achieved a naval victory at Lepanto. Despite Lepanto, Ottoman naval power recovered and Venice had to cede Cyprus."
+    "description": "Ottoman forces conquered Cyprus from Venice despite Christian naval victory at Lepanto, establishing Ottoman control of the eastern Mediterranean. Cyprus remained Ottoman for over 300 years."
   },
   {
     "id": "kanokatsina-wars",
@@ -21976,7 +21523,9 @@
       "europe-venetian-republic",
       "papal-states"
     ],
-    "partOf": [],
+    "partOf": [
+      "ottoman-venetian-war-1570"
+    ],
     "casualties": 50000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Lepanto",
     "importance": 4,
@@ -22491,33 +22040,6 @@
     "locations": [
       "Atlantic",
       "Spain",
-      "England"
-    ],
-    "countries": [
-      "England",
-      "Spain"
-    ],
-    "polityIds": [
-      "kingdom-of-england",
-      "spanish-americas"
-    ],
-    "partOf": [],
-    "casualties": 100000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Anglo-Spanish_War_(1585%E2%80%9604)",
-    "importance": 3,
-    "description": "Conflict ending Spanish naval supremacy with English victory.",
-    "id": "anglo-spanish-war-1585-1604"
-  },
-  {
-    "id": "anglo-spanish-armada",
-    "name": "Anglo-Spanish War - Spanish Armada",
-    "startYear": 1585,
-    "endYear": 1604,
-    "coordinates": [
-      -9.0226,
-      51.5085
-    ],
-    "locations": [
       "England",
       "Atlantic Ocean",
       "Caribbean"
@@ -22533,10 +22055,11 @@
       "dutch-republic"
     ],
     "partOf": [],
-    "casualties": 300000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Spanish_Armada",
+    "casualties": 100000,
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Anglo-Spanish_War_(1585%E2%80%9604)",
     "importance": 4,
-    "description": "Spanish King Philip II's attempt to invade England with the Spanish Armada was defeated by English forces and storms, establishing English naval supremacy. This victory marked England's emergence as a major naval power."
+    "description": "Spanish King Philip II's attempt to invade England with the Spanish Armada was defeated by English forces and storms, establishing English naval supremacy. This victory marked England's emergence as a major naval power.",
+    "id": "anglo-spanish-war-1585-1604"
   },
   {
     "name": "Dutch-Spanish Wars",
@@ -22836,48 +22359,6 @@
     "description": "Rebellion in northwest China during late Ming period."
   },
   {
-    "id": "imjin-war-korean-perspective",
-    "name": "Imjin War (Korean Perspective)",
-    "startYear": 1592,
-    "endYear": 1598,
-    "coordinates": [
-      128.55,
-      37.27
-    ],
-    "locations": [
-      "Korea",
-      "Joseon",
-      "Seoul"
-    ],
-    "countries": [
-      "Joseon Korea",
-      "Japan",
-      "Ming China"
-    ],
-    "polityIds": [
-      "joseon-dynasty",
-      "ming-dynasty-1400"
-    ],
-    "partOf": [],
-    "casualties": 1000000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Imjin_War",
-    "importance": 4,
-    "description": "Japanese invasions devastating Korea. Joseon and Ming alliance eventually expelled Japanese forces.",
-    "hook": "Japanese invasion of Korea in 1592 devastated the peninsula and demonstrated Japanese military ambitions.",
-    "narrative": "Toyotomi Hideyoshi, Japan's unifier, invaded Korea (1592-1598) with 158,000 troops as a stepping stone to conquer China. The Japanese expeditionary force, led by generals Kato Kiyomasa and Konishi Yukinaga, rapidly conquered Korea despite fierce resistance from Korean forces and Ming Chinese intervention. Korean General Yi Sun-sin conducted devastating naval campaigns using the geobukseon (turtle ship), sinking Japanese supply ships and disrupting logistics. The Korean resistance, though ultimately unsuccessful militarily, prevented Japanese consolidation of territory. Chinese Ming forces invaded Korea to support the Korean king; the combined Chinese-Korean forces gradually pushed the Japanese out by 1598. The war devastated Korea: famine, disease, and destruction of infrastructure killed over 1 million people.",
-    "significance": "The Imjin War demonstrated Japanese military capability and Hideyoshi's expansionist ambitions, which ended with his death in 1598. The war devastated Korea economically and militarily, weakening the Joseon Dynasty. Korean resistance—particularly Yi Sun-sin's naval victories—influenced subsequent Korean military tradition. The war demonstrated the effectiveness of the geobukseon and influenced ship design in East Asia. The conflict reinforced Korean-Chinese alliance against Japanese expansion.",
-    "sources": [
-      {
-        "label": "Wikipedia: Imjin War (Korean Perspective)",
-        "url": "https://en.wikipedia.org/wiki/Imjin_War"
-      },
-      {
-        "label": "Clodfelter, Warfare and Armed Conflicts (4th ed., 2017)",
-        "url": null
-      }
-    ]
-  },
-  {
     "id": "korean-invasions-toyotomi",
     "name": "Japanese Invasions of Korea",
     "startYear": 1592,
@@ -22889,12 +22370,16 @@
     "locations": [
       "Korea",
       "Japan",
-      "Busan"
+      "Busan",
+      "Joseon",
+      "Seoul"
     ],
     "countries": [
       "Japan",
       "Korea",
-      "Ming Dynasty"
+      "Ming Dynasty",
+      "Joseon Korea",
+      "Ming China"
     ],
     "polityIds": [
       "joseon-dynasty",
@@ -22903,45 +22388,20 @@
     "partOf": [],
     "casualties": 300000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Japanese_invasions_of_Korea_(1592%E2%80%931598)",
-    "importance": 3,
-    "description": "Toyotomi Hideyoshi's invasions of Korea that devastated the peninsula despite eventual failure."
-  },
-  {
-    "id": "korean-war-resistance-1592",
-    "name": "Korean Resistance to Japanese Invasion (1592-1598)",
-    "startYear": 1592,
-    "endYear": 1598,
-    "coordinates": [
-      128.0,
-      37.0
-    ],
-    "locations": [
-      "Korea"
-    ],
-    "countries": [
-      "Korea",
-      "Japan",
-      "Ming China"
-    ],
-    "polityIds": [
-      "joseon-dynasty",
-      "ming-dynasty-1400"
-    ],
-    "partOf": [],
-    "casualties": 500000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Imjin_War",
     "importance": 4,
     "description": "Korean naval victories and Chinese intervention during Japanese invasions, contributing to Japanese ultimate failure.",
-    "hook": "Koreans mounted fierce resistance to Japanese invasion, with Admiral Yi Sun-sin becoming a national hero.",
-    "narrative": "Toyotomi Hideyoshi's invasion force of 158,000 soldiers invaded Korea in 1592, expecting easy conquest. Korean forces, initially scattered and disorganized, gradually mobilized resistance. Key Korean generals included Yi Sun-sin (navy) and Yi Il (army). Yi Sun-sin's naval victories against the Japanese invasions were particularly devastating: the Japanese lost hundreds of ships carrying supplies and reinforcements. Korean guerrilla warfare in the mountains and effective naval blockades made Japanese occupation untenable. Ming Chinese forces, concerned about Japanese proximity to China, invaded Korea with 40,000 troops in 1592, supporting Korean resistance. The combined Chinese-Korean forces pushed the Japanese out by 1598. Over 1 million Koreans died; infrastructure was devastated.",
-    "significance": "Korean resistance demonstrated the power of military innovation (the geobukseon) and guerrilla warfare against invasion. Yi Sun-sin became a national hero, his legacy enduring in Korean military tradition. The war's outcome prevented Japanese conquest of Korea and demonstrated the limits of Hideyoshi's expansion. The war devastated Korea but reinforced Korean national identity. The conflict demonstrated the importance of naval power and supply lines in military campaigns.",
-    "casualtyRange": {
-      "low": 100000,
-      "high": 1000000,
-      "source": "Japanese and Korean chronicles; Clodfelter",
-      "notes": "Korean dead incl. famine often cited as ~1M; combat deaths far lower"
-    },
+    "hook": "Japanese invasion of Korea in 1592 devastated the peninsula and demonstrated Japanese military ambitions.",
+    "narrative": "Toyotomi Hideyoshi, Japan's unifier, invaded Korea (1592-1598) with 158,000 troops as a stepping stone to conquer China. The Japanese expeditionary force, led by generals Kato Kiyomasa and Konishi Yukinaga, rapidly conquered Korea despite fierce resistance from Korean forces and Ming Chinese intervention. Korean General Yi Sun-sin conducted devastating naval campaigns using the geobukseon (turtle ship), sinking Japanese supply ships and disrupting logistics. The Korean resistance, though ultimately unsuccessful militarily, prevented Japanese consolidation of territory. Chinese Ming forces invaded Korea to support the Korean king; the combined Chinese-Korean forces gradually pushed the Japanese out by 1598. The war devastated Korea: famine, disease, and destruction of infrastructure killed over 1 million people.",
+    "significance": "The Imjin War demonstrated Japanese military capability and Hideyoshi's expansionist ambitions, which ended with his death in 1598. The war devastated Korea economically and militarily, weakening the Joseon Dynasty. Korean resistance—particularly Yi Sun-sin's naval victories—influenced subsequent Korean military tradition. The war demonstrated the effectiveness of the geobukseon and influenced ship design in East Asia. The conflict reinforced Korean-Chinese alliance against Japanese expansion.",
     "sources": [
+      {
+        "label": "Wikipedia: Imjin War (Korean Perspective)",
+        "url": "https://en.wikipedia.org/wiki/Imjin_War"
+      },
+      {
+        "label": "Clodfelter, Warfare and Armed Conflicts (4th ed., 2017)",
+        "url": null
+      },
       {
         "label": "Wikipedia: Imjin War",
         "url": "https://en.wikipedia.org/wiki/Imjin_War"
@@ -22954,7 +22414,13 @@
         "label": "Clodfelter, Warfare and Armed Conflicts (4th ed., 2017)",
         "url": ""
       }
-    ]
+    ],
+    "casualtyRange": {
+      "low": 100000,
+      "high": 1000000,
+      "source": "Japanese and Korean chronicles; Clodfelter",
+      "notes": "Korean dead incl. famine often cited as ~1M; combat deaths far lower"
+    }
   },
   {
     "id": "cambodian-spanish-war",
@@ -24157,58 +23623,6 @@
     ]
   },
   {
-    "id": "ming-qing-transition",
-    "name": "Ming-Qing Transition",
-    "startYear": 1618,
-    "endYear": 1683,
-    "coordinates": [
-      125.35,
-      43.9
-    ],
-    "locations": [
-      "China",
-      "Manchuria",
-      "Ming territory"
-    ],
-    "countries": [
-      "Ming Dynasty",
-      "Qing Dynasty",
-      "Later Jin"
-    ],
-    "polityIds": [
-      "ming-dynasty-1400",
-      "qing-dynasty-1790"
-    ],
-    "partOf": [],
-    "casualties": 2000000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing",
-    "importance": 4,
-    "description": "Manchu conquest of Ming Dynasty. Included Kangxi suppression of Three Feudatories, establishing Qing hegemony.",
-    "hook": "Jurchen invaders conquered the Ming Dynasty, establishing Qing rule and redrawing China's borders.",
-    "narrative": "The Qing Conquest (1618-1683) saw Jurchen armies under Nurhaci and Hong Taiji gradually conquer Ming-held territories. The Ming's collapse was expedited by peasant rebellions, particularly Li Zicheng's revolt (1644), which sacked Beijing. Jurchen general Dorgon invited to suppress the rebellion, instead conquered the empire. The Kangxi Emperor (r. 1661-1722) solidified Qing rule, suppressing the Three Feudatories Rebellion (1673-1681) and reclaiming Taiwan from the Ming loyalist Zheng Chenggong's family. The transition involved decades of warfare, plague, and famine; millions died.",
-    "significance": "The transition established the Qing Dynasty, which would rule China for nearly 300 years. The Qing became the most extensive empire in Chinese history, incorporating Xinjiang, Tibet, and Mongolia. The transition marked the last conquest of China by an external power (until Western imperialism). The Qing's adoption of Han administrative practices created a hybrid Jurchen-Han empire.",
-    "casualtyRange": {
-      "low": 500000,
-      "high": 2000000,
-      "source": "Chinese historical records; Clodfelter",
-      "notes": "1618-1683; overlaps with Manchu conquest"
-    },
-    "sources": [
-      {
-        "label": "Wikipedia: Fall of Ming Dynasty",
-        "url": "https://en.wikipedia.org/wiki/Ming_dynasty#Fall"
-      },
-      {
-        "label": "Britannica: Ming-Qing Transition",
-        "url": "https://www.britannica.com/topic/Qing-dynasty"
-      },
-      {
-        "label": "Clodfelter, Warfare and Armed Conflicts (4th ed., 2017)",
-        "url": ""
-      }
-    ]
-  },
-  {
     "id": "qing-conquest-ming",
     "name": "Qing Conquest of Ming China",
     "startYear": 1618,
@@ -24220,12 +23634,14 @@
     "locations": [
       "China",
       "Beijing",
-      "Manchuria"
+      "Manchuria",
+      "Ming territory"
     ],
     "countries": [
       "Qing Dynasty",
       "Ming Dynasty",
-      "Manchu"
+      "Manchu",
+      "Later Jin"
     ],
     "polityIds": [
       "qing-dynasty-1790",
@@ -24244,7 +23660,21 @@
     },
     "hook": "Jurchen cavalry overthrew the Ming Dynasty, establishing the Qing and China's final imperial regime.",
     "narrative": "The Jurchen, a forest people organized by Nurhaci and Hong Taiji, invaded Ming-held territory from the 1610s onward. The Ming, distracted by Manchu invasions and internal rebellions (Li Zicheng's peasant revolt, 1644), crumbled. When Li Zicheng took Beijing, the Ming called on Jurchen general Dorgon for aid. Dorgon's Qing armies defeated Li and then consolidated control southward over two decades. The Kangxi Emperor's long reign (1661-1722) stabilized Qing rule and suppressed the Three Feudatories Rebellion (1673-1681). Zheng Chenggong and his heirs held Taiwan until 1662.",
-    "significance": "The conquest established the Qing Dynasty as China's final imperial power, lasting to 1912. Qing territorial expansion encompassed Xinjiang, Tibet, and Mongolia. The conquest created a multi-ethnic empire ruled by a Jurchen minority that gradually assimilated Han institutions. The Qing's 'China' became the template for modern Chinese national borders."
+    "significance": "The conquest established the Qing Dynasty as China's final imperial power, lasting to 1912. Qing territorial expansion encompassed Xinjiang, Tibet, and Mongolia. The conquest created a multi-ethnic empire ruled by a Jurchen minority that gradually assimilated Han institutions. The Qing's 'China' became the template for modern Chinese national borders.",
+    "sources": [
+      {
+        "label": "Wikipedia: Fall of Ming Dynasty",
+        "url": "https://en.wikipedia.org/wiki/Ming_dynasty#Fall"
+      },
+      {
+        "label": "Britannica: Ming-Qing Transition",
+        "url": "https://www.britannica.com/topic/Qing-dynasty"
+      },
+      {
+        "label": "Clodfelter, Warfare and Armed Conflicts (4th ed., 2017)",
+        "url": ""
+      }
+    ]
   },
   {
     "id": "polish-ottoman-war-1620",
@@ -25152,33 +24582,6 @@
     ],
     "locations": [
       "Crete",
-      "Mediterranean"
-    ],
-    "countries": [
-      "Ottoman Empire",
-      "Venice"
-    ],
-    "polityIds": [
-      "ottoman-peak",
-      "europe-venetian-republic"
-    ],
-    "partOf": [],
-    "casualties": 200000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Cretan_War",
-    "importance": 3,
-    "description": "A 24-year conflict resulted in Ottoman conquest of Crete from Venice, completing Ottoman dominance of the Mediterranean. Though Venice maintained naval strength, it lost its last major Mediterranean possession to the Ottomans."
-  },
-  {
-    "id": "ottoman-venetian-crete-extended",
-    "name": "Cretan War Extended Campaigns",
-    "startYear": 1645,
-    "endYear": 1669,
-    "coordinates": [
-      25.1342,
-      35.1264
-    ],
-    "locations": [
-      "Crete",
       "Mediterranean",
       "Aegean"
     ],
@@ -25193,10 +24596,10 @@
       "papal-states"
     ],
     "partOf": [],
-    "casualties": 250000,
+    "casualties": 200000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Cretan_War",
     "importance": 3,
-    "description": "A 24-year conflict over Crete resulted in Ottoman conquest of the island from Venice after prolonged sieges. This war demonstrated Ottoman ability to exhaust and defeat a major European power."
+    "description": "A 24-year conflict resulted in Ottoman conquest of Crete from Venice, completing Ottoman dominance of the Mediterranean. Though Venice maintained naval strength, it lost its last major Mediterranean possession to the Ottomans."
   },
   {
     "id": "battle-of-kombi",
@@ -25567,7 +24970,9 @@
       52.0
     ],
     "locations": [
-      "Poland"
+      "Poland",
+      "Sweden",
+      "Baltic"
     ],
     "countries": [
       "Sweden",
@@ -25582,34 +24987,6 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Deluge_(history)",
     "importance": 4,
     "description": "Swedish invasion of Poland-Lithuania, devastating the region and demonstrating Swedish power, but ultimately Swedish withdrawal."
-  },
-  {
-    "name": "Polish-Swedish War",
-    "startYear": 1655,
-    "endYear": 1660,
-    "coordinates": [
-      20.0,
-      52.0
-    ],
-    "locations": [
-      "Poland",
-      "Sweden",
-      "Baltic"
-    ],
-    "countries": [
-      "Poland",
-      "Sweden"
-    ],
-    "polityIds": [
-      "poland-lithuania",
-      "swedish-empire"
-    ],
-    "partOf": [],
-    "casualties": 100000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Deluge_(history)",
-    "importance": 3,
-    "description": "Swedish invasion of Poland during Polish weakness.",
-    "id": "polish-swedish-war"
   },
   {
     "id": "first-khoikhoi-dutch-war",
@@ -26273,26 +25650,6 @@
       "Wampanoag Confederation"
     ],
     "description": "Widespread uprising by indigenous peoples led by Metacom (King Philip) against colonial expansion in New England.",
-    "locations": [],
-    "partOf": [],
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/King_Philip%27s_War"
-  },
-  {
-    "id": "metacom-war",
-    "name": "Metacom's War (King Philip's War regional view)",
-    "startYear": 1675,
-    "endYear": 1678,
-    "coordinates": [
-      -71.3824,
-      41.824
-    ],
-    "importance": 3,
-    "casualties": 5000,
-    "countries": [
-      "Colonial New England",
-      "Wampanoag Confederation"
-    ],
-    "description": "Major indigenous uprising against colonial expansion in New England.",
     "locations": [],
     "partOf": [],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/King_Philip%27s_War"
@@ -27263,7 +26620,8 @@
       "Baltic region",
       "Poland",
       "Sweden",
-      "Russia"
+      "Russia",
+      "Baltic"
     ],
     "countries": [
       "Russia",
@@ -27285,38 +26643,6 @@
     "hook": "1700-1721 conflict established Russia as Baltic major power and displaced Sweden from northern European hegemony.",
     "narrative": "Peter the Great of Russia fought Sweden for Baltic dominance. The war involved major battles at Narva, Poltava, and numerous campaigns. Russian military modernization under Peter proved superior. Sweden's decline was irreversible.",
     "significance": "Great Northern War established Russia as a major European power. Swedish decline presaged Russian emergence as dominant Baltic power."
-  },
-  {
-    "id": "swedish-great-northern-war",
-    "name": "Swedish Great Northern War",
-    "startYear": 1700,
-    "endYear": 1721,
-    "coordinates": [
-      25.2797,
-      54.6872
-    ],
-    "locations": [
-      "Baltic",
-      "Sweden",
-      "Russia",
-      "Poland"
-    ],
-    "countries": [
-      "Sweden",
-      "Russia",
-      "Poland",
-      "Denmark"
-    ],
-    "polityIds": [
-      "swedish-empire",
-      "russian-empire",
-      "poland-lithuania"
-    ],
-    "partOf": [],
-    "casualties": 300000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Northern_War",
-    "importance": 4,
-    "description": "Sweden's long war against Russia and allied powers resulted in the loss of Baltic dominance and territories to Russia. Sweden remained a major power but never recovered former Baltic hegemony."
   },
   {
     "id": "mwanga-i-of-buganda-s-wars",
@@ -27477,32 +26803,6 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Hyderabad_State",
     "importance": 2,
     "description": "British conflicts with Hyderabad State over control."
-  },
-  {
-    "name": "War of Spanish Succession - Extended",
-    "startYear": 1701,
-    "endYear": 1714,
-    "coordinates": [
-      -3.0,
-      40.0
-    ],
-    "locations": [
-      "Spain",
-      "Europe"
-    ],
-    "countries": [
-      "France",
-      "Austria"
-    ],
-    "polityIds": [
-      "kingdom-of-france"
-    ],
-    "partOf": [],
-    "casualties": 400000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/War_of_Spanish_Succession",
-    "importance": 3,
-    "description": "13-year European conflict over Spanish throne.",
-    "id": "war-of-spanish-succession-extended"
   },
   {
     "id": "war-spanish-succession",
@@ -29153,54 +28453,6 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Pontiac%27s_War"
   },
   {
-    "name": "Russo-Circassian Genocide",
-    "startYear": 1763,
-    "endYear": 1864,
-    "coordinates": [
-      40.0,
-      43.0
-    ],
-    "locations": [
-      "Caucasus"
-    ],
-    "countries": [
-      "Russian Empire",
-      "Circassians"
-    ],
-    "polityIds": [
-      "russian-empire"
-    ],
-    "partOf": [],
-    "casualties": 1500000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Russo-Circassian_War",
-    "importance": 4,
-    "description": "Century-long conflict resulting in genocide of Circassian people.",
-    "id": "russo-circassian-genocide",
-    "hook": "Russian expansion into the Caucasus resulted in the genocide of the Circassian people and their forced exile.",
-    "narrative": "The Russo-Circassian War (1763-1864) was a 101-year conflict between the Russian Empire and the Circassian peoples of the North Caucasus. The Circassians, defending their homeland, resisted Russian military expansion with guerrilla tactics. The Russian strategy included scorched-earth policies, forced deportations, and massacres. By 1864, the Russian Army defeated the last Circassian resistance and expelled the surviving Circassian population. Approximately 1-1.5 million Circassians were killed or exiled to the Ottoman Empire and beyond. The depopulation allowed Russian settlers to colonize the region.",
-    "significance": "The Russo-Circassian War resulted in what many historians consider a genocide. The conflict demonstrates the human cost of imperial expansion and the destruction of indigenous populations. The mass exile created a Circassian diaspora across the Middle East and other regions. The conquest solidified Russian control over the Caucasus but created lasting resentment among surviving Circassians. The conflict remains contested in international debates about genocide recognition.",
-    "casualtyRange": {
-      "low": 300000,
-      "high": 1500000,
-      "source": "Rummel; Circassian archives; Russian sources",
-      "notes": "1763-1864; genocide in Caucasus"
-    },
-    "sources": [
-      {
-        "label": "Wikipedia: Russo-Circassian War",
-        "url": "https://en.wikipedia.org/wiki/Russo-Circassian_War"
-      },
-      {
-        "label": "Britannica: Circassians",
-        "url": "https://www.britannica.com/topic/Circassians"
-      },
-      {
-        "label": "Rummel: Death by Government",
-        "url": ""
-      }
-    ]
-  },
-  {
     "name": "Russo-Circassian War",
     "startYear": 1763,
     "endYear": 1864,
@@ -29213,7 +28465,8 @@
     ],
     "countries": [
       "Russian Empire",
-      "Circassian peoples"
+      "Circassian peoples",
+      "Circassians"
     ],
     "polityIds": [
       "russian-empire"
@@ -29222,7 +28475,7 @@
     "casualties": 1500000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Russo-Circassian_War",
     "importance": 4,
-    "description": "Century-long conflict establishing Russian control of Caucasus.",
+    "description": "Century-long conflict resulting in genocide of Circassian people.",
     "id": "russo-circassian-war",
     "hook": "A century-long Russian conquest of the North Caucasus destroyed the Circassian civilization through warfare and forced exile.",
     "narrative": "The Russo-Circassian War (1763-1864) was the Russian Empire's campaign to subjugate the Caucasus region. The Circassians, a sophisticated confederation of peoples, mounted fierce resistance under leaders like Imam Shamil. Russian strategy combined military campaigns with deportations of non-compliant populations. Major Russian offensives included General Yermolov's campaigns (1816-1826) and subsequent drives to the Black Sea coast. The conflict introduced new military technologies and tactics; the Russian Army deployed artillery, fortifications, and coordinated maneuvers against guerrilla resistance. By 1864, Russian forces secured the entire region, though Circassian resistance continued sporadically.",
@@ -29470,34 +28723,6 @@
     "description": "Ali Bey al-Kabir's revolt declaring Egyptian independence and invading Ottoman Syria with Zahir al-Umar."
   },
   {
-    "id": "russo-ottoman-war-1768",
-    "name": "Russo-Ottoman War",
-    "startYear": 1768,
-    "endYear": 1774,
-    "coordinates": [
-      41.4041,
-      44.6521
-    ],
-    "locations": [
-      "Crimea",
-      "Black Sea",
-      "Balkans"
-    ],
-    "countries": [
-      "Russia",
-      "Ottoman Empire"
-    ],
-    "polityIds": [
-      "russian-empire",
-      "ottoman-late"
-    ],
-    "partOf": [],
-    "casualties": 200000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Russo-Turkish_War_(1768%E2%80%931774)",
-    "importance": 3,
-    "description": "Russian forces defeated the Ottoman Empire, gaining control of the Crimea and establishing Russian access to the Black Sea. This victory marked the beginning of Ottoman decline and Russian expansion southward."
-  },
-  {
     "name": "Russo-Turkish War (1768-1774)",
     "startYear": 1768,
     "endYear": 1774,
@@ -29507,11 +28732,14 @@
     ],
     "locations": [
       "Ottoman Empire",
-      "Black Sea"
+      "Black Sea",
+      "Crimea",
+      "Balkans"
     ],
     "countries": [
       "Russian Empire",
-      "Ottoman Empire"
+      "Ottoman Empire",
+      "Russia"
     ],
     "polityIds": [
       "russian-empire",
@@ -29521,7 +28749,7 @@
     "casualties": 100000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Russo-Turkish_War_(1768%E2%80%931774)",
     "importance": 3,
-    "description": "War establishing Russian dominance over Ottoman Empire.",
+    "description": "Russian forces defeated the Ottoman Empire, gaining control of the Crimea and establishing Russian access to the Black Sea. This victory marked the beginning of Ottoman decline and Russian expansion southward.",
     "id": "russo-turkish-war-1768-1774"
   },
   {
@@ -30482,32 +29710,6 @@
     ]
   },
   {
-    "id": "french-revolution-wars-1792",
-    "name": "French Revolution Wars",
-    "startYear": 1792,
-    "endYear": 1802,
-    "coordinates": [
-      2.5,
-      46.0
-    ],
-    "locations": [
-      "France",
-      "Europe"
-    ],
-    "countries": [
-      "France",
-      "Coalition powers"
-    ],
-    "polityIds": [
-      "kingdom-of-france"
-    ],
-    "partOf": [],
-    "casualties": 750000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/French_Revolutionary_Wars",
-    "importance": 4,
-    "description": "Conflicts arising from French Revolution with external powers attempting to suppress revolutionary government, ending with French dominance under Napoleon."
-  },
-  {
     "id": "french-revolution-wars",
     "name": "French Revolutionary Wars",
     "startYear": 1792,
@@ -30528,7 +29730,8 @@
       "Prussia",
       "United Kingdom",
       "Russia",
-      "Spain"
+      "Spain",
+      "Coalition powers"
     ],
     "polityIds": [
       "kingdom-of-france",
@@ -31406,11 +30609,14 @@
     ],
     "locations": [
       "Ngazargamu",
-      "Lake Chad"
+      "Lake Chad",
+      "Kanem-Bornu"
     ],
     "countries": [
       "Bornu Empire",
-      "Sokoto Caliphate"
+      "Sokoto Caliphate",
+      "Bornu Empire (al-Kanemi)",
+      "Sokoto jihadists"
     ],
     "polityIds": [
       "africa-sokoto-caliphate"
@@ -31419,7 +30625,17 @@
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Muhammad_al-Amin_al-Kanemi",
     "importance": 3,
-    "description": "Muhammad al-Kanemi's mobilization that drove Sokoto forces out of Bornu and re-founded the Bornu state at Kukawa."
+    "description": "After Fulani jihadists sacked the Bornu capital Ngazargamu in 1808, the scholar-warrior Muhammad al-Amin al-Kanemi rallied resistance, halted the Sokoto jihad's eastward expansion, and became Bornu's effective ruler.",
+    "sources": [
+      {
+        "label": "Wikipedia: Muhammad al-Amin al-Kanemi",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_al-Amin_al-Kanemi"
+      },
+      {
+        "label": "Histories of Kanem-Bornu",
+        "url": null
+      }
+    ]
   },
   {
     "id": "peninsular-war",
@@ -32227,7 +31443,8 @@
       "United Kingdom",
       "Netherlands",
       "Prussia",
-      "Austria"
+      "Austria",
+      "Coalition"
     ],
     "polityIds": [
       "british-empire-1815",
@@ -32240,29 +31457,6 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Hundred_Days",
     "importance": 4,
     "description": "Napoleon's brief return to power after escape from Elba. Ended with his defeat at Waterloo and final exile."
-  },
-  {
-    "name": "Hundred Days Campaign",
-    "startYear": 1815,
-    "endYear": 1815,
-    "coordinates": [
-      2.3,
-      50.5
-    ],
-    "locations": [
-      "France",
-      "Belgium"
-    ],
-    "countries": [
-      "France",
-      "Coalition"
-    ],
-    "partOf": [],
-    "casualties": 100000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Hundred_Days",
-    "importance": 3,
-    "description": "Napoleon's final campaign ending with defeat at Waterloo.",
-    "id": "hundred-days-campaign"
   },
   {
     "id": "second-barbary-war",
@@ -35432,35 +34626,6 @@
     ]
   },
   {
-    "id": "americas-apache-raids-frontier-1850",
-    "name": "Apache Raids on US-Mexico Frontier",
-    "startYear": 1850,
-    "endYear": 1886,
-    "coordinates": [
-      -110.5,
-      32.0
-    ],
-    "locations": [
-      "Arizona",
-      "New Mexico",
-      "Mexico"
-    ],
-    "countries": [
-      "United States",
-      "Mexico",
-      "Apache people"
-    ],
-    "polityIds": [
-      "americas-united-states-1860",
-      "americas-mexico-1848"
-    ],
-    "partOf": [],
-    "casualties": null,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Apache_Wars",
-    "importance": 3,
-    "description": "Decades of Apache cross-border raids against settlers and military installations. Intensified after gold rushes; continued even after US forts established."
-  },
-  {
     "id": "soninkemarabout-wars",
     "name": "Soninke–Marabout Wars",
     "startYear": 1850,
@@ -35681,13 +34846,20 @@
     "casualties": 5000,
     "countries": [
       "United States",
-      "Apache Nations"
+      "Apache Nations",
+      "Mexico",
+      "Apache people"
     ],
     "polityIds": [
-      "americas-united-states-1860"
+      "americas-united-states-1860",
+      "americas-mexico-1848"
     ],
-    "description": "Long series of conflicts between US and Apache peoples over southwestern territories, ending with Geronimo's surrender.",
-    "locations": [],
+    "description": "Decades of Apache cross-border raids against settlers and military installations. Intensified after gold rushes; continued even after US forts established.",
+    "locations": [
+      "Arizona",
+      "New Mexico",
+      "Mexico"
+    ],
     "partOf": [],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Apache_Wars"
   },
@@ -35872,7 +35044,9 @@
     "polityIds": [
       "russian-empire"
     ],
-    "partOf": [],
+    "partOf": [
+      "crimean-war"
+    ],
     "casualties": 200000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Siege_of_Sevastopol_(1854%E2%80%931855)",
     "importance": 3,
@@ -36891,31 +36065,6 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Dakota_War_of_1862"
   },
   {
-    "name": "Dungan Rebellion",
-    "startYear": 1862,
-    "endYear": 1877,
-    "coordinates": [
-      104.0,
-      37.0
-    ],
-    "locations": [
-      "China"
-    ],
-    "countries": [
-      "Qing Dynasty",
-      "Dungan Muslims"
-    ],
-    "polityIds": [
-      "qing-dynasty-1790"
-    ],
-    "partOf": [],
-    "casualties": 100000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Dungan_Rebellion",
-    "importance": 3,
-    "description": "Muslim minority rebellion against Qing rule in northwestern China.",
-    "id": "dungan-rebellion"
-  },
-  {
     "id": "dungan-revolt",
     "name": "Dungan Revolt",
     "startYear": 1862,
@@ -36928,7 +36077,8 @@
       "Northwest China",
       "Shaanxi",
       "Gansu",
-      "Xinjiang"
+      "Xinjiang",
+      "China"
     ],
     "countries": [
       "Qing Dynasty",
@@ -37116,31 +36266,6 @@
     "importance": 2,
     "description": "Conflict between Spain and South American republics.",
     "id": "chincha-islands-war"
-  },
-  {
-    "id": "triple-alliance-war-detail",
-    "name": "Paraguay's Struggle (Triple Alliance)",
-    "startYear": 1864,
-    "endYear": 1870,
-    "coordinates": [
-      -57.5759,
-      -25.2637
-    ],
-    "importance": 3,
-    "casualties": 400000,
-    "countries": [
-      "Paraguay",
-      "Brazil",
-      "Argentina",
-      "Uruguay"
-    ],
-    "polityIds": [
-      "americas-empire-of-brazil"
-    ],
-    "description": "Detailed view of Triple Alliance War's impacts.",
-    "locations": [],
-    "partOf": [],
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/War_of_the_Triple_Alliance"
   },
   {
     "id": "war-of-triple-alliance",
@@ -42333,25 +41458,6 @@
     ]
   },
   {
-    "id": "colombian-war-thousand-days",
-    "name": "Colombian Thousand Days War (detailed)",
-    "startYear": 1899,
-    "endYear": 1902,
-    "coordinates": [
-      -74.856,
-      11.0041
-    ],
-    "importance": 2,
-    "casualties": 100000,
-    "countries": [
-      "Colombia"
-    ],
-    "description": "Colombian civil war between Liberal and Conservative factions causing widespread devastation.",
-    "locations": [],
-    "partOf": [],
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Thousand_Days%27_War"
-  },
-  {
     "id": "philippine-american-war",
     "name": "Philippine-American War",
     "startYear": 1899,
@@ -42416,7 +41522,7 @@
     "countries": [
       "Colombia"
     ],
-    "description": "Colombian civil war between Liberal and Conservative factions.",
+    "description": "Colombian civil war between Liberal and Conservative factions causing widespread devastation.",
     "locations": [],
     "partOf": [],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Thousand_Days%27_War"
@@ -44112,7 +43218,9 @@
     "polityIds": [
       "ottoman-late"
     ],
-    "partOf": [],
+    "partOf": [
+      "balkan-wars"
+    ],
     "casualties": 500000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/First_Balkan_War",
     "importance": 4,
@@ -44163,7 +43271,9 @@
       "Greece",
       "Romania"
     ],
-    "partOf": [],
+    "partOf": [
+      "balkan-wars"
+    ],
     "casualties": 100000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Balkan_War",
     "importance": 3,
@@ -45079,7 +44189,10 @@
         "label": "Jaques, Dictionary of Battles and Sieges (HCED primary source)",
         "url": null
       }
-    ]
+    ],
+    "hook": "World War I's bloodiest battle killed nearly a million men in four months of trench warfare.",
+    "narrative": "The Battle of the Somme (July-November 1916) was a joint British-French offensive against German positions in France. British General Douglas Haig planned a massive artillery bombardment (seven days, 1.7 million shells) followed by infantry assaults. However, the bombardment failed to destroy German barbed wire and trenches. When British infantrymen advanced (July 1), German machine gunners slaughtered them; the British suffered 60,000 casualties on the first day alone (the deadliest day in British military history). The offensive continued for months with only modest territorial gains. The final casualty toll: approximately 620,000 Allied and 500,000 German casualties. Military historians debate whether the battle's strategic objectives justified the human cost.",
+    "significance": "The Somme epitomizes World War I's brutal stalemate and the inadequacy of military planning against industrial warfare. The battle's massive casualties profoundly shocked societies and contributed to post-war disillusionment. The offensive's failure to achieve breakthrough led to continued trench warfare for two more years. The battle influenced subsequent military doctrine, emphasizing the importance of air superiority and mobile warfare. The Somme remains a symbol of World War I's senseless carnage."
   },
   {
     "id": "kilimanjaro-campaign",
@@ -45109,76 +44222,6 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)",
     "importance": 3,
     "description": "Smuts's offensive captured the German position around Kilimanjaro and opened German East Africa."
-  },
-  {
-    "name": "Somme Offensive",
-    "startYear": 1916,
-    "endYear": 1916,
-    "coordinates": [
-      2.7,
-      50.2
-    ],
-    "locations": [
-      "France"
-    ],
-    "countries": [
-      "United Kingdom",
-      "France",
-      "Germany"
-    ],
-    "polityIds": [
-      "british-empire-1900",
-      "german-empire"
-    ],
-    "partOf": [],
-    "casualties": 310000,
-    "casualtyRange": {
-      "low": 300000,
-      "high": 350000,
-      "source": "r14 editorial review",
-      "notes": "deaths only (British ~130k, French ~50k, German ~160k); total casualties incl. wounded ~1.0-1.2M"
-    },
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_the_Somme",
-    "importance": 4,
-    "description": "Bloodiest battle of WW1 with millions of casualties.",
-    "id": "somme-offensive",
-    "hook": "World War I's bloodiest battle killed nearly a million men in four months of trench warfare.",
-    "narrative": "The Battle of the Somme (July-November 1916) was a joint British-French offensive against German positions in France. British General Douglas Haig planned a massive artillery bombardment (seven days, 1.7 million shells) followed by infantry assaults. However, the bombardment failed to destroy German barbed wire and trenches. When British infantrymen advanced (July 1), German machine gunners slaughtered them; the British suffered 60,000 casualties on the first day alone (the deadliest day in British military history). The offensive continued for months with only modest territorial gains. The final casualty toll: approximately 620,000 Allied and 500,000 German casualties. Military historians debate whether the battle's strategic objectives justified the human cost.",
-    "significance": "The Somme epitomizes World War I's brutal stalemate and the inadequacy of military planning against industrial warfare. The battle's massive casualties profoundly shocked societies and contributed to post-war disillusionment. The offensive's failure to achieve breakthrough led to continued trench warfare for two more years. The battle influenced subsequent military doctrine, emphasizing the importance of air superiority and mobile warfare. The Somme remains a symbol of World War I's senseless carnage."
-  },
-  {
-    "name": "Verdun Offensive",
-    "startYear": 1916,
-    "endYear": 1916,
-    "coordinates": [
-      5.4,
-      49.1
-    ],
-    "locations": [
-      "France"
-    ],
-    "countries": [
-      "France",
-      "Germany"
-    ],
-    "polityIds": [
-      "german-empire"
-    ],
-    "partOf": [],
-    "casualties": 305000,
-    "casualtyRange": {
-      "low": 300000,
-      "high": 330000,
-      "source": "r14 editorial review",
-      "notes": "deaths only (French ~163k, German ~143k); total casualties ~700k+"
-    },
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Verdun",
-    "importance": 4,
-    "description": "Longest and deadliest WW1 battle at Verdun.",
-    "id": "verdun-offensive",
-    "hook": "Verdun (1916): 700,000 casualties in 10 months—Germany and France fought the war's longest, costliest battle in a grinding stalemate.",
-    "narrative": "German General Falkenhayn attacked Verdun (Feb-Dec 1916) seeking to bleed France white. The fortress Verdun was symbolically important to French defense. German artillery bombardment preceded infantry assaults. Combat was brutal; neither side advanced significantly. By December, both armies exhausted. Combined casualties: 700,000+ (French and German). France held the fortress but lost its ability to mount offensive. Germany lost resources needed for Eastern Front. The battle symbolized WWI's futility: massive casualties for no strategic gain. Neither side won; both lost.",
-    "significance": "Verdun confirmed that trench warfare and industrial attrition would characterize WWI. The battle's 10-month duration showed wars would be prolonged grinding campaigns, not quick victories. Verdun's casualties influenced Germany's decision for unrestricted submarine warfare (seeking quick victory at sea). The French government fell partly due to Verdun's losses; General Pétain was promoted as 'hero of Verdun,' though he would later collaborate during WWII. Verdun's trauma shaped French pacifism and fear of Germany (influencing Maginot Line strategy in WWII). French resilience at Verdun became a founding myth of French resilience, though it masked the catastrophe. Modern French-German reconciliation partly stems from overcoming Verdun's enmity."
   },
   {
     "id": "kaocen-revolt",
@@ -45273,27 +44316,6 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/United_States_occupation_of_the_Dominican_Republic"
   },
   {
-    "id": "warlord-era-1916",
-    "name": "Warlord Era",
-    "startYear": 1916,
-    "endYear": 1928,
-    "coordinates": [
-      106.0,
-      34.0
-    ],
-    "locations": [
-      "China"
-    ],
-    "countries": [
-      "Various Chinese Warlords"
-    ],
-    "partOf": [],
-    "casualties": 500000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Warlord_era",
-    "importance": 4,
-    "description": "Period of fragmentation in China after fall of Qing Dynasty, with various regional warlords competing for power, causing widespread violence and eventually resolved by Nationalist unification."
-  },
-  {
     "id": "warlord-era",
     "name": "Warlord Era Conflicts",
     "startYear": 1916,
@@ -45306,13 +44328,14 @@
       "China"
     ],
     "countries": [
-      "Chinese warlord factions"
+      "Chinese warlord factions",
+      "Various Chinese Warlords"
     ],
     "partOf": [],
     "casualties": 500000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Warlord_era",
-    "importance": 3,
-    "description": "Period of fragmentation with multiple regional warlords competing for power after Republic's establishment."
+    "importance": 4,
+    "description": "Period of fragmentation in China after fall of Qing Dynasty, with various regional warlords competing for power, causing widespread violence and eventually resolved by Nationalist unification."
   },
   {
     "id": "basmachi-movement",
@@ -45701,7 +44724,8 @@
     ],
     "countries": [
       "Greece",
-      "Ottoman Empire"
+      "Ottoman Empire",
+      "Ottoman/Turkish forces"
     ],
     "polityIds": [
       "ottoman-late"
@@ -45711,30 +44735,6 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Greco%E2%80%93Turkish_War",
     "importance": 3,
     "description": "War resulting in Turkish independence and Greek withdrawal from Anatolia with mass population exchange."
-  },
-  {
-    "name": "Greek-Turkish War",
-    "startYear": 1919,
-    "endYear": 1923,
-    "coordinates": [
-      26.0,
-      39.0
-    ],
-    "locations": [
-      "Anatolia",
-      "Greece",
-      "Turkey"
-    ],
-    "countries": [
-      "Greece",
-      "Ottoman/Turkish forces"
-    ],
-    "partOf": [],
-    "casualties": 500000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Greco-Turkish_War",
-    "importance": 3,
-    "description": "War establishing modern Turkey and massive population exchange.",
-    "id": "greek-turkish-war"
   },
   {
     "name": "Turkish-Greek Tensions",
@@ -46004,29 +45004,6 @@
     "description": "De Vecchi's Campaign of the Sultanates ended the autonomy of Hobyo and Majeerteen and consolidated Italian Somaliland."
   },
   {
-    "id": "first-northern-expedition",
-    "name": "First Northern Expedition",
-    "startYear": 1926,
-    "endYear": 1928,
-    "coordinates": [
-      113.2644,
-      23.1291
-    ],
-    "locations": [
-      "China",
-      "Guangdong"
-    ],
-    "countries": [
-      "China",
-      "warlord factions"
-    ],
-    "partOf": [],
-    "casualties": 200000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Northern_Expedition",
-    "importance": 3,
-    "description": "Nationalist military campaign reunifying China and ending warlord era."
-  },
-  {
     "id": "northern-expedition-1926",
     "name": "Northern Expedition",
     "startYear": 1926,
@@ -46036,16 +45013,19 @@
       30.0
     ],
     "locations": [
-      "China"
+      "China",
+      "Guangdong"
     ],
     "countries": [
       "Chinese Nationalist Party",
-      "Chinese warlords"
+      "Chinese warlords",
+      "China",
+      "warlord factions"
     ],
     "partOf": [],
     "casualties": 250000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Northern_Expedition",
-    "importance": 2,
+    "importance": 3,
     "description": "Chinese Nationalist military campaign unifying China and ending Warlord Era, establishing the Nationalist government but leading to conflict with Communists."
   },
   {
@@ -46767,7 +45747,9 @@
     "polityIds": [
       "empire-of-japan-1937"
     ],
-    "partOf": [],
+    "partOf": [
+      "second-sino-japanese-war"
+    ],
     "casualties": 300000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War",
     "importance": 3,
@@ -46854,39 +45836,13 @@
     "polityIds": [
       "empire-of-japan-1937"
     ],
-    "partOf": [],
+    "partOf": [
+      "second-sino-japanese-war"
+    ],
     "casualties": 100000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War",
     "importance": 2,
     "description": "Japanese campaign in northern China."
-  },
-  {
-    "name": "Anti-Japanese Invasion War (China)",
-    "startYear": 1937,
-    "endYear": 1945,
-    "coordinates": [
-      120.0,
-      35.0
-    ],
-    "locations": [
-      "China"
-    ],
-    "countries": [
-      "China",
-      "Japan"
-    ],
-    "polityIds": [
-      "empire-of-japan-1937"
-    ],
-    "partOf": [],
-    "casualties": 20000000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War",
-    "importance": 4,
-    "description": "Extended Chinese resistance to Japanese invasion.",
-    "id": "anti-japanese-invasion-war-china",
-    "hook": "Eight years of brutal Japanese invasion united fractious Chinese regions against existential threat of colonization.",
-    "narrative": "Japan's full-scale invasion of China in 1937 followed a decade of piecemeal aggression. The Kuomintang under Chiang Kai-shek and Communist forces under Mao agreed to a United Front. Early Japanese victories captured Shanghai, Nanjing (followed by horrific atrocities), and northern provinces, but extended supply lines and fierce Chinese resistance bogged Japan down. Key battles included Nanjing (December 1937), the Shanghai campaign, and the Battle of Wuhan. Chinese armies traded space for time, retreating inland to Chongqing while conducting devastating guerrilla operations. By 1945, Japan's surrender in WWII ended the war; China emerged as an Allied power but economically devastated.",
-    "significance": "The war killed 15-20 million people and set the stage for China's subsequent civil war victory and Communist ascendancy. It transformed China into a significant geopolitical power and demonstrated the limits of Japanese expansionism in Asia. The war's brutality (Rape of Nanjing) shocked the world and contributed to war crimes tribunals."
   },
   {
     "id": "second-sino-japanese-war",
@@ -46954,7 +45910,9 @@
     "polityIds": [
       "empire-of-japan-1937"
     ],
-    "partOf": [],
+    "partOf": [
+      "second-sino-japanese-war"
+    ],
     "casualties": 200000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War",
     "importance": 3,
@@ -47018,7 +45976,9 @@
     "polityIds": [
       "soviet-union-1938"
     ],
-    "partOf": [],
+    "partOf": [
+      "world-war-2"
+    ],
     "casualties": 250000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Winter_War",
     "importance": 3,
@@ -47188,7 +46148,9 @@
     "polityIds": [
       "empire-of-japan-1937"
     ],
-    "partOf": [],
+    "partOf": [
+      "second-sino-japanese-war"
+    ],
     "casualties": 150000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War",
     "importance": 2,
@@ -47351,37 +46313,6 @@
     "description": "First major British offensive of the Western Desert campaign, destroying the Italian Tenth Army at Beda Fomm."
   },
   {
-    "id": "north-africa-campaign",
-    "name": "North Africa Campaign",
-    "startYear": 1940,
-    "endYear": 1943,
-    "coordinates": [
-      14.6349,
-      35.1264
-    ],
-    "locations": [
-      "North Africa",
-      "Libya",
-      "Egypt"
-    ],
-    "countries": [
-      "Germany",
-      "Italy",
-      "United Kingdom"
-    ],
-    "polityIds": [
-      "third-reich-1941",
-      "british-empire-1939"
-    ],
-    "partOf": [
-      "world-war-2"
-    ],
-    "casualties": 200000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/North_Africa_campaign",
-    "importance": 3,
-    "description": "Campaign preventing Axis control of Suez Canal and North African territories."
-  },
-  {
     "name": "North African Campaign",
     "startYear": 1940,
     "endYear": 1943,
@@ -47390,22 +46321,27 @@
       30.0
     ],
     "locations": [
-      "North Africa"
+      "North Africa",
+      "Libya",
+      "Egypt"
     ],
     "countries": [
       "United Kingdom",
       "Nazi Germany",
-      "Italy"
+      "Italy",
+      "Germany"
     ],
     "polityIds": [
       "british-empire-1939",
       "third-reich-1941"
     ],
-    "partOf": [],
+    "partOf": [
+      "world-war-2"
+    ],
     "casualties": 500000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/North_African_campaign",
     "importance": 3,
-    "description": "WW2 campaign in North Africa between Axis and Allies.",
+    "description": "Campaign preventing Axis control of Suez Canal and North African territories.",
     "id": "north-african-campaign"
   },
   {
@@ -47701,7 +46637,7 @@
   {
     "name": "Barbarossa Operation",
     "startYear": 1941,
-    "endYear": 1944,
+    "endYear": 1941,
     "coordinates": [
       30.0,
       54.0
@@ -47717,7 +46653,9 @@
       "third-reich-1941",
       "soviet-union-1938"
     ],
-    "partOf": [],
+    "partOf": [
+      "world-war-2"
+    ],
     "casualties": 5000000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Operation_Barbarossa",
     "importance": 5,
@@ -47764,7 +46702,9 @@
       "third-reich-1941",
       "soviet-union-1938"
     ],
-    "partOf": [],
+    "partOf": [
+      "world-war-2"
+    ],
     "casualties": 400000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Continuation_War",
     "importance": 3,
@@ -48681,29 +47621,7 @@
     ],
     "locations": [
       "Indonesia",
-      "Dutch East Indies"
-    ],
-    "countries": [
-      "Indonesia",
-      "Netherlands"
-    ],
-    "partOf": [],
-    "casualties": 100000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution",
-    "importance": 4,
-    "description": "Indonesian independence war against Dutch colonial rule following WWII, resulting in Dutch recognition of Indonesian independence through international pressure and military conflict."
-  },
-  {
-    "id": "indonesian-war-independence",
-    "name": "Indonesian War of Independence",
-    "startYear": 1945,
-    "endYear": 1949,
-    "coordinates": [
-      113.92,
-      -0.79
-    ],
-    "locations": [
-      "Indonesia",
+      "Dutch East Indies",
       "Java",
       "Sumatra"
     ],
@@ -48714,8 +47632,8 @@
     "partOf": [],
     "casualties": 100000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution",
-    "importance": 3,
-    "description": "Indonesian independence war against Dutch colonial rule. International pressure led to Dutch recognition."
+    "importance": 4,
+    "description": "Indonesian independence war against Dutch colonial rule following WWII, resulting in Dutch recognition of Indonesian independence through international pressure and military conflict."
   },
   {
     "id": "lao-issara",
@@ -48982,32 +47900,6 @@
     "hook": "Independence from Britain and partition into Hindu India and Muslim Pakistan (1947) triggered communal massacres killing 1-2 million.",
     "narrative": "British India's independence (August 1947) partitioned the subcontinent into India (Hindu majority) and Pakistan (Muslim majority—divided into West and East Pakistan). The partition was hastily designed; boundaries were unclear and sparked massive communal violence. Hindus fled Pakistan; Muslims fled India. Massacres erupted in both directions—Sikhs, Hindus, and Muslims killed each other across the subcontinent. Mahatma Gandhi was assassinated by a Hindu extremist (1948), shocking the nation. Estimates: 200,000 to 2 million died; 10-20 million were displaced. It was history's largest migration.",
     "significance": "Partition created two nuclear-armed nations in permanent tension—India and Pakistan have fought three wars (1947, 1965, 1971) and perpetually stand at the brink. Bangladesh's independence from Pakistan (1971) was another partition war. The Partition trauma shaped both nations' founding identities—India's secular democracy and Pakistan's Islamic identity emerged from partition's violence. Kashmir remains disputed between India and Pakistan, a permanent flashpoint. Partition massacres demonstrated communal violence's scale when nation-states are built on religious identity. Modern South Asian geopolitics remain rooted in Partition's unresolved tensions and boundaries."
-  },
-  {
-    "name": "Partition of India and Pakistan War",
-    "startYear": 1947,
-    "endYear": 1948,
-    "coordinates": [
-      77.2,
-      28.6
-    ],
-    "locations": [
-      "India",
-      "Pakistan"
-    ],
-    "countries": [
-      "India",
-      "Pakistan"
-    ],
-    "partOf": [],
-    "casualties": 2000000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Partition_of_India",
-    "importance": 4,
-    "description": "Communal violence and military conflict during India-Pakistan partition.",
-    "id": "partition-of-india-and-pakistan-war",
-    "hook": "British decolonization of India sparked communal violence and spawned two rival nations, reshaping South Asian geopolitics.",
-    "narrative": "India's independence (August 1947) was accompanied by the Partition—the division into a Hindu-majority India and a Muslim-majority Pakistan (West and East). The Partition triggered massive communal violence: Hindu-Muslim-Sikh pogroms killed 200,000-2 million people (estimates vary). Fifteen million people were displaced, with Hindus and Sikhs fleeing to India and Muslims fleeing to Pakistan. The first India-Pakistan War (1947-1949) erupted over the disputed Kashmir region. Armed militias and regular armies clashed; the UN brokered a ceasefire. The war left Kashmir divided, with both nations claiming the entire territory. Mahatma Gandhi, the independence icon, was assassinated by a Hindu extremist (1948).",
-    "significance": "Partition created two large, antagonistic nations and established the Kashmir conflict, which persists to the present day. The partition demonstrated the dangers of colonial withdrawal without careful political planning. Pakistan's creation established an Islamic homeland but became a fractured nation (East Pakistan separated in 1971). The violence and displacement created deep communal scars. India emerged as a secular multi-religious nation; Pakistan pursued Islamic identity. The partition fundamentally reshaped South Asian geopolitics and international relations."
   },
   {
     "id": "first-indo-pakistan-war",
@@ -50241,7 +49133,9 @@
     "countries": [
       "Democratic Republic of Congo",
       "Belgium",
-      "various factions"
+      "various factions",
+      "Congo",
+      "Katangan secession"
     ],
     "partOf": [],
     "casualties": 100000,
@@ -50269,28 +49163,6 @@
     }
   },
   {
-    "name": "Congolese Civil War",
-    "startYear": 1960,
-    "endYear": 1965,
-    "coordinates": [
-      23.0,
-      -3.0
-    ],
-    "locations": [
-      "Congo"
-    ],
-    "countries": [
-      "Congo",
-      "Katangan secession"
-    ],
-    "partOf": [],
-    "casualties": 100000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Congolese_crisis",
-    "importance": 3,
-    "description": "Post-independence conflict establishing democratic Congo.",
-    "id": "congolese-civil-war"
-  },
-  {
     "id": "guatemalan-civil-war",
     "name": "Guatemalan Civil War",
     "startYear": 1960,
@@ -50305,30 +49177,11 @@
       "Guatemala"
     ],
     "description": "Long civil war involving government and guerrilla forces, with high civilian casualties.",
-    "locations": [],
-    "partOf": [],
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Guatemalan_Civil_War"
-  },
-  {
-    "id": "guatemala-internal-conflict",
-    "name": "Guatemalan Internal Conflict",
-    "startYear": 1960,
-    "endYear": 1996,
-    "coordinates": [
-      -90.2308,
-      15.5007
-    ],
     "locations": [
       "Guatemala"
     ],
-    "countries": [
-      "Guatemala"
-    ],
     "partOf": [],
-    "casualties": 200000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Guatemalan_internal_conflict",
-    "importance": 3,
-    "description": "Long civil conflict with genocide allegations against indigenous population."
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Guatemalan_Civil_War"
   },
   {
     "id": "northeast-india-insurgencies-1960",
@@ -51235,27 +50088,6 @@
     "description": "Guerrilla war for Zimbabwean independence from white minority rule, resulting in African majority government and independence."
   },
   {
-    "id": "americas-colombian-conflict-farc-1964",
-    "name": "Colombian Internal Conflict (FARC)",
-    "startYear": 1964,
-    "endYear": 2016,
-    "coordinates": [
-      -74.3,
-      4.71
-    ],
-    "locations": [
-      "Colombia"
-    ],
-    "countries": [
-      "Colombia"
-    ],
-    "partOf": [],
-    "casualties": 220000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Colombian_conflict",
-    "importance": 4,
-    "description": "52-year conflict involving FARC guerrillas, paramilitaries, and government forces. Resulted in mass displacement and casualties; ended with FARC peace agreement."
-  },
-  {
     "name": "Colombian Civil War",
     "startYear": 1964,
     "endYear": 2017,
@@ -51275,7 +50107,7 @@
     "casualties": 220000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Colombian_conflict",
     "importance": 4,
-    "description": "53-year civil conflict with FARC and other guerrilla groups.",
+    "description": "52-year conflict involving FARC guerrillas, paramilitaries, and government forces. Resulted in mass displacement and casualties; ended with FARC peace agreement.",
     "id": "colombian-civil-war"
   },
   {
@@ -51775,31 +50607,6 @@
     "significance": "The Six-Day War established Israel as the Middle East's dominant military power. Israeli conquest of West Bank, Gaza, and Golan Heights created the 'Occupied Territories' sparking 50+ years of occupation and resistance. UN Security Council Resolution 242 demanded Israeli withdrawal from conquered territories—a principle affirmed but never implemented. Israeli settlements in occupied territories (now 600,000+ settlers) became a permanent source of conflict. The war's aftermath—permanent occupation, settlement expansion, Palestinian displacement—created conditions for intifadas (uprisings). The war fundamentally reshaped Israeli identity (militarized, expansionist) and Palestinian identity (dispossessed, resistive). Israeli territorial gains from 1967 remain contested and unresolved."
   },
   {
-    "name": "Biafran War",
-    "startYear": 1967,
-    "endYear": 1970,
-    "coordinates": [
-      7.0,
-      5.0
-    ],
-    "locations": [
-      "Nigeria"
-    ],
-    "countries": [
-      "Nigeria",
-      "Biafra"
-    ],
-    "partOf": [],
-    "casualties": 2000000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Biafran_War",
-    "importance": 4,
-    "description": "Nigerian civil war with massive famine and casualties during Biafran secession.",
-    "id": "biafran-war",
-    "hook": "Nigeria's eastern region seceded, triggering a brutal civil war that killed over a million people through starvation.",
-    "narrative": "After Nigeria's independence (1960), ethnic tensions between the Yoruba-dominated west, Hausa-dominated north, and Igbo-dominated east exploded. Military coups (1966) and ethnic violence prompted the eastern region to secede as Biafra (May 1967). Federal Nigeria (led by General Gowon) launched a military offensive, blockading Biafra and gradually conquering territory. The war lasted two-and-a-half years; starvation killed more people than combat. Biafra's resistance became increasingly desperate; international relief efforts (airlifts) could not prevent famine. By January 1970, Biafra surrendered. The war killed 1-3 million people, mostly from starvation and disease. Nigerian forces committed atrocities; so did Biafran secessionists.",
-    "significance": "The Biafran War demonstrated Africa's post-colonial fragility and the dangers of ethnic nationalism. The conflict established the principle of non-interference in internal conflicts (OAU support for Nigeria's territorial integrity). The war created the template for humanitarian relief in conflicts (airlifts, NGO involvement). The starvation crisis introduced the term 'biafra' into popular consciousness as synonymous with famine. The conflict influenced subsequent African politics and debates about national unity versus ethnic self-determination."
-  },
-  {
     "id": "nigerian-civil-war",
     "name": "Nigerian Civil War",
     "startYear": 1967,
@@ -52014,28 +50821,6 @@
     "description": "Second MCP insurgency ending with the 1989 Hat Yai accord."
   },
   {
-    "name": "Northern Ireland Conflict - The Troubles",
-    "startYear": 1968,
-    "endYear": 1998,
-    "coordinates": [
-      -6.0,
-      54.5
-    ],
-    "locations": [
-      "Northern Ireland"
-    ],
-    "countries": [
-      "United Kingdom",
-      "IRA"
-    ],
-    "partOf": [],
-    "casualties": 3700,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Troubles",
-    "importance": 3,
-    "description": "30-year sectarian and political conflict in Northern Ireland.",
-    "id": "northern-ireland-conflict-the-troubles"
-  },
-  {
     "id": "troubles-northern-ireland-1968",
     "name": "The Troubles",
     "startYear": 1968,
@@ -52049,7 +50834,8 @@
     ],
     "countries": [
       "United Kingdom",
-      "Irish Republican Army"
+      "Irish Republican Army",
+      "IRA"
     ],
     "partOf": [],
     "casualties": 3500,
@@ -52254,7 +51040,8 @@
       "Bangladesh"
     ],
     "partOf": [
-      "india-pakistan-war-1971"
+      "india-pakistan-war-1971",
+      "bangladesh-liberation-war"
     ],
     "casualties": 1000000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/1971_Bangladesh_genocide",
@@ -53454,28 +52241,6 @@
     "description": "Somali ethnic insurgency in the Ogaden that catalysed and outlasted the 1977 conventional war."
   },
   {
-    "name": "Mozambique - Renamo War",
-    "startYear": 1976,
-    "endYear": 1992,
-    "coordinates": [
-      33.0,
-      -18.0
-    ],
-    "locations": [
-      "Mozambique"
-    ],
-    "countries": [
-      "Mozambique",
-      "RENAMO"
-    ],
-    "partOf": [],
-    "casualties": 600000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Mozambican_Civil_War",
-    "importance": 4,
-    "description": "16-year South African-backed insurgency in Mozambique.",
-    "id": "mozambique-renamo-war"
-  },
-  {
     "id": "unita-insurgency",
     "name": "UNITA Insurgency",
     "startYear": 1976,
@@ -53519,39 +52284,17 @@
     ],
     "countries": [
       "Indonesia",
-      "Aceh"
+      "Aceh",
+      "Free Aceh Movement"
     ],
     "partOf": [],
     "casualties": 170000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Aceh_conflict",
-    "importance": 2,
-    "description": "Indonesian conflict with Acehnese separatists ending with autonomy agreement.",
+    "importance": 4,
+    "description": "29-year separatist insurgency in Aceh seeking independence from Indonesia, ended by 2004 tsunami peace process.",
     "hook": "Extended Aceh conflict represented one of Southeast Asia's longest indigenous resistance movements against colonialism.",
     "narrative": "Aceh maintained militarized resistance to colonial control for decades. Warriors mobilized religious motivation and sophisticated military organization. Colonial forces required sustained campaigns to establish dominance.",
     "significance": "Aceh's resistance inspired subsequent anti-colonial movements across Southeast Asia."
-  },
-  {
-    "id": "aceh-rebellion-1976",
-    "name": "Aceh Insurgency",
-    "startYear": 1976,
-    "endYear": 2005,
-    "coordinates": [
-      96.0,
-      5.0
-    ],
-    "locations": [
-      "Aceh",
-      "Indonesia"
-    ],
-    "countries": [
-      "Indonesia",
-      "Free Aceh Movement"
-    ],
-    "partOf": [],
-    "casualties": 180000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Free_Aceh_Movement",
-    "importance": 4,
-    "description": "29-year separatist insurgency in Aceh seeking independence from Indonesia, ended by 2004 tsunami peace process."
   },
   {
     "id": "libyan-egyptian-war",
@@ -53712,36 +52455,15 @@
     ],
     "countries": [
       "Mozambique",
-      "RENAMO"
+      "RENAMO",
+      "FRELIMO",
+      "South Africa"
     ],
     "partOf": [],
     "casualties": 900000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Mozambican_Civil_War",
-    "importance": 3,
-    "description": "Lengthy civil war with South African and Soviet involvement causing extensive devastation."
-  },
-  {
-    "name": "Mozambique Civil War",
-    "startYear": 1977,
-    "endYear": 1992,
-    "coordinates": [
-      33.0,
-      -18.0
-    ],
-    "locations": [
-      "Mozambique"
-    ],
-    "countries": [
-      "FRELIMO",
-      "RENAMO",
-      "South Africa"
-    ],
-    "partOf": [],
-    "casualties": 600000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Mozambican_Civil_War",
     "importance": 4,
-    "description": "15-year civil war with South African destabilization campaign.",
-    "id": "mozambique-civil-war-2"
+    "description": "Lengthy civil war with South African and Soviet involvement causing extensive devastation."
   },
   {
     "id": "thai-cambodian-border-war",
@@ -53983,26 +52705,6 @@
     "description": "Vietnamese invasion ending Khmer Rouge rule followed by eleven-year occupation, involving competing Cold War powers and complex Cambodian politics."
   },
   {
-    "id": "nicaraguan-revolution-contra-war",
-    "name": "Nicaraguan Revolution and Contra War",
-    "startYear": 1978,
-    "endYear": 1990,
-    "coordinates": [
-      -85.2072,
-      12.8654
-    ],
-    "importance": 3,
-    "casualties": 50000,
-    "countries": [
-      "Nicaragua",
-      "United States"
-    ],
-    "description": "Sandinista revolution against Somoza regime, followed by US-backed Contra War.",
-    "locations": [],
-    "partOf": [],
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Nicaraguan_Revolution"
-  },
-  {
     "name": "Turkish-Kurdish War",
     "startYear": 1978,
     "endYear": 2024,
@@ -54068,41 +52770,6 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_N%27Djamena_(1979)",
     "importance": 3,
     "description": "Battles between Hissène Habré and Goukouni Oueddei's factions for control of the Chadian capital."
-  },
-  {
-    "name": "Afghan-Soviet War Extended",
-    "startYear": 1979,
-    "endYear": 1989,
-    "coordinates": [
-      69.0,
-      34.0
-    ],
-    "locations": [
-      "Afghanistan"
-    ],
-    "countries": [
-      "Soviet Union",
-      "Afghanistan",
-      "Mujahideen"
-    ],
-    "polityIds": [
-      "soviet-union-1960"
-    ],
-    "partOf": [],
-    "casualties": 2000000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War",
-    "importance": 4,
-    "description": "Ten-year Soviet invasion establishing communist rule.",
-    "id": "afghan-soviet-war-extended",
-    "casualtyRange": {
-      "low": 500000,
-      "high": 2000000,
-      "source": "Wikipedia: Soviet-Afghan War casualties",
-      "notes": "Soviet military ~15k; Afghan military ~20k; civilians 500k-2M (highly disputed). Mujahideen claims reach 3M+."
-    },
-    "hook": "A decade-long Soviet occupation of Afghanistan created a quagmire that weakened the USSR and destabilized Central Asia.",
-    "narrative": "In 1979, the Soviet Union invaded Afghanistan to support a communist regime facing Islamic resistance. Soviet forces, numbering over 100,000, faced Afghan mujahideen fighters armed by the United States, Saudi Arabia, and Pakistan. The conflict became a Cold War proxy war, with U.S. weapons (including Stinger missiles) inflicting heavy losses on Soviet helicopters and armor. Soviet forces controlled major cities but could not suppress rural insurgency. The war devastated Afghanistan: 1-2 million deaths, 5 million refugees, and infrastructure destruction. Soviet troops suffered 15,000 deaths; withdrawal began in 1988 and completed in 1989. The conflict contributed significantly to the Soviet Union's economic collapse.",
-    "significance": "The Afghan War became the Soviet Union's 'Vietnam,' draining resources and contributing to its collapse in 1991. The conflict strengthened Islamic militancy and created bases for future terrorism (Taliban, Al Qaeda). The U.S. support for mujahideen had long-term blowback consequences. The war destabilized Central Asia and demonstrated the limits of conventional military power against irregular insurgency."
   },
   {
     "id": "soviet-afghanistan-war",
@@ -54191,35 +52858,14 @@
     "countries": [
       "Nicaragua",
       "Contras",
-      "Sandinista"
+      "Sandinista",
+      "United States"
     ],
     "partOf": [],
     "casualties": 50000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Nicaraguan_Revolution",
     "importance": 3,
-    "description": "Sandinista revolution and subsequent US-backed Contra war."
-  },
-  {
-    "id": "el-salvador-civil-war",
-    "name": "El Salvador Civil War",
-    "startYear": 1979,
-    "endYear": 1992,
-    "coordinates": [
-      -88.8965,
-      13.6929
-    ],
-    "locations": [
-      "El Salvador"
-    ],
-    "countries": [
-      "El Salvador",
-      "FMLN"
-    ],
-    "partOf": [],
-    "casualties": 75000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Salvadoran_Civil_War",
-    "importance": 3,
-    "description": "Civil war between government and leftist FMLN guerrillas with US involvement."
+    "description": "Sandinista revolution against Somoza regime, followed by US-backed Contra War."
   },
   {
     "id": "salvadoran-civil-war",
@@ -54233,10 +52879,13 @@
     "importance": 3,
     "casualties": 75000,
     "countries": [
-      "El Salvador"
+      "El Salvador",
+      "FMLN"
     ],
     "description": "Civil war between government and FMLN guerrillas, with US backing of government.",
-    "locations": [],
+    "locations": [
+      "El Salvador"
+    ],
     "partOf": [],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Salvadoran_Civil_War"
   },
@@ -55036,31 +53685,6 @@
     ]
   },
   {
-    "id": "sudanese-civil-war",
-    "name": "Sudanese Civil War",
-    "startYear": 1983,
-    "endYear": 2005,
-    "coordinates": [
-      30.5018,
-      15.5527
-    ],
-    "locations": [
-      "Sudan",
-      "South Sudan"
-    ],
-    "countries": [
-      "Sudan"
-    ],
-    "partOf": [],
-    "casualties": 2000000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Sudanese_Civil_War",
-    "importance": 4,
-    "description": "Long civil war resulting in South Sudanese independence and regional destabilization.",
-    "hook": "Africa's longest civil war devastated Sudan for 22 years, killing over 2 million and shaping African politics.",
-    "narrative": "Sudan's civil war (1983-2005) pitted the Islamic government in the north against the SPLA (Sudan People's Liberation Army) representing the Christian and animist south. The conflict was rooted in colonial-era divisions: Arab-Islamic north versus African south. The government deployed chemical weapons, napalm, and military planes; the SPLA used guerrilla tactics. Famine became a weapon; the government restricted food aid to rebel areas. The UN estimated 2 million deaths; many from starvation. The conflict destabilized the entire region, affecting Ethiopia, Uganda, and Kenya. The U.S. supported the SPLA; foreign powers (China, Saudi Arabia) supported the government. The Comprehensive Peace Agreement (2005) ended the war and established South Sudan's path to independence (2011).",
-    "significance": "The Sudanese Civil War was Africa's deadliest conflict of the post-Cold War era. The conflict's outcome established the principle of southern Sudan's self-determination and led to Africa's newest nation-state (South Sudan). The war's famine exposed the inadequacy of international humanitarian responses. The conflict influenced African Union policy on internal conflicts. Sudan's subsequent divisions continue to shape East African geopolitics."
-  },
-  {
     "id": "sri-lankan-civil-war",
     "name": "Sri Lankan Civil War",
     "startYear": 1983,
@@ -55127,7 +53751,7 @@
       "RENAMO"
     ],
     "partOf": [
-      "mozambique-renamo-war"
+      "mozambique-civil-war"
     ],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Gorongosa_National_Park",
@@ -55792,13 +54416,14 @@
     "countries": [
       "India",
       "Pakistan",
-      "Kashmir"
+      "Kashmir",
+      "militant groups"
     ],
     "partOf": [],
     "casualties": 70000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kashmir_conflict",
-    "importance": 3,
-    "description": "Ongoing dispute between India and Pakistan over Kashmir with insurgency and counterinsurgency."
+    "importance": 4,
+    "description": "Ongoing insurgency in Indian-administered Kashmir involving separatist and militant groups since 1989."
   },
   {
     "id": "panama-invasion",
@@ -55932,28 +54557,6 @@
     "id": "west-african-regional-conflict"
   },
   {
-    "id": "kashmir-insurgency-1989",
-    "name": "Kashmir Insurgency",
-    "startYear": 1989,
-    "endYear": 2024,
-    "coordinates": [
-      75.5,
-      34.0
-    ],
-    "locations": [
-      "Kashmir"
-    ],
-    "countries": [
-      "India",
-      "militant groups"
-    ],
-    "partOf": [],
-    "casualties": 100000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Insurgency_in_Kashmir",
-    "importance": 4,
-    "description": "Ongoing insurgency in Indian-administered Kashmir involving separatist and militant groups since 1989."
-  },
-  {
     "id": "operation-fenkil",
     "name": "Operation Fenkil",
     "startYear": 1990,
@@ -56021,7 +54624,9 @@
       "Coalition",
       "Iraq"
     ],
-    "partOf": [],
+    "partOf": [
+      "gulf-war"
+    ],
     "casualties": 100000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Gulf_War",
     "importance": 3,
@@ -56577,7 +55182,9 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Srebrenica_massacre",
     "importance": 4,
     "description": "The Bosnian War (1992-1995) included systematic ethnic cleansing and genocide, particularly the Srebrenica Massacre (July 1995), where Bosnian Serb forces killed over 8,000 Bosniak Muslims. The conflict resulted in approximately 100,000 deaths and millions displaced.",
-    "partOf": []
+    "partOf": [
+      "bosnian-war"
+    ]
   },
   {
     "id": "bosnian-war",
@@ -56871,13 +55478,13 @@
     "id": "turkmen-civil-war"
   },
   {
-    "id": "burundi-civil-war",
-    "name": "Burundi Civil War",
+    "id": "burundian-civil-war",
+    "name": "Burundian Civil War",
     "startYear": 1993,
     "endYear": 2005,
     "coordinates": [
-      29.9,
-      -3.5
+      29.9187,
+      -3.3731
     ],
     "locations": [
       "Burundi",
@@ -56891,27 +55498,6 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Burundian_Civil_War",
     "importance": 4,
     "description": "Ethnic and political civil war in Burundi resulting in genocide and massive displacement."
-  },
-  {
-    "id": "burundian-civil-war",
-    "name": "Burundian Civil War",
-    "startYear": 1993,
-    "endYear": 2005,
-    "coordinates": [
-      29.9187,
-      -3.3731
-    ],
-    "locations": [
-      "Burundi"
-    ],
-    "countries": [
-      "Burundi"
-    ],
-    "partOf": [],
-    "casualties": 300000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Burundian_Civil_War",
-    "importance": 2,
-    "description": "Ethnic civil conflict in Burundi with genocide and regional involvement."
   },
   {
     "id": "bophuthatswana-crisis",
@@ -58178,30 +56764,6 @@
     "description": "Kabyle unrest in northern Algeria following the killing of Massinissa Guermah, resulting in over 120 deaths."
   },
   {
-    "name": "Afghan War (2001-2021)",
-    "startYear": 2001,
-    "endYear": 2021,
-    "coordinates": [
-      69.0,
-      34.0
-    ],
-    "locations": [
-      "Afghanistan"
-    ],
-    "countries": [
-      "United States",
-      "Afghanistan",
-      "NATO",
-      "Taliban"
-    ],
-    "partOf": [],
-    "casualties": 220000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/War_in_Afghanistan_(2001%E2%80%932021)",
-    "importance": 4,
-    "description": "20-year US-led war against Taliban, ending with American withdrawal and Taliban victory.",
-    "id": "afghan-war-2001-2021"
-  },
-  {
     "id": "afghanistan-war",
     "name": "War in Afghanistan (2001-2021)",
     "startYear": 2001,
@@ -59080,34 +57642,6 @@
     "description": "Rajoelina's army-backed overthrow of Marc Ravalomanana."
   },
   {
-    "id": "boko-haram-insurgency",
-    "name": "Boko Haram Insurgency (2009-present)",
-    "startYear": 2009,
-    "endYear": null,
-    "coordinates": [
-      13.16,
-      11.85
-    ],
-    "locations": [
-      "Nigeria",
-      "Niger",
-      "Cameroon",
-      "Chad"
-    ],
-    "countries": [
-      "Nigeria",
-      "Boko Haram",
-      "Niger",
-      "Cameroon",
-      "Chad"
-    ],
-    "partOf": [],
-    "casualties": 350000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Boko_Haram_insurgency",
-    "importance": 3,
-    "description": "Islamist insurgency in northeastern Nigeria and the Lake Chad region."
-  },
-  {
     "id": "honduras-honduras-conflict",
     "name": "Honduran Political Violence",
     "startYear": 2009,
@@ -59140,12 +57674,16 @@
     "locations": [
       "Nigeria",
       "Niger",
-      "Cameroon"
+      "Cameroon",
+      "Chad"
     ],
     "countries": [
       "Nigeria",
       "Boko Haram",
-      "ISWAP"
+      "ISWAP",
+      "Niger",
+      "Cameroon",
+      "Chad"
     ],
     "partOf": [],
     "casualties": 350000,
@@ -59318,32 +57856,6 @@
     "id": "arab-spring-libya"
   },
   {
-    "id": "first-libyan-civil-war",
-    "name": "First Libyan Civil War",
-    "startYear": 2011,
-    "endYear": 2011,
-    "coordinates": [
-      17.0,
-      28.0
-    ],
-    "locations": [
-      "Benghazi",
-      "Misrata",
-      "Sirte",
-      "Tripoli"
-    ],
-    "countries": [
-      "Libya (Gaddafi government)",
-      "National Transitional Council",
-      "NATO"
-    ],
-    "partOf": [],
-    "casualties": null,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/First_Libyan_Civil_War",
-    "importance": 5,
-    "description": "Anti-Gaddafi revolution with NATO air support that overthrew the Jamahiriya and killed Gaddafi at Sirte."
-  },
-  {
     "id": "libyan-crisis-2011-present",
     "name": "Libyan Crisis (2011-present)",
     "startYear": 2011,
@@ -59505,17 +58017,23 @@
       27.0
     ],
     "locations": [
-      "Libya"
+      "Libya",
+      "Benghazi",
+      "Misrata",
+      "Sirte",
+      "Tripoli"
     ],
     "countries": [
       "Libya",
-      "NATO"
+      "NATO",
+      "Libya (Gaddafi government)",
+      "National Transitional Council"
     ],
     "partOf": [],
     "casualties": 30000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Libyan_Civil_War_(2011%E2%80%9312)",
-    "importance": 3,
-    "description": "Civil conflict and NATO intervention in Libya resulting in overthrow of Gaddafi and state collapse."
+    "importance": 5,
+    "description": "Anti-Gaddafi revolution with NATO air support that overthrew the Jamahiriya and killed Gaddafi at Sirte."
   },
   {
     "id": "amisom-offensive-against-al-shabaab",
@@ -59741,7 +58259,8 @@
     "locations": [
       "Kidal",
       "Gao",
-      "Timbuktu"
+      "Timbuktu",
+      "Mali"
     ],
     "countries": [
       "Mali",
@@ -59751,13 +58270,15 @@
       "MUJAO",
       "JNIM",
       "France",
-      "Wagner Group"
+      "Wagner Group",
+      "Tuareg rebels",
+      "Islamists"
     ],
     "partOf": [],
-    "casualties": null,
+    "casualties": 80000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Mali_War",
     "importance": 5,
-    "description": "MNLA-Tuareg and jihadist rebellion that triggered French Operation Serval and now Wagner-backed counter-insurgency."
+    "description": "Ongoing conflict in Mali involving Tuareg separatists and Islamist insurgents, causing displacement and humanitarian crisis in Sahel region."
   },
   {
     "id": "operation-pillar-defense",
@@ -59875,29 +58396,6 @@
     "importance": 3,
     "description": "12-year conflict with French intervention.",
     "id": "mali-crisis"
-  },
-  {
-    "id": "mali-war-2012",
-    "name": "Mali War",
-    "startYear": 2012,
-    "endYear": 2024,
-    "coordinates": [
-      -4.0,
-      17.0
-    ],
-    "locations": [
-      "Mali"
-    ],
-    "countries": [
-      "Mali",
-      "Tuareg rebels",
-      "Islamists"
-    ],
-    "partOf": [],
-    "casualties": 80000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Insurgency_in_the_Sahel",
-    "importance": 3,
-    "description": "Ongoing conflict in Mali involving Tuareg separatists and Islamist insurgents, causing displacement and humanitarian crisis in Sahel region."
   },
   {
     "name": "Myanmar Rohingya Crisis",
@@ -60039,7 +58537,7 @@
     "id": "isis-conflict-iraq-syria",
     "name": "ISIL Conflict in Iraq and Syria",
     "startYear": 2013,
-    "endYear": null,
+    "endYear": 2019,
     "coordinates": [
       43.6793,
       34.7618
@@ -60052,13 +58550,17 @@
       "Iraq",
       "Syria",
       "United States",
-      "ISIS"
+      "ISIS",
+      "Coalition"
     ],
     "partOf": [],
     "casualties": 500000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Military_intervention_against_ISIL",
     "importance": 4,
-    "description": "International military campaign against ISIS in Iraq and Syria with ongoing operations."
+    "description": "International military campaign against ISIS in Iraq and Syria with ongoing operations.",
+    "hook": "ISIS (ISIL) conquered Iraq and Syria (2014-2017), killing hundreds of thousands and creating the worst humanitarian crisis of the 21st century.",
+    "narrative": "Islamic State (ISIS/ISIL) emerged from Iraqi insurgency remnants. By 2014, ISIS controlled large swaths of Iraq and Syria. ISIS used extreme violence (beheadings, slavery, massacres) to terrify and control populations. The group exploited sectarian tensions, Iraq's state weakness, and Syria's civil war. ISIS attracted foreign fighters (20,000+) from around the world. A US-led coalition counterattack (2017) gradually degraded ISIS militarily. Estimates: hundreds of thousands killed by ISIS and in counter-operations; 10+ million displaced. Yazidis, Christians, and Shias were targeted for genocide.",
+    "significance": "ISIS represented a new form of transnational terrorism and proto-state organization. The group's social media recruitment showed modern radicalization tactics. ISIS's defeat (2017) did not eliminate the ideology or organization. ISIS prisoners and fighters remain detained; the group maintains presence in fragmented form. The conflict's humanitarian toll is still being assessed; trauma and displacement will affect generations. The conflict demonstrated that extremist groups could exploit state failure to build territorial control. Modern terrorism strategies often invoke ISIS as model or deterrent."
   },
   {
     "id": "rabaa-massacre",
@@ -60313,7 +58815,7 @@
       "Ukraine"
     ],
     "partOf": [
-      "russo-ukrainian-war"
+      "russo-ukrainian-war-2022"
     ],
     "casualties": 500,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Crimean_Crisis_(2014)",
@@ -60427,7 +58929,7 @@
       "Ukraine"
     ],
     "partOf": [
-      "russo-ukrainian-war"
+      "russo-ukrainian-war-2022"
     ],
     "casualties": 1000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Annexation_of_Crimea_by_the_Russian_Federation",
@@ -60466,34 +58968,6 @@
     }
   },
   {
-    "name": "ISIS in Iraq and Syria",
-    "startYear": 2014,
-    "endYear": 2019,
-    "coordinates": [
-      43.0,
-      34.0
-    ],
-    "locations": [
-      "Iraq",
-      "Syria"
-    ],
-    "countries": [
-      "Iraq",
-      "Syria",
-      "United States",
-      "Coalition"
-    ],
-    "partOf": [],
-    "casualties": 500000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/ISIL",
-    "importance": 4,
-    "description": "Five-year war against ISIS caliphate.",
-    "id": "isis-in-iraq-and-syria",
-    "hook": "ISIS (ISIL) conquered Iraq and Syria (2014-2017), killing hundreds of thousands and creating the worst humanitarian crisis of the 21st century.",
-    "narrative": "Islamic State (ISIS/ISIL) emerged from Iraqi insurgency remnants. By 2014, ISIS controlled large swaths of Iraq and Syria. ISIS used extreme violence (beheadings, slavery, massacres) to terrify and control populations. The group exploited sectarian tensions, Iraq's state weakness, and Syria's civil war. ISIS attracted foreign fighters (20,000+) from around the world. A US-led coalition counterattack (2017) gradually degraded ISIS militarily. Estimates: hundreds of thousands killed by ISIS and in counter-operations; 10+ million displaced. Yazidis, Christians, and Shias were targeted for genocide.",
-    "significance": "ISIS represented a new form of transnational terrorism and proto-state organization. The group's social media recruitment showed modern radicalization tactics. ISIS's defeat (2017) did not eliminate the ideology or organization. ISIS prisoners and fighters remain detained; the group maintains presence in fragmented form. The conflict's humanitarian toll is still being assessed; trauma and displacement will affect generations. The conflict demonstrated that extremist groups could exploit state failure to build territorial control. Modern terrorism strategies often invoke ISIS as model or deterrent."
-  },
-  {
     "id": "libyan-civil-war-2014",
     "name": "Libyan Civil War (2014-2020)",
     "startYear": 2014,
@@ -60503,34 +58977,15 @@
       27.0
     ],
     "locations": [
-      "Libya"
-    ],
-    "countries": [
       "Libya",
-      "ISIS"
-    ],
-    "partOf": [],
-    "casualties": 10000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Libyan_Civil_War_(2014%E2%80%93present)",
-    "importance": 3,
-    "description": "Renewed civil conflict in Libya following state collapse, involving rival governments and terrorist organizations."
-  },
-  {
-    "id": "second-libyan-civil-war",
-    "name": "Second Libyan Civil War",
-    "startYear": 2014,
-    "endYear": 2020,
-    "coordinates": [
-      17.0,
-      28.0
-    ],
-    "locations": [
       "Tripoli",
       "Benghazi",
       "Sirte",
       "Derna"
     ],
     "countries": [
+      "Libya",
+      "ISIS",
       "Government of National Accord",
       "House of Representatives / LNA",
       "Islamic State",
@@ -60539,33 +58994,10 @@
       "UAE"
     ],
     "partOf": [],
-    "casualties": null,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Libyan_Civil_War",
+    "casualties": 10000,
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Libyan_Civil_War_(2014%E2%80%93present)",
     "importance": 4,
-    "description": "Six-year war between Tripoli-based GNA and Haftar's eastern LNA, with major foreign intervention."
-  },
-  {
-    "name": "Donbas War",
-    "startYear": 2014,
-    "endYear": 2022,
-    "coordinates": [
-      38.0,
-      48.0
-    ],
-    "locations": [
-      "Donbas",
-      "Ukraine"
-    ],
-    "countries": [
-      "Ukraine",
-      "Russia-backed separatists"
-    ],
-    "partOf": [],
-    "casualties": 15000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/War_in_Donbas",
-    "importance": 3,
-    "description": "Eight-year proxy conflict in eastern Ukraine.",
-    "id": "donbas-war-2"
+    "description": "Renewed civil conflict in Libya following state collapse, involving rival governments and terrorist organizations."
   },
   {
     "id": "operation-barkhane",
@@ -60608,10 +59040,11 @@
     ],
     "countries": [
       "Ukraine",
-      "Russia"
+      "Russia",
+      "Russia-backed separatists"
     ],
     "partOf": [
-      "russo-ukrainian-war"
+      "russo-ukrainian-war-2022"
     ],
     "casualties": 14000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/War_in_Donbas",
@@ -61585,27 +60018,27 @@
   },
   {
     "id": "russo-ukrainian-war-2022",
-    "name": "Russo-Ukrainian War (2022-present)",
-    "startYear": 2022,
+    "name": "Russo-Ukrainian War (2014–present)",
+    "startYear": 2014,
     "endYear": null,
     "coordinates": [
       30.5238,
       50.4501
     ],
     "locations": [
-      "Ukraine"
+      "Ukraine",
+      "Crimea",
+      "Donbas"
     ],
     "countries": [
       "Ukraine",
       "Russia"
     ],
-    "partOf": [
-      "russo-ukrainian-war"
-    ],
+    "partOf": [],
     "casualties": 350000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_War",
     "importance": 4,
-    "description": "Russian full-scale invasion of Ukraine ongoing with high casualties and potential nuclear implications.",
+    "description": "War between Russia and Ukraine that began with the annexation of Crimea and the war in Donbas in 2014 and escalated into the full-scale invasion of 2022.",
     "casualtyRange": {
       "low": 250000,
       "high": 450000,
@@ -61614,7 +60047,13 @@
     },
     "hook": "Russia's 2022 invasion of Ukraine has killed hundreds of thousands of soldiers on both sides, displaced 8+ million people, and triggered the largest European war since 1945.",
     "narrative": "Russia invaded Ukraine (Feb 2022) seeking regime change and territorial control. Ukraine resisted fiercely; President Zelensky became a symbol of defiance. Atrocities emerged: Bucha massacre, Irpin killings, sexual violence. Russia withdrew from Kiev (March 2022) but consolidated control in Donbas. Artillery-heavy war of attrition followed. NATO supplied weapons; Ukraine received military aid worth tens of billions. By 2025, the war continued with no resolution. Casualty figures are contested, but every credible estimate finds Russian losses substantially higher than Ukrainian. Military deaths (distinct from total casualties, which also count the wounded) are put at roughly 150,000-250,000 for Russia (UK Ministry of Defence and CSIS, 2025) against roughly 45,000-100,000 for Ukraine (President Zelensky cited about 43,000 killed in December 2024; several Western estimates run higher). Counting the wounded, total casualties exceed one million for Russia and several hundred thousand for Ukraine. The UN has verified about 14,000 civilian deaths, with the true toll believed to be considerably higher. More than 8 million Ukrainians were displaced.",
-    "significance": "Russia's invasion shattered the post-Cold War international order and triggered NATO's largest expansion since Cold War. The war revived European militarization and defense spending. Ukrainian resistance inspired global sympathy and demonstrated smaller nations' capacity to resist. The war's scale (Eastern Front) became the largest European conflict since WWII. Western military aid to Ukraine (weapons, intelligence) became central to conflict. Russia's isolation accelerated its dependence on China. The war remains unresolved; the potential for wider NATO-Russia conflict remains."
+    "significance": "Russia's invasion shattered the post-Cold War international order and triggered NATO's largest expansion since Cold War. The war revived European militarization and defense spending. Ukrainian resistance inspired global sympathy and demonstrated smaller nations' capacity to resist. The war's scale (Eastern Front) became the largest European conflict since WWII. Western military aid to Ukraine (weapons, intelligence) became central to conflict. Russia's isolation accelerated its dependence on China. The war remains unresolved; the potential for wider NATO-Russia conflict remains.",
+    "sources": [
+      {
+        "label": "Derived from HCED child battles; see Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_War"
+      }
+    ]
   },
   {
     "id": "nagorno-karabakh-2023",
@@ -61658,31 +60097,6 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/2023_Nigerien_coup_d%27%C3%A9tat",
     "importance": 3,
     "description": "Presidential Guard general Tchiani's overthrow of Mohamed Bazoum, deepening the Sahel security crisis."
-  },
-  {
-    "id": "israel-hamas-war-2023",
-    "name": "Israel-Hamas War (2023-present)",
-    "startYear": 2023,
-    "endYear": null,
-    "coordinates": [
-      35.2271,
-      31.9454
-    ],
-    "locations": [
-      "Gaza",
-      "Israel",
-      "Palestine"
-    ],
-    "countries": [
-      "Israel",
-      "Hamas",
-      "Palestine"
-    ],
-    "partOf": [],
-    "casualties": 50000,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/2023_Israel%E2%80%93Hamas_war",
-    "importance": 3,
-    "description": "War following Hamas October 2023 attack on Israel with massive casualties in Gaza."
   },
   {
     "id": "sudan-conflict-2023",
@@ -61733,17 +60147,20 @@
     "id": "gaza-war-2023",
     "name": "Gaza War (2023-present)",
     "startYear": 2023,
-    "endYear": 2024,
+    "endYear": null,
     "coordinates": [
       34.5,
       31.5
     ],
     "locations": [
-      "Gaza"
+      "Gaza",
+      "Israel",
+      "Palestine"
     ],
     "countries": [
       "Israel",
-      "Hamas"
+      "Hamas",
+      "Palestine"
     ],
     "partOf": [],
     "casualties": 46000,
@@ -62420,39 +60837,6 @@
     ]
   },
   {
-    "id": "al-kanemi-s-defence-of-bornu",
-    "name": "Al-Kanemi's Defence of Bornu",
-    "startYear": 1808,
-    "endYear": 1812,
-    "coordinates": [
-      13.5,
-      12.5
-    ],
-    "locations": [
-      "Ngazargamu",
-      "Kanem-Bornu"
-    ],
-    "countries": [
-      "Bornu Empire (al-Kanemi)",
-      "Sokoto jihadists"
-    ],
-    "partOf": [],
-    "casualties": null,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Muhammad_al-Amin_al-Kanemi",
-    "importance": 3,
-    "description": "After Fulani jihadists sacked the Bornu capital Ngazargamu in 1808, the scholar-warrior Muhammad al-Amin al-Kanemi rallied resistance, halted the Sokoto jihad's eastward expansion, and became Bornu's effective ruler.",
-    "sources": [
-      {
-        "label": "Wikipedia: Muhammad al-Amin al-Kanemi",
-        "url": "https://en.wikipedia.org/wiki/Muhammad_al-Amin_al-Kanemi"
-      },
-      {
-        "label": "Histories of Kanem-Bornu",
-        "url": null
-      }
-    ]
-  },
-  {
     "id": "merina-conquest-of-betsileo",
     "name": "Merina Conquest of Betsileo",
     "startYear": 1810,
@@ -62542,7 +60926,7 @@
       "aztec-empire"
     ],
     "partOf": [
-      "spanish-conquest-aztec-empire"
+      "spanish-conquest-mexico"
     ],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Otumba",
@@ -62580,7 +60964,7 @@
       "americas-inca-tawantinsuyu"
     ],
     "partOf": [
-      "spanish-conquest-inca-empire"
+      "spanish-conquest-peru"
     ],
     "casualties": null,
     "casualtyRange": {
@@ -62624,7 +61008,7 @@
       "spanish-americas"
     ],
     "partOf": [
-      "spanish-conquest-inca-empire"
+      "spanish-conquest-peru"
     ],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Siege_of_Cusco",
@@ -62662,7 +61046,7 @@
       "spanish-americas"
     ],
     "partOf": [
-      "spanish-conquest-inca-empire"
+      "spanish-conquest-peru"
     ],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Neo-Inca_State",
@@ -63244,7 +61628,7 @@
       "spanish-americas"
     ],
     "partOf": [
-      "spanish-conquest-aztec-empire"
+      "spanish-conquest-mexico"
     ],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Cintla",
@@ -72564,7 +70948,7 @@
       "Nigeria"
     ],
     "partOf": [
-      "biafran-war"
+      "nigerian-civil-war"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -80718,7 +79102,7 @@
       "Granada"
     ],
     "partOf": [
-      "spanish-conquest-granada"
+      "spanish-moorish-granada"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -95180,7 +93564,7 @@
       "Cadiz"
     ],
     "partOf": [
-      "spanish-conquest-granada"
+      "spanish-moorish-granada"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -103187,7 +101571,7 @@
       "Granada"
     ],
     "partOf": [
-      "spanish-conquest-granada"
+      "spanish-moorish-granada"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -106007,7 +104391,7 @@
       "Nigeria"
     ],
     "partOf": [
-      "biafran-war"
+      "nigerian-civil-war"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -119945,7 +118329,7 @@
       "Biafran Rebels"
     ],
     "partOf": [
-      "biafran-war"
+      "nigerian-civil-war"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -159191,7 +157575,7 @@
       "Biafran Rebels"
     ],
     "partOf": [
-      "biafran-war"
+      "nigerian-civil-war"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -161914,7 +160298,7 @@
       "europe-venetian-republic"
     ],
     "partOf": [
-      "cyprus-war-1570"
+      "ottoman-venetian-war-1570"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -177898,7 +176282,7 @@
       "Granada"
     ],
     "partOf": [
-      "spanish-conquest-granada"
+      "spanish-moorish-granada"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -202589,7 +200973,7 @@
       "Ashikaga Rebels"
     ],
     "partOf": [
-      "nanboku-cho-war"
+      "taiheiki-wars"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -226906,7 +225290,7 @@
       "kingdom-of-aragon"
     ],
     "partOf": [
-      "spanish-conquest-granada"
+      "spanish-moorish-granada"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -229103,7 +227487,7 @@
       "Granada"
     ],
     "partOf": [
-      "spanish-conquest-granada"
+      "spanish-moorish-granada"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -232948,7 +231332,7 @@
       "kingdom-of-aragon"
     ],
     "partOf": [
-      "spanish-conquest-granada"
+      "spanish-moorish-granada"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -236164,7 +234548,7 @@
       "Indonesian Rebels"
     ],
     "partOf": [
-      "indonesian-war-independence"
+      "indonesian-national-revolution-1945"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -244626,7 +243010,7 @@
       "Japan"
     ],
     "partOf": [
-      "nanboku-cho-war"
+      "taiheiki-wars"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -266300,7 +264684,7 @@
       "Biafran Rebels"
     ],
     "partOf": [
-      "biafran-war"
+      "nigerian-civil-war"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -269189,7 +267573,7 @@
       "Biafran Rebels"
     ],
     "partOf": [
-      "biafran-war"
+      "nigerian-civil-war"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -281001,7 +279385,7 @@
       "Biafran Rebels"
     ],
     "partOf": [
-      "biafran-war"
+      "nigerian-civil-war"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -312772,7 +311156,7 @@
       "Emperor Go Murakami"
     ],
     "partOf": [
-      "nanboku-cho-war"
+      "taiheiki-wars"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -329228,7 +327612,7 @@
       "Kikuchi"
     ],
     "partOf": [
-      "nanboku-cho-war"
+      "taiheiki-wars"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -342787,7 +341171,7 @@
       "Biafran Rebels"
     ],
     "partOf": [
-      "biafran-war"
+      "nigerian-civil-war"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -360675,7 +359059,7 @@
       "kingdom-of-castile"
     ],
     "partOf": [
-      "spanish-conquest-granada"
+      "spanish-moorish-granada"
     ],
     "casualties": null,
     "wikipediaUrl": null,
@@ -375742,36 +374126,6 @@
       {
         "label": "Derived from HCED child battles; see Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Vellore_mutiny"
-      }
-    ]
-  },
-  {
-    "id": "russo-ukrainian-war",
-    "name": "Russo-Ukrainian War (2014–present)",
-    "startYear": 2014,
-    "endYear": null,
-    "coordinates": [
-      34.0,
-      48.5
-    ],
-    "locations": [
-      "Crimea",
-      "Donbas",
-      "Ukraine"
-    ],
-    "countries": [
-      "Russia",
-      "Ukraine"
-    ],
-    "partOf": [],
-    "casualties": null,
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_War",
-    "importance": 4,
-    "description": "War between Russia and Ukraine that began with the annexation of Crimea and the war in Donbas in 2014 and escalated into the full-scale invasion of 2022.",
-    "sources": [
-      {
-        "label": "Derived from HCED child battles; see Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_War"
       }
     ]
   }
