@@ -91,7 +91,8 @@
    {
     "id": "british-empire-1947",
     "from": 1707
-   }
+   },
+   "united-kingdom-modern"
   ],
   "british-india": [
    "british-india-1765",
@@ -106,10 +107,13 @@
    {
     "id": "americas-united-states-1860",
     "to": 1865
-   }
+   },
+   "united-states-1886",
+   "united-states-1959"
   ],
   "france": [
-   "kingdom-of-france"
+   "kingdom-of-france",
+   "france-modern"
   ],
   "franks": [
    "europe-frankish-kingdom",
@@ -123,7 +127,8 @@
    {
     "id": "spanish-americas",
     "from": 1492
-   }
+   },
+   "spain-modern"
   ],
   "portugal": [
    "kingdom-of-portugal"
@@ -136,7 +141,8 @@
     "id": "soviet-union-1938",
     "from": 1918
    },
-   "soviet-union-1960"
+   "soviet-union-1960",
+   "russian-federation"
   ],
   "soviet": [
    {
@@ -157,7 +163,9 @@
    },
    "third-reich-1939",
    "third-reich-1941",
-   "third-reich-1942"
+   "third-reich-1942",
+   "west-germany",
+   "germany-1990"
   ],
   "third-reich": [
    {
@@ -185,7 +193,8 @@
    "swedish-empire"
   ],
   "poland": [
-   "poland-lithuania"
+   "poland-lithuania",
+   "poland-modern"
   ],
   "hungary": [
    "kingdom-of-hungary",
@@ -203,7 +212,8 @@
    {
     "id": "asia-qajar-dynasty",
     "from": 1796
-   }
+   },
+   "iran-modern"
   ],
   "mughal": [
    "mughal-early",
@@ -226,7 +236,9 @@
    "song-dynasty-southern",
    "yuan-dynasty",
    "ming-dynasty-1400",
-   "qing-dynasty-1790"
+   "qing-dynasty-1790",
+   "republic-of-china-1912",
+   "peoples-republic-of-china"
   ],
   "song": [
    "song-dynasty-northern",
@@ -252,7 +264,8 @@
    },
    "empire-of-japan-1910",
    "empire-of-japan-1937",
-   "empire-of-japan-1942"
+   "empire-of-japan-1942",
+   "japan-modern"
   ],
   "empire-of-japan": [
    {
@@ -276,17 +289,20 @@
     "from": 1171
    },
    "mena-mamluk-sultanate",
-   "khedivate-of-egypt"
+   "khedivate-of-egypt",
+   "egypt-modern"
   ],
   "mexico": [
    "americas-mexican-empire-iturbide",
    "americas-mexican-republic-1824",
-   "americas-mexico-1848"
+   "americas-mexico-1848",
+   "mexico-modern"
   ],
   "burma": [
    "asia-bagan-kingdom",
    "toungoo-burma",
-   "asia-konbaung-burma"
+   "asia-konbaung-burma",
+   "myanmar-modern"
   ],
   "siam": [
    "ayutthaya-kingdom",
@@ -295,11 +311,15 @@
   "korea": [
    "asia-goryeo",
    "joseon-dynasty",
-   "korean-empire"
+   "korean-empire",
+   "south-korea",
+   "north-korea"
   ],
   "vietnam": [
    "dai-viet-vietnam",
-   "asia-nguyen-vietnam"
+   "asia-nguyen-vietnam",
+   "north-vietnam",
+   "vietnam-modern"
   ],
   "caliphate": [
    "rashidun-caliphate",
@@ -321,7 +341,8 @@
   "ethiopia": [
    "africa-ethiopian-empire-medieval",
    "africa-ethiopian-empire-menelik",
-   "ethiopian-empire"
+   "ethiopian-empire",
+   "ethiopia-modern"
   ],
   "assyria": [
    "assyrian-middle",

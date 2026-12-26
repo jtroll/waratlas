@@ -210,13 +210,22 @@ export default function AboutModal({ open, onClose }: AboutModalProps) {
                 10m cultural vectors (public domain).
               </li>
               <li>
-                <strong>Historical empire boundaries</strong>: Combination of{' '}
+                <strong>Historical empire &amp; modern state boundaries</strong>: Combination of{' '}
                 <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener noreferrer">aourednik / historical-basemaps</a>{' '}
                 (GPL-3.0),{' '}
+                <a href="https://icr.ethz.ch/data/cshapes/" target="_blank" rel="noopener noreferrer">CShapes 2.0</a>{' '}
+                (ETH Zürich, CC BY-NC-SA 4.0 — Cold War and modern sovereign states),{' '}
                 <a href="https://doi.org/10.5281/zenodo.13363121" target="_blank" rel="noopener noreferrer">Cliopatria / Seshat</a>{' '}
                 (CC BY 4.0), modern country unions where they approximate the empire, and
                 hand-constructed polygons from scholarly atlases — always marked dashed where
                 extent is approximate or the polity lacked fixed frontiers.
+              </li>
+              <li>
+                <strong>World population context</strong>: Share-of-world-population percentages
+                use{' '}
+                <a href="https://doi.org/10.24416/UU01-AE8M9H" target="_blank" rel="noopener noreferrer">HYDE 3.3</a>{' '}
+                (Klein Goldewijk et al., CC BY 3.0) for 3100 BCE–2000 CE and UN World Population
+                Prospects for 2000–2026.
               </li>
               <li>
                 <strong>Basemap tiles &amp; styling</strong>:{' '}

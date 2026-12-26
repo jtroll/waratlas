@@ -4,6 +4,7 @@ import { useRef, useEffect, useState, forwardRef, useImperativeHandle, memo } fr
 import mapboxgl from 'mapbox-gl';
 import 'mapbox-gl/dist/mapbox-gl.css';
 import { ActiveConflict, Conflict, ScreenPosition } from '@/lib/types';
+import { classifyConflict } from '@/lib/conflict-category';
 import { DATA_URLS } from '@/lib/data-urls';
 import type { CameraState } from '@/lib/hash';
 import { MapboxTokenFallback } from './ErrorBoundary';
@@ -14,6 +15,9 @@ interface MapViewProps {
   currentYear: number;
   onConflictClick: (conflict: Conflict) => void;
   onConflictDotClick: (conflict: Conflict) => void;
+  /** Called when a click hits multiple overlapping conflicts at the same
+   *  screen point (e.g. stacked capital cities like Beijing or Baghdad). */
+  onConflictStackClick?: (conflicts: Conflict[], screen: ScreenPosition) => void;
   selectedConflictId: string | null;
   /** Fires on Mapbox's `load` event (style ready). The page uses it to
    *  lift the loading screen instead of guessing with a timeout. Zoom is
@@ -133,6 +137,7 @@ function toEmpireProperties(
 //   --ink-text  oklch(0.94 0.012 85) → rgb(239, 235, 226)
 //   --ink-0     oklch(0.16 0.012 250) → rgb(9, 14, 18)
 const VERMILION = 'rgb(222, 79, 68)';
+const ROSE = 'rgb(196, 86, 132)';
 const AMBER = 'rgb(232, 171, 62)';
 const IVORY = 'rgb(239, 235, 226)';
 const INK = 'rgb(9, 14, 18)';
@@ -232,43 +237,43 @@ const MODERN_BORDER_LAYERS: ModernBorderLayer[] = [
   {
     id: 'admin-0-boundary',
     paintProperty: 'line-opacity',
-    fadeStart: 1900,
-    fadeEnd: 1990,
+    fadeStart: 1992,
+    fadeEnd: 2005,
     maxOpacity: 0.5,
   },
   {
     id: 'admin-0-boundary-disputed',
     paintProperty: 'line-opacity',
-    fadeStart: 1900,
-    fadeEnd: 1990,
+    fadeStart: 1992,
+    fadeEnd: 2005,
     maxOpacity: 0.5,
   },
   {
     id: 'admin-0-boundary-bg',
     paintProperty: 'line-opacity',
-    fadeStart: 1900,
-    fadeEnd: 1990,
+    fadeStart: 1992,
+    fadeEnd: 2005,
     maxOpacity: 0.5,
   },
   {
     id: 'admin-1-boundary',
     paintProperty: 'line-opacity',
-    fadeStart: 1950,
-    fadeEnd: 2000,
+    fadeStart: 1995,
+    fadeEnd: 2010,
     maxOpacity: 0.4,
   },
   {
     id: 'country-label',
     paintProperty: 'text-opacity',
-    fadeStart: 1900,
-    fadeEnd: 1990,
+    fadeStart: 1992,
+    fadeEnd: 2005,
     maxOpacity: 0.5,
   },
   {
     id: 'state-label',
     paintProperty: 'text-opacity',
-    fadeStart: 1950,
-    fadeEnd: 2000,
+    fadeStart: 1995,
+    fadeEnd: 2010,
     maxOpacity: 0.4,
   },
 ];
@@ -310,6 +315,7 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
     currentYear,
     onConflictClick,
     onConflictDotClick,
+    onConflictStackClick,
     selectedConflictId,
     onMapLoad,
     onMapMove,
@@ -331,6 +337,8 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
   // through refs so a changed callback is never a stale closure.
   const onConflictDotClickRef = useRef(onConflictDotClick);
   useEffect(() => { onConflictDotClickRef.current = onConflictDotClick; }, [onConflictDotClick]);
+  const onConflictStackClickRef = useRef(onConflictStackClick);
+  useEffect(() => { onConflictStackClickRef.current = onConflictStackClick; }, [onConflictStackClick]);
   const onMapMoveRef = useRef(onMapMove);
   useEffect(() => { onMapMoveRef.current = onMapMove; }, [onMapMove]);
   // Non-blocking notices. bordersError: cities/empires fetch failed (the
@@ -1003,15 +1011,20 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
       // while the dense field of dots stays intact. Colours are the sRGB
       // equivalents of the palette tokens (VERMILION / AMBER / IVORY).
 
-      // Outer breathing ring — soft vermilion fill, big radius; fades
-      // toward (never to) 5% at world zoom so 100+ dots don't smear.
+      // Outer breathing ring — soft vermilion fill (muted crimson-rose for
+      // genocide / mass violence), big radius; fades toward (never to) 5%
+      // at world zoom so 100+ dots don't smear.
       m.addLayer({
         id: 'conflict-glow',
         type: 'circle',
         source: 'conflicts',
         paint: {
           'circle-radius': zoomRadius(10, 18, 30),
-          'circle-color': VERMILION,
+          'circle-color': [
+            'match', ['get', 'category'],
+            'mass-violence', ROSE,
+            VERMILION,
+          ],
           'circle-opacity': zoomScaled((k) => ['*', ['get', 'opacity'], k], 0.05, 0.08, 0.10),
           'circle-blur': 1.1,
         },
@@ -1029,16 +1042,17 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
           'circle-stroke-color': [
             'case',
             isSelected, 'rgba(232, 171, 62, 0.85)',
-            'rgba(222, 79, 68, 0.7)',
+            ['==', ['get', 'category'], 'mass-violence'], 'rgba(196, 86, 132, 0.72)',
+            ['==', ['get', 'category'], 'battle'], 'rgba(222, 79, 68, 0.45)',
+            'rgba(222, 79, 68, 0.72)',
           ],
           'circle-stroke-opacity': ['get', 'opacity'],
         },
       });
 
-      // Inner dot — vermilion, amber when selected. Sized so it stays
-      // legible at low zoom even without an InfoBoxLayer label drawing
-      // the eye to it (the InfoBoxLayer caps at 6–12 boxes; everything
-      // else needs to be visible on its own).
+      // Inner dot — vermilion (muted crimson-rose for mass violence), amber
+      // when selected. Sized so it stays legible at low zoom even without an
+      // InfoBoxLayer label drawing the eye to it.
       m.addLayer({
         id: 'conflict-points',
         type: 'circle',
@@ -1048,6 +1062,7 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
           'circle-color': [
             'case',
             isSelected, AMBER,
+            ['==', ['get', 'category'], 'mass-violence'], ROSE,
             VERMILION,
           ],
           'circle-opacity': ['get', 'opacity'],
@@ -1084,7 +1099,11 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
         filter: ['>=', ['get', 'importance'], 5],
         paint: {
           'circle-radius': ['interpolate', ['linear'], ['zoom'], 1.5, 10, 4, 14, 7, 18],
-          'circle-color': VERMILION,
+          'circle-color': [
+            'match', ['get', 'category'],
+            'mass-violence', ROSE,
+            VERMILION,
+          ],
           'circle-opacity': zoomScaled((k) => ['*', ['get', 'opacity'], k], 0.05, 0.065, 0.08),
           'circle-blur': 0.8,
         },
@@ -1093,12 +1112,45 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
       // Click + hover handlers for the marker triplet.
       // Bind to ALL three layers so users can hit any part of the breathing
       // ring or the dot — much more forgiving target than the 5px dot alone.
+      // Guard against duplicate layer callbacks on the same pointer click,
+      // and surface stacked dots at the same location via onConflictStackClick.
       const conflictMarkerLayers = ['conflict-glow', 'conflict-mid', 'conflict-points'];
+      const stackQueryLayers = ['conflict-points', 'conflict-mid'];
+      let lastHandledClick: Event | null = null;
       const handleMarkerClick = (e: mapboxgl.MapMouseEvent & { features?: mapboxgl.MapboxGeoJSONFeature[] }) => {
+        if (e.originalEvent === lastHandledClick) return;
+        lastHandledClick = e.originalEvent;
+
+        const byId = new Map(activeConflictsRef.current.map((c) => [c.id, c]));
+        const rendered = m.queryRenderedFeatures(e.point, { layers: stackQueryLayers });
+        const seen = new Set<string>();
+        const stacked: Conflict[] = [];
+        for (const f of rendered) {
+          const cid = f.properties?.id as string | undefined;
+          if (!cid || seen.has(cid)) continue;
+          const rec = byId.get(cid);
+          if (rec) {
+            seen.add(cid);
+            stacked.push(rec);
+          }
+        }
+
+        if (stacked.length > 1 && onConflictStackClickRef.current) {
+          // Order stacked items most prominent first (importance, then casualties).
+          stacked.sort(
+            (a, b) =>
+              (b.importance - a.importance) ||
+              ((b.casualties ?? 0) - (a.casualties ?? 0)) ||
+              a.name.localeCompare(b.name),
+          );
+          e.originalEvent.stopPropagation();
+          onConflictStackClickRef.current(stacked, { x: e.point.x, y: e.point.y });
+          return;
+        }
+
         const feat = e.features?.[0];
-        if (!feat?.properties) return;
-        const id = feat.properties.id as string;
-        const conflict = activeConflictsRef.current.find((c) => c.id === id);
+        const fallbackId = feat?.properties?.id as string | undefined;
+        const conflict = stacked[0] ?? (fallbackId ? byId.get(fallbackId) : undefined);
         if (!conflict) return;
         e.originalEvent.stopPropagation();
         onConflictDotClickRef.current(conflict);
@@ -1169,6 +1221,7 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
           importance: c.importance,
           opacity: c.opacity,
           casualties: c.casualties,
+          category: classifyConflict(c),
         },
       })),
     };

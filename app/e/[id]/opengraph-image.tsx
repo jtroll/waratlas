@@ -180,11 +180,11 @@ export default function EmpireOgImage({ params }: { params: { id: string } }) {
             paddingTop: 20,
           }}
         >
-          <div style={{ fontSize: 24, color: '#efebe2' }}>
+          <div style={{ display: 'flex', fontSize: 24, color: '#efebe2' }}>
             {warsCount > 0 ? `${warsCount} linked ${warsCount === 1 ? 'conflict' : 'conflicts'} in the atlas` : 'Explore shifting borders in War Atlas'}
           </div>
-          <div style={{ fontSize: 14, fontFamily: 'monospace', letterSpacing: '0.08em', color: '#7c7870' }}>
-            WAR ATLAS · /E/{(empire?.id ?? params.id).toUpperCase().slice(0, 32)}
+          <div style={{ display: 'flex', fontSize: 14, fontFamily: 'monospace', letterSpacing: '0.08em', color: '#7c7870' }}>
+            {`WAR ATLAS · /E/${(empire?.id ?? params.id).toUpperCase().slice(0, 32)}`}
           </div>
         </div>
       </div>

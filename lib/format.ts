@@ -143,6 +143,7 @@ export const EMPIRE_SOURCE_LABELS: Record<string, string> = {
   'reconstructed-clipped-country': 'reconstructed from Natural Earth country boundaries',
   'approximate-cultural-extent': 'approximate cultural extent (no primary GIS source)',
   'cliopatria-seshat': 'Cliopatria / Seshat Global History Databank (CC BY 4.0)',
+  'cshapes-2.0': 'CShapes 2.0 (ETH Zürich, CC BY-NC-SA 4.0)',
   'manual': 'manual construction / verification',
 };
 

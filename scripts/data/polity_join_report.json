@@ -1,53 +1,54 @@
 {
  "summary": {
-  "records": 10886,
-  "recordsWithPolityIds": 7318,
-  "mentions": 24595,
-  "mentionsResolved": 10751,
+  "records": 10821,
+  "recordsWithPolityIds": 7903,
+  "mentions": 24497,
+  "mentionsResolved": 11952,
   "importance3plus": {
-   "records": 2072,
-   "matched": 1283,
-   "rate": 0.6192
+   "records": 2013,
+   "matched": 1461,
+   "rate": 0.7258
   },
   "byEra": {
    "ancient (<500)": {
-    "records": 889,
-    "matched": 633
+    "records": 887,
+    "matched": 631
    },
    "medieval (500-1499)": {
-    "records": 1750,
-    "matched": 1197
+    "records": 1744,
+    "matched": 1194
    },
    "early modern (1500-1799)": {
-    "records": 2763,
-    "matched": 2135
+    "records": 2744,
+    "matched": 2118
    },
    "modern (1800-1944)": {
-    "records": 4487,
-    "matched": 3288
+    "records": 4474,
+    "matched": 3414
    },
    "post-1945": {
-    "records": 997,
-    "matched": 65
+    "records": 972,
+    "matched": 546
    }
   }
  },
  "labels": {
   "United Kingdom": {
-   "count": 1537,
-   "importance3plus": 127,
+   "count": 1534,
+   "importance3plus": 124,
    "matched": "british-empire-1815",
-   "matchedCount": 1494,
+   "matchedCount": 1534,
    "ids": {
     "british-empire-1815": 288,
-    "british-empire-1900": 241,
+    "british-empire-1900": 240,
     "british-empire-1763": 184,
-    "british-empire-1939": 167,
+    "british-empire-1939": 166,
     "british-empire-1837": 152,
     "british-empire-1750": 115,
     "british-empire-1783": 111,
     "british-empire-1858": 101,
     "british-empire-1880": 65,
+    "united-kingdom-modern": 42,
     "british-empire-1921": 30,
     "british-empire-1700": 24,
     "british-empire-1947": 10,
@@ -55,70 +56,76 @@
    }
   },
   "France": {
-   "count": 1534,
-   "importance3plus": 147,
+   "count": 1529,
+   "importance3plus": 142,
    "matched": "kingdom-of-france",
-   "matchedCount": 535,
+   "matchedCount": 622,
    "ids": {
-    "kingdom-of-france": 535
+    "kingdom-of-france": 533,
+    "france-modern": 89
    }
   },
   "United States": {
-   "count": 1111,
-   "importance3plus": 83,
+   "count": 1108,
+   "importance3plus": 80,
    "matched": "americas-united-states-1860",
-   "matchedCount": 581,
+   "matchedCount": 929,
    "ids": {
-    "americas-united-states-1860": 411,
+    "americas-united-states-1860": 410,
+    "united-states-1886": 263,
     "americas-united-states-1804": 92,
+    "united-states-1959": 86,
     "americas-united-states-1848": 57,
     "americas-united-states-1790": 21
    }
   },
   "Spain": {
-   "count": 686,
-   "importance3plus": 64,
+   "count": 685,
+   "importance3plus": 63,
    "matched": "spanish-americas",
-   "matchedCount": 598,
+   "matchedCount": 651,
    "ids": {
-    "spanish-americas": 593,
+    "spanish-americas": 592,
+    "spain-modern": 54,
     "kingdom-of-castile": 5
    }
   },
   "Ottoman Empire": {
-   "count": 612,
-   "importance3plus": 91,
+   "count": 608,
+   "importance3plus": 88,
    "matched": "ottoman-late",
-   "matchedCount": 611,
+   "matchedCount": 607,
    "ids": {
-    "ottoman-late": 388,
-    "ottoman-peak": 88,
+    "ottoman-late": 387,
     "ottoman-mid": 87,
+    "ottoman-peak": 85,
     "ottoman-early": 48
    }
   },
   "Russia": {
-   "count": 548,
-   "importance3plus": 61,
+   "count": 546,
+   "importance3plus": 59,
    "matched": "russian-empire",
-   "matchedCount": 532,
+   "matchedCount": 546,
    "ids": {
-    "russian-empire": 520,
+    "russian-empire": 519,
+    "russian-federation": 15,
     "grand-duchy-moscow": 9,
     "soviet-union-1938": 2,
     "kyivan-rus": 1
    }
   },
   "Germany": {
-   "count": 393,
-   "importance3plus": 21,
+   "count": 391,
+   "importance3plus": 19,
    "matched": "german-empire",
-   "matchedCount": 391,
+   "matchedCount": 390,
    "ids": {
-    "german-empire": 178,
+    "german-empire": 176,
     "third-reich-1942": 154,
     "third-reich-1941": 49,
-    "third-reich-1939": 10
+    "third-reich-1939": 10,
+    "west-germany": 1
    }
   },
   "Confederate States of America": {
@@ -131,12 +138,12 @@
    }
   },
   "England": {
-   "count": 341,
-   "importance3plus": 38,
+   "count": 340,
+   "importance3plus": 37,
    "matched": "kingdom-of-england",
-   "matchedCount": 339,
+   "matchedCount": 338,
    "ids": {
-    "kingdom-of-england": 338,
+    "kingdom-of-england": 337,
     "british-empire-1750": 1
    }
   },
@@ -162,28 +169,31 @@
    }
   },
   "Japan": {
-   "count": 272,
-   "importance3plus": 23,
+   "count": 269,
+   "importance3plus": 20,
    "matched": "empire-of-japan-1942",
-   "matchedCount": 242,
+   "matchedCount": 243,
    "ids": {
     "empire-of-japan-1942": 140,
     "empire-of-japan-1895": 45,
-    "empire-of-japan-1937": 43,
+    "empire-of-japan-1937": 42,
     "empire-of-japan-1910": 6,
     "tokugawa-shogunate": 3,
     "asia-heian-period": 2,
     "asia-kamakura-shogunate": 2,
+    "japan-modern": 2,
     "asia-yamato-kingdom": 1
    }
   },
   "China": {
-   "count": 233,
-   "importance3plus": 17,
+   "count": 232,
+   "importance3plus": 16,
    "matched": "qing-dynasty-1790",
-   "matchedCount": 148,
+   "matchedCount": 232,
    "ids": {
     "qing-dynasty-1790": 122,
+    "republic-of-china-1912": 55,
+    "peoples-republic-of-china": 29,
     "ming-dynasty-1400": 10,
     "tang-dynasty": 5,
     "sui-dynasty": 3,
@@ -195,22 +205,13 @@
    }
   },
   "Sweden": {
-   "count": 213,
-   "importance3plus": 23,
+   "count": 211,
+   "importance3plus": 21,
    "matched": "swedish-empire",
-   "matchedCount": 140,
+   "matchedCount": 138,
    "ids": {
-    "swedish-empire": 135,
+    "swedish-empire": 133,
     "kalmar-union": 5
-   }
-  },
-  "Netherlands": {
-   "count": 203,
-   "importance3plus": 27,
-   "matched": "dutch-republic",
-   "matchedCount": 141,
-   "ids": {
-    "dutch-republic": 141
    }
   },
   "Prussia": {
@@ -224,9 +225,18 @@
     "kingdom-of-prussia-1715": 2
    }
   },
+  "Netherlands": {
+   "count": 202,
+   "importance3plus": 26,
+   "matched": "dutch-republic",
+   "matchedCount": 141,
+   "ids": {
+    "dutch-republic": 141
+   }
+  },
   "Austria": {
-   "count": 200,
-   "importance3plus": 25,
+   "count": 199,
+   "importance3plus": 24,
    "matched": "austro-hungarian",
    "matchedCount": 7,
    "ids": {
@@ -250,21 +260,22 @@
    }
   },
   "Poland": {
-   "count": 171,
-   "importance3plus": 22,
+   "count": 169,
+   "importance3plus": 20,
    "matched": "poland-lithuania",
-   "matchedCount": 138,
+   "matchedCount": 137,
    "ids": {
-    "poland-lithuania": 138
+    "poland-lithuania": 136,
+    "poland-modern": 1
    }
   },
   "Portugal": {
-   "count": 164,
-   "importance3plus": 33,
+   "count": 163,
+   "importance3plus": 32,
    "matched": "kingdom-of-portugal",
-   "matchedCount": 41,
+   "matchedCount": 40,
    "ids": {
-    "kingdom-of-portugal": 41
+    "kingdom-of-portugal": 40
    }
   },
   "Persia": {
@@ -295,13 +306,13 @@
    }
   },
   "Soviet Union": {
-   "count": 125,
-   "importance3plus": 25,
+   "count": 124,
+   "importance3plus": 24,
    "matched": "soviet-union-1938",
-   "matchedCount": 125,
+   "matchedCount": 124,
    "ids": {
     "soviet-union-1938": 105,
-    "soviet-union-1960": 20
+    "soviet-union-1960": 19
    }
   },
   "Marathas": {
@@ -314,8 +325,8 @@
    }
   },
   "Denmark": {
-   "count": 107,
-   "importance3plus": 7,
+   "count": 106,
+   "importance3plus": 6,
    "matched": "kalmar-union",
    "matchedCount": 6,
    "ids": {
@@ -325,9 +336,10 @@
   "Egypt": {
    "count": 101,
    "importance3plus": 37,
-   "matched": "egyptian-new-kingdom-peak",
-   "matchedCount": 53,
+   "matched": "egypt-modern",
+   "matchedCount": 82,
    "ids": {
+    "egypt-modern": 29,
     "egyptian-new-kingdom-peak": 16,
     "khedivate-of-egypt": 12,
     "ptolemaic-egypt": 8,
@@ -353,20 +365,12 @@
    "count": 94,
    "importance3plus": 11,
    "matched": "americas-mexican-republic-1824",
-   "matchedCount": 80,
+   "matchedCount": 91,
    "ids": {
     "americas-mexican-republic-1824": 55,
     "americas-mexico-1848": 21,
+    "mexico-modern": 11,
     "americas-mexican-empire-iturbide": 4
-   }
-  },
-  "Venice": {
-   "count": 87,
-   "importance3plus": 27,
-   "matched": "europe-venetian-republic",
-   "matchedCount": 86,
-   "ids": {
-    "europe-venetian-republic": 86
    }
   },
   "Indian Rebels": {
@@ -376,21 +380,32 @@
    "matchedCount": 0,
    "ids": {}
   },
+  "Venice": {
+   "count": 84,
+   "importance3plus": 25,
+   "matched": "europe-venetian-republic",
+   "matchedCount": 83,
+   "ids": {
+    "europe-venetian-republic": 83
+   }
+  },
+  "Italy": {
+   "count": 84,
+   "importance3plus": 7,
+   "matched": "italy-modern",
+   "matchedCount": 49,
+   "ids": {
+    "italy-modern": 49
+   }
+  },
   "Afghanistan": {
-   "count": 85,
-   "importance3plus": 11,
+   "count": 83,
+   "importance3plus": 9,
    "matched": "durrani-empire",
    "matchedCount": 29,
    "ids": {
     "durrani-empire": 29
    }
-  },
-  "Italy": {
-   "count": 85,
-   "importance3plus": 8,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
   },
   "Carthage": {
    "count": 81,
@@ -427,13 +442,6 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "Israel": {
-   "count": 70,
-   "importance3plus": 19,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
   "Athens": {
    "count": 69,
    "importance3plus": 7,
@@ -451,6 +459,13 @@
    "ids": {
     "holy-roman-empire": 64
    }
+  },
+  "Israel": {
+   "count": 69,
+   "importance3plus": 18,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
   },
   "Parliamentarians": {
    "count": 63,
@@ -479,8 +494,8 @@
    }
   },
   "Paraguay": {
-   "count": 60,
-   "importance3plus": 4,
+   "count": 59,
+   "importance3plus": 3,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
@@ -499,17 +514,20 @@
    "count": 56,
    "importance3plus": 40,
    "matched": "spanish-americas",
-   "matchedCount": 51,
+   "matchedCount": 53,
    "ids": {
-    "spanish-americas": 51
+    "spanish-americas": 51,
+    "spain-modern": 2
    }
   },
   "Australia": {
    "count": 56,
    "importance3plus": 8,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
+   "matched": "australia-modern",
+   "matchedCount": 55,
+   "ids": {
+    "australia-modern": 55
+   }
   },
   "Ethiopian Empire": {
    "count": 55,
@@ -531,15 +549,6 @@
     "kingdom-of-portugal": 11
    }
   },
-  "Argentina": {
-   "count": 53,
-   "importance3plus": 9,
-   "matched": "americas-argentine-confederation",
-   "matchedCount": 22,
-   "ids": {
-    "americas-argentine-confederation": 22
-   }
-  },
   "Carlists": {
    "count": 53,
    "importance3plus": 2,
@@ -547,27 +556,13 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "India": {
-   "count": 50,
-   "importance3plus": 21,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
-  "Greece": {
-   "count": 48,
-   "importance3plus": 10,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
-  "Brazil": {
-   "count": 48,
-   "importance3plus": 5,
-   "matched": "americas-empire-of-brazil",
-   "matchedCount": 40,
+  "Argentina": {
+   "count": 52,
+   "importance3plus": 8,
+   "matched": "americas-argentine-confederation",
+   "matchedCount": 22,
    "ids": {
-    "americas-empire-of-brazil": 40
+    "americas-argentine-confederation": 22
    }
   },
   "Austria-Hungary": {
@@ -577,6 +572,31 @@
    "matchedCount": 45,
    "ids": {
     "austro-hungarian": 45
+   }
+  },
+  "India": {
+   "count": 48,
+   "importance3plus": 19,
+   "matched": "republic-of-india",
+   "matchedCount": 45,
+   "ids": {
+    "republic-of-india": 45
+   }
+  },
+  "Greece": {
+   "count": 47,
+   "importance3plus": 9,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
+  "Brazil": {
+   "count": 47,
+   "importance3plus": 4,
+   "matched": "americas-empire-of-brazil",
+   "matchedCount": 39,
+   "ids": {
+    "americas-empire-of-brazil": 39
    }
   },
   "Taiping": {
@@ -593,13 +613,6 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "Iraq": {
-   "count": 46,
-   "importance3plus": 6,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
   "Bolsheviks": {
    "count": 46,
    "importance3plus": 2,
@@ -607,6 +620,15 @@
    "matchedCount": 46,
    "ids": {
     "soviet-union-1938": 46
+   }
+  },
+  "Iraq": {
+   "count": 45,
+   "importance3plus": 5,
+   "matched": "iraq-modern",
+   "matchedCount": 45,
+   "ids": {
+    "iraq-modern": 45
    }
   },
   "Wessex": {
@@ -628,9 +650,11 @@
   "South Africa": {
    "count": 42,
    "importance3plus": 25,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
+   "matched": "south-africa",
+   "matchedCount": 42,
+   "ids": {
+    "south-africa": 42
+   }
   },
   "Spanish Republicans": {
    "count": 42,
@@ -683,19 +707,21 @@
    "count": 38,
    "importance3plus": 3,
    "matched": "asia-konbaung-burma",
-   "matchedCount": 37,
+   "matchedCount": 38,
    "ids": {
     "asia-konbaung-burma": 26,
     "toungoo-burma": 9,
-    "asia-bagan-kingdom": 2
+    "asia-bagan-kingdom": 2,
+    "myanmar-modern": 1
    }
   },
   "Ethiopia": {
    "count": 38,
    "importance3plus": 14,
-   "matched": "ethiopian-empire",
-   "matchedCount": 17,
+   "matched": "ethiopia-modern",
+   "matchedCount": 38,
    "ids": {
+    "ethiopia-modern": 21,
     "ethiopian-empire": 11,
     "africa-ethiopian-empire-menelik": 5,
     "africa-ethiopian-empire-medieval": 1
@@ -718,9 +744,11 @@
   "South Vietnam": {
    "count": 37,
    "importance3plus": 1,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
+   "matched": "south-vietnam",
+   "matchedCount": 37,
+   "ids": {
+    "south-vietnam": 37
+   }
   },
   "Chinese Nationalists": {
    "count": 37,
@@ -766,19 +794,21 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "Pakistan": {
-   "count": 35,
-   "importance3plus": 13,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
   "Bolivia": {
    "count": 34,
    "importance3plus": 5,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
+  },
+  "Pakistan": {
+   "count": 34,
+   "importance3plus": 12,
+   "matched": "pakistan-1971",
+   "matchedCount": 16,
+   "ids": {
+    "pakistan-1971": 16
+   }
   },
   "Honduras": {
    "count": 34,
@@ -832,16 +862,11 @@
   "North Vietnam": {
    "count": 32,
    "importance3plus": 1,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
-  "Syria": {
-   "count": 31,
-   "importance3plus": 9,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
+   "matched": "north-vietnam",
+   "matchedCount": 31,
+   "ids": {
+    "north-vietnam": 31
+   }
   },
   "Papal States": {
    "count": 31,
@@ -875,6 +900,15 @@
     "seleucid-empire": 30
    }
   },
+  "Syria": {
+   "count": 30,
+   "importance3plus": 8,
+   "matched": "syria-modern",
+   "matchedCount": 21,
+   "ids": {
+    "syria-modern": 21
+   }
+  },
   "Morocco": {
    "count": 30,
    "importance3plus": 3,
@@ -903,13 +937,6 @@
   "Belgium": {
    "count": 28,
    "importance3plus": 7,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
-  "El Salvador": {
-   "count": 28,
-   "importance3plus": 3,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
@@ -955,12 +982,20 @@
    "matchedCount": 0,
    "ids": {}
   },
+  "El Salvador": {
+   "count": 27,
+   "importance3plus": 2,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
   "Iran": {
    "count": 27,
    "importance3plus": 3,
-   "matched": "asia-qajar-dynasty",
-   "matchedCount": 1,
+   "matched": "iran-modern",
+   "matchedCount": 27,
    "ids": {
+    "iran-modern": 26,
     "asia-qajar-dynasty": 1
    }
   },
@@ -1026,9 +1061,11 @@
   "North Korea": {
    "count": 26,
    "importance3plus": 1,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
+   "matched": "north-korea",
+   "matchedCount": 26,
+   "ids": {
+    "north-korea": 26
+   }
   },
   "Transvaal": {
    "count": 26,
@@ -1048,22 +1085,6 @@
     "umayyad-caliphate": 22
    }
   },
-  "Korea": {
-   "count": 25,
-   "importance3plus": 2,
-   "matched": "joseon-dynasty",
-   "matchedCount": 25,
-   "ids": {
-    "joseon-dynasty": 25
-   }
-  },
-  "Colombia": {
-   "count": 25,
-   "importance3plus": 6,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
   "Zulu Kingdom": {
    "count": 25,
    "importance3plus": 13,
@@ -1080,9 +1101,18 @@
    "matchedCount": 0,
    "ids": {}
   },
+  "Korea": {
+   "count": 24,
+   "importance3plus": 1,
+   "matched": "joseon-dynasty",
+   "matchedCount": 24,
+   "ids": {
+    "joseon-dynasty": 24
+   }
+  },
   "Guatemala": {
-   "count": 25,
-   "importance3plus": 4,
+   "count": 24,
+   "importance3plus": 3,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
@@ -1110,15 +1140,6 @@
     "europe-naples": 9
    }
   },
-  "Qing Dynasty": {
-   "count": 23,
-   "importance3plus": 17,
-   "matched": "qing-dynasty-1790",
-   "matchedCount": 23,
-   "ids": {
-    "qing-dynasty-1790": 23
-   }
-  },
   "Jacobites": {
    "count": 23,
    "importance3plus": 2,
@@ -1133,9 +1154,9 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "Nigeria": {
+  "Colombia": {
    "count": 23,
-   "importance3plus": 13,
+   "importance3plus": 5,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
@@ -1143,9 +1164,11 @@
   "South Korea": {
    "count": 23,
    "importance3plus": 1,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
+   "matched": "south-korea",
+   "matchedCount": 23,
+   "ids": {
+    "south-korea": 23
+   }
   },
   "Cuban Rebels": {
    "count": 23,
@@ -1201,13 +1224,6 @@
   "Canada": {
    "count": 22,
    "importance3plus": 3,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
-  "Indonesia": {
-   "count": 22,
-   "importance3plus": 14,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
@@ -1274,6 +1290,24 @@
     "kalmar-union": 1
    }
   },
+  "Qing Dynasty": {
+   "count": 21,
+   "importance3plus": 15,
+   "matched": "qing-dynasty-1790",
+   "matchedCount": 21,
+   "ids": {
+    "qing-dynasty-1790": 21
+   }
+  },
+  "Nigeria": {
+   "count": 21,
+   "importance3plus": 11,
+   "matched": "nigeria-modern",
+   "matchedCount": 20,
+   "ids": {
+    "nigeria-modern": 20
+   }
+  },
   "Angola": {
    "count": 21,
    "importance3plus": 15,
@@ -1315,6 +1349,15 @@
    "matched": null,
    "matchedCount": 0,
    "ids": {}
+  },
+  "Indonesia": {
+   "count": 20,
+   "importance3plus": 13,
+   "matched": "indonesia-modern",
+   "matchedCount": 20,
+   "ids": {
+    "indonesia-modern": 20
+   }
   },
   "Texan Rebels": {
    "count": 20,
@@ -1367,13 +1410,6 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "Nicaragua": {
-   "count": 19,
-   "importance3plus": 6,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
   "Castille": {
    "count": 19,
    "importance3plus": 0,
@@ -1393,24 +1429,6 @@
     "asia-jin-dynasty": 6
    }
   },
-  "Delhi Sultanate": {
-   "count": 18,
-   "importance3plus": 9,
-   "matched": "delhi-sultanate",
-   "matchedCount": 18,
-   "ids": {
-    "delhi-sultanate": 18
-   }
-  },
-  "Timurid Empire": {
-   "count": 18,
-   "importance3plus": 5,
-   "matched": "timurid-empire",
-   "matchedCount": 17,
-   "ids": {
-    "timurid-empire": 17
-   }
-  },
   "Texas": {
    "count": 18,
    "importance3plus": 1,
@@ -1419,6 +1437,13 @@
    "ids": {
     "americas-republic-of-texas": 18
    }
+  },
+  "Nicaragua": {
+   "count": 18,
+   "importance3plus": 5,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
   },
   "Granada": {
    "count": 18,
@@ -1464,6 +1489,15 @@
     "fatimid-caliphate": 16
    }
   },
+  "Delhi Sultanate": {
+   "count": 17,
+   "importance3plus": 8,
+   "matched": "delhi-sultanate",
+   "matchedCount": 17,
+   "ids": {
+    "delhi-sultanate": 17
+   }
+  },
   "Safavid Empire": {
    "count": 17,
    "importance3plus": 12,
@@ -1471,15 +1505,6 @@
    "matchedCount": 16,
    "ids": {
     "safavid-empire": 16
-   }
-  },
-  "Russian Empire": {
-   "count": 17,
-   "importance3plus": 15,
-   "matched": "russian-empire",
-   "matchedCount": 17,
-   "ids": {
-    "russian-empire": 17
    }
   },
   "Savoy": {
@@ -1499,9 +1524,11 @@
   "Democratic Republic of the Congo": {
    "count": 17,
    "importance3plus": 14,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
+   "matched": "drc-modern",
+   "matchedCount": 17,
+   "ids": {
+    "drc-modern": 17
+   }
   },
   "Somalia": {
    "count": 17,
@@ -1593,6 +1620,15 @@
    "matchedCount": 0,
    "ids": {}
   },
+  "Timurid Empire": {
+   "count": 16,
+   "importance3plus": 3,
+   "matched": "timurid-empire",
+   "matchedCount": 15,
+   "ids": {
+    "timurid-empire": 15
+   }
+  },
   "Kingdom of Kongo": {
    "count": 16,
    "importance3plus": 13,
@@ -1636,12 +1672,14 @@
     "dutch-republic": 14
    }
   },
-  "Sudan": {
+  "Russian Empire": {
    "count": 16,
-   "importance3plus": 13,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
+   "importance3plus": 14,
+   "matched": "russian-empire",
+   "matchedCount": 16,
+   "ids": {
+    "russian-empire": 16
+   }
   },
   "Samnites": {
    "count": 16,
@@ -1721,13 +1759,6 @@
     "british-india-1805": 1
    }
   },
-  "Uruguay": {
-   "count": 15,
-   "importance3plus": 4,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
   "South African Republic": {
    "count": 15,
    "importance3plus": 9,
@@ -1746,23 +1777,18 @@
     "africa-rwanda-kingdom": 2
    }
   },
-  "Mali": {
+  "Sudan": {
    "count": 15,
-   "importance3plus": 11,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
+   "importance3plus": 12,
+   "matched": "sudan-2011",
+   "matchedCount": 7,
+   "ids": {
+    "sudan-2011": 7
+   }
   },
   "Armenia": {
    "count": 15,
    "importance3plus": 3,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
-  "Taliban": {
-   "count": 15,
-   "importance3plus": 7,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
@@ -1858,23 +1884,12 @@
     "africa-songhai-empire": 14
    }
   },
-  "Aztec Empire": {
+  "Uruguay": {
    "count": 14,
-   "importance3plus": 8,
-   "matched": "aztec-empire",
-   "matchedCount": 13,
-   "ids": {
-    "aztec-empire": 13
-   }
-  },
-  "Inca Empire": {
-   "count": 14,
-   "importance3plus": 11,
-   "matched": "americas-inca-tawantinsuyu",
-   "matchedCount": 14,
-   "ids": {
-    "americas-inca-tawantinsuyu": 14
-   }
+   "importance3plus": 3,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
   },
   "Sardinia": {
    "count": 14,
@@ -1893,6 +1908,20 @@
     "empire-of-japan-1937": 4
    }
   },
+  "Mali": {
+   "count": 14,
+   "importance3plus": 10,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
+  "Taliban": {
+   "count": 14,
+   "importance3plus": 6,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
   "Sudanese Mahdists": {
    "count": 14,
    "importance3plus": 0,
@@ -1910,9 +1939,10 @@
   "Mexican Government": {
    "count": 14,
    "importance3plus": 0,
-   "matched": "americas-mexico-1848",
-   "matchedCount": 9,
+   "matched": "mexico-modern",
+   "matchedCount": 14,
    "ids": {
+    "mexico-modern": 5,
     "americas-mexico-1848": 5,
     "americas-mexican-republic-1824": 3,
     "americas-mexican-empire-iturbide": 1
@@ -1981,13 +2011,13 @@
     "africa-mali-empire": 13
    }
   },
-  "Ming Dynasty": {
+  "Aztec Empire": {
    "count": 13,
    "importance3plus": 7,
-   "matched": "ming-dynasty-1400",
-   "matchedCount": 13,
+   "matched": "aztec-empire",
+   "matchedCount": 12,
    "ids": {
-    "ming-dynasty-1400": 13
+    "aztec-empire": 12
    }
   },
   "Ayutthaya Kingdom": {
@@ -1997,6 +2027,15 @@
    "matchedCount": 13,
    "ids": {
     "ayutthaya-kingdom": 13
+   }
+  },
+  "Inca Empire": {
+   "count": 13,
+   "importance3plus": 10,
+   "matched": "americas-inca-tawantinsuyu",
+   "matchedCount": 13,
+   "ids": {
+    "americas-inca-tawantinsuyu": 13
    }
   },
   "Venezuela": {
@@ -2061,15 +2100,6 @@
     "roman-republic-late": 12
    }
   },
-  "Cao Wei": {
-   "count": 12,
-   "importance3plus": 9,
-   "matched": "asia-three-kingdoms",
-   "matchedCount": 8,
-   "ids": {
-    "asia-three-kingdoms": 8
-   }
-  },
   "Khmer Empire": {
    "count": 12,
    "importance3plus": 10,
@@ -2079,6 +2109,15 @@
     "khmer-empire": 9
    }
   },
+  "Ming Dynasty": {
+   "count": 12,
+   "importance3plus": 6,
+   "matched": "ming-dynasty-1400",
+   "matchedCount": 12,
+   "ids": {
+    "ming-dynasty-1400": 12
+   }
+  },
   "Kingdom of France": {
    "count": 12,
    "importance3plus": 6,
@@ -2086,15 +2125,6 @@
    "matchedCount": 5,
    "ids": {
     "kingdom-of-france": 5
-   }
-  },
-  "Ming China": {
-   "count": 12,
-   "importance3plus": 3,
-   "matched": "ming-dynasty-1400",
-   "matchedCount": 12,
-   "ids": {
-    "ming-dynasty-1400": 12
    }
   },
   "Alawi Sultanate": {
@@ -2243,13 +2273,13 @@
     "han-dynasty-china": 11
    }
   },
-  "Shu Han": {
+  "Cao Wei": {
    "count": 11,
-   "importance3plus": 7,
+   "importance3plus": 8,
    "matched": "asia-three-kingdoms",
-   "matchedCount": 10,
+   "matchedCount": 7,
    "ids": {
-    "asia-three-kingdoms": 10
+    "asia-three-kingdoms": 7
    }
   },
   "Vandals": {
@@ -2283,6 +2313,15 @@
    "ids": {
     "mena-great-seljuk": 9,
     "mena-seljuk-rum": 2
+   }
+  },
+  "Ming China": {
+   "count": 11,
+   "importance3plus": 2,
+   "matched": "ming-dynasty-1400",
+   "matchedCount": 11,
+   "ids": {
+    "ming-dynasty-1400": 11
    }
   },
   "Adal Sultanate": {
@@ -2356,13 +2395,6 @@
   "Algeria": {
    "count": 11,
    "importance3plus": 4,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
-  "Mujahideen": {
-   "count": 11,
-   "importance3plus": 3,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
@@ -2509,6 +2541,15 @@
     "roman-republic-late": 10
    }
   },
+  "Shu Han": {
+   "count": 10,
+   "importance3plus": 6,
+   "matched": "asia-three-kingdoms",
+   "matchedCount": 9,
+   "ids": {
+    "asia-three-kingdoms": 9
+   }
+  },
   "Normandy": {
    "count": 10,
    "importance3plus": 1,
@@ -2576,9 +2617,11 @@
   "Saudi Arabia": {
    "count": 10,
    "importance3plus": 4,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
+   "matched": "saudi-arabia",
+   "matchedCount": 10,
+   "ids": {
+    "saudi-arabia": 10
+   }
   },
   "Rhodesia": {
    "count": 10,
@@ -2594,9 +2637,9 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "Hamas": {
+  "Mujahideen": {
    "count": 10,
-   "importance3plus": 5,
+   "importance3plus": 2,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
@@ -2680,15 +2723,6 @@
     "asia-three-kingdoms": 2
    }
   },
-  "Eastern Wu": {
-   "count": 9,
-   "importance3plus": 4,
-   "matched": "asia-three-kingdoms",
-   "matchedCount": 8,
-   "ids": {
-    "asia-three-kingdoms": 8
-   }
-  },
   "Song Dynasty": {
    "count": 9,
    "importance3plus": 6,
@@ -2766,9 +2800,10 @@
   "Kingdom of Spain": {
    "count": 9,
    "importance3plus": 6,
-   "matched": "spanish-americas",
-   "matchedCount": 2,
+   "matched": "spain-modern",
+   "matchedCount": 8,
    "ids": {
+    "spain-modern": 6,
     "spanish-americas": 2
    }
   },
@@ -2789,20 +2824,16 @@
   "Vietnam": {
    "count": 9,
    "importance3plus": 3,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
+   "matched": "vietnam-modern",
+   "matchedCount": 9,
+   "ids": {
+    "vietnam-modern": 7,
+    "north-vietnam": 2
+   }
   },
-  "Mozambique": {
+  "Hamas": {
    "count": 9,
-   "importance3plus": 7,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
-  "NATO": {
-   "count": 9,
-   "importance3plus": 7,
+   "importance3plus": 4,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
@@ -2852,6 +2883,15 @@
    "matched": null,
    "matchedCount": 0,
    "ids": {}
+  },
+  "Eastern Wu": {
+   "count": 8,
+   "importance3plus": 3,
+   "matched": "asia-three-kingdoms",
+   "matchedCount": 7,
+   "ids": {
+    "asia-three-kingdoms": 7
+   }
   },
   "Kingdom of Aksum": {
    "count": 8,
@@ -2983,14 +3023,12 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "Burundi": {
+  "Mozambique": {
    "count": 8,
-   "importance3plus": 7,
-   "matched": "africa-burundi-kingdom",
-   "matchedCount": 2,
-   "ids": {
-    "africa-burundi-kingdom": 2
-   }
+   "importance3plus": 6,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
   },
   "Turkey": {
    "count": 8,
@@ -3023,13 +3061,6 @@
   "Eritrea": {
    "count": 8,
    "importance3plus": 2,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
-  "Ukraine": {
-   "count": 8,
-   "importance3plus": 7,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
@@ -3367,16 +3398,29 @@
   "Republic of China": {
    "count": 7,
    "importance3plus": 5,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
+   "matched": "republic-of-china-1912",
+   "matchedCount": 7,
+   "ids": {
+    "republic-of-china-1912": 7
+   }
   },
   "Myanmar": {
    "count": 7,
    "importance3plus": 7,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
+   "matched": "myanmar-modern",
+   "matchedCount": 7,
+   "ids": {
+    "myanmar-modern": 7
+   }
+  },
+  "Burundi": {
+   "count": 7,
+   "importance3plus": 7,
+   "matched": "africa-burundi-kingdom",
+   "matchedCount": 2,
+   "ids": {
+    "africa-burundi-kingdom": 2
+   }
   },
   "Kenya": {
    "count": 7,
@@ -3402,13 +3446,22 @@
   "Yugoslavia": {
    "count": 7,
    "importance3plus": 2,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
+   "matched": "yugoslavia",
+   "matchedCount": 7,
+   "ids": {
+    "yugoslavia": 7
+   }
   },
   "Croatia": {
    "count": 7,
    "importance3plus": 3,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
+  "NATO": {
+   "count": 7,
+   "importance3plus": 5,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
@@ -3857,9 +3910,11 @@
   "South Sudan": {
    "count": 6,
    "importance3plus": 5,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
+   "matched": "south-sudan",
+   "matchedCount": 4,
+   "ids": {
+    "south-sudan": 4
+   }
   },
   "Nepal": {
    "count": 6,
@@ -3868,12 +3923,14 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "Boko Haram": {
+  "Ukraine": {
    "count": 6,
-   "importance3plus": 6,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
+   "importance3plus": 5,
+   "matched": "ukraine-modern",
+   "matchedCount": 5,
+   "ids": {
+    "ukraine-modern": 5
+   }
   },
   "Cimbri": {
    "count": 6,
@@ -4279,30 +4336,12 @@
     "africa-mutapa-empire": 4
    }
   },
-  "Bahmani Sultanate": {
-   "count": 5,
-   "importance3plus": 3,
-   "matched": "asia-bahmani-sultanate",
-   "matchedCount": 5,
-   "ids": {
-    "asia-bahmani-sultanate": 5
-   }
-  },
   "Pueblo peoples": {
    "count": 5,
    "importance3plus": 3,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
-  },
-  "Dutch": {
-   "count": 5,
-   "importance3plus": 5,
-   "matched": "dutch-republic",
-   "matchedCount": 5,
-   "ids": {
-    "dutch-republic": 5
-   }
   },
   "Habsburg Spain": {
    "count": 5,
@@ -4451,13 +4490,6 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "RENAMO": {
-   "count": 5,
-   "importance3plus": 4,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
   "Burkina Faso": {
    "count": 5,
    "importance3plus": 2,
@@ -4475,6 +4507,13 @@
   "al-Shabaab": {
    "count": 5,
    "importance3plus": 2,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
+  "Boko Haram": {
+   "count": 5,
+   "importance3plus": 5,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
@@ -5032,6 +5071,15 @@
     "kingdom-of-castile": 4
    }
   },
+  "Bahmani Sultanate": {
+   "count": 4,
+   "importance3plus": 2,
+   "matched": "asia-bahmani-sultanate",
+   "matchedCount": 4,
+   "ids": {
+    "asia-bahmani-sultanate": 4
+   }
+  },
   "Bulala": {
    "count": 4,
    "importance3plus": 4,
@@ -5046,6 +5094,15 @@
    "matchedCount": 4,
    "ids": {
     "crimean-khanate": 4
+   }
+  },
+  "Dutch": {
+   "count": 4,
+   "importance3plus": 4,
+   "matched": "dutch-republic",
+   "matchedCount": 4,
+   "ids": {
+    "dutch-republic": 4
    }
   },
   "Hausa states": {
@@ -6218,7 +6275,7 @@
   },
   "Ashikaga": {
    "count": 3,
-   "importance3plus": 0,
+   "importance3plus": 1,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
@@ -6289,15 +6346,6 @@
     "kingdom-of-france": 3
    }
   },
-  "Spanish": {
-   "count": 3,
-   "importance3plus": 3,
-   "matched": "spanish-americas",
-   "matchedCount": 3,
-   "ids": {
-    "spanish-americas": 3
-   }
-  },
   "Sultanate of Mombasa": {
    "count": 3,
    "importance3plus": 2,
@@ -6357,13 +6405,6 @@
    "ids": {
     "tokugawa-shogunate": 3
    }
-  },
-  "Colonial New England": {
-   "count": 3,
-   "importance3plus": 2,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
   },
   "Lunda Empire": {
    "count": 3,
@@ -6492,7 +6533,7 @@
   },
   "Aceh": {
    "count": 3,
-   "importance3plus": 1,
+   "importance3plus": 2,
    "matched": "asia-aceh-sultanate",
    "matchedCount": 1,
    "ids": {
@@ -6613,6 +6654,13 @@
   "Libya (Gaddafi)": {
    "count": 3,
    "importance3plus": 3,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
+  "RENAMO": {
+   "count": 3,
+   "importance3plus": 2,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
@@ -8426,20 +8474,6 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "Northern Court": {
-   "count": 2,
-   "importance3plus": 1,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
-  "Southern Court": {
-   "count": 2,
-   "importance3plus": 1,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
   "Mexica": {
    "count": 2,
    "importance3plus": 2,
@@ -8581,6 +8615,15 @@
    "matchedCount": 0,
    "ids": {}
   },
+  "Spanish": {
+   "count": 2,
+   "importance3plus": 2,
+   "matched": "spanish-americas",
+   "matchedCount": 2,
+   "ids": {
+    "spanish-americas": 2
+   }
+  },
   "Benin Empire": {
    "count": 2,
    "importance3plus": 1,
@@ -8666,13 +8709,6 @@
    "ids": {}
   },
   "Takeda clan": {
-   "count": 2,
-   "importance3plus": 2,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
-  "French Huguenots": {
    "count": 2,
    "importance3plus": 2,
    "matched": null,
@@ -8792,6 +8828,13 @@
    "matchedCount": 0,
    "ids": {}
   },
+  "Colonial New England": {
+   "count": 2,
+   "importance3plus": 1,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
   "Pangasinan rebels": {
    "count": 2,
    "importance3plus": 0,
@@ -8823,13 +8866,6 @@
    "ids": {}
   },
   "Madurese rebels": {
-   "count": 2,
-   "importance3plus": 2,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
-  "Wampanoag Confederation": {
    "count": 2,
    "importance3plus": 2,
    "matched": null,
@@ -9178,13 +9214,6 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "Dungan Muslims": {
-   "count": 2,
-   "importance3plus": 2,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
   "Arapaho": {
    "count": 2,
    "importance3plus": 0,
@@ -9446,9 +9475,11 @@
   "People's Republic of China": {
    "count": 2,
    "importance3plus": 2,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
+   "matched": "peoples-republic-of-china",
+   "matchedCount": 2,
+   "ids": {
+    "peoples-republic-of-china": 2
+   }
   },
   "Hukbalahap": {
    "count": 2,
@@ -9523,13 +9554,6 @@
   "Namibia": {
    "count": 2,
    "importance3plus": 1,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
-  "Biafra": {
-   "count": 2,
-   "importance3plus": 2,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
@@ -15401,6 +15425,20 @@
    "matchedCount": 0,
    "ids": {}
   },
+  "Northern Court": {
+   "count": 1,
+   "importance3plus": 1,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
+  "Southern Court": {
+   "count": 1,
+   "importance3plus": 1,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
   "Various city-states": {
    "count": 1,
    "importance3plus": 1,
@@ -15457,13 +15495,6 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "Various Middle Eastern states": {
-   "count": 1,
-   "importance3plus": 1,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
   "Various Chinese factions": {
    "count": 1,
    "importance3plus": 1,
@@ -15472,6 +15503,13 @@
    "ids": {}
   },
   "Various Central Asian states": {
+   "count": 1,
+   "importance3plus": 1,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
+  "Various Middle Eastern states": {
    "count": 1,
    "importance3plus": 1,
    "matched": null,
@@ -16276,6 +16314,13 @@
    "matchedCount": 0,
    "ids": {}
   },
+  "French Huguenots": {
+   "count": 1,
+   "importance3plus": 1,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
   "Monarchy": {
    "count": 1,
    "importance3plus": 1,
@@ -16829,6 +16874,13 @@
    "ids": {}
   },
   "Makassarese": {
+   "count": 1,
+   "importance3plus": 1,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
+  "Wampanoag Confederation": {
    "count": 1,
    "importance3plus": 1,
    "matched": null,
@@ -17459,6 +17511,20 @@
    "matchedCount": 0,
    "ids": {}
   },
+  "Bornu Empire (al-Kanemi)": {
+   "count": 1,
+   "importance3plus": 1,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
+  "Sokoto jihadists": {
+   "count": 1,
+   "importance3plus": 1,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
   "Upper Peru": {
    "count": 1,
    "importance3plus": 0,
@@ -17935,13 +18001,6 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "Apache people": {
-   "count": 1,
-   "importance3plus": 1,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
   "Marabout states": {
    "count": 1,
    "importance3plus": 1,
@@ -17992,6 +18051,13 @@
    "ids": {}
   },
   "Apache Nations": {
+   "count": 1,
+   "importance3plus": 1,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
+  "Apache people": {
    "count": 1,
    "importance3plus": 1,
    "matched": null,
@@ -18178,6 +18244,13 @@
   "Dakota Sioux": {
    "count": 1,
    "importance3plus": 0,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
+  "Dungan Muslims": {
+   "count": 1,
+   "importance3plus": 1,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
@@ -19112,14 +19185,14 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "Various Chinese Warlords": {
+  "Chinese warlord factions": {
    "count": 1,
    "importance3plus": 1,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
   },
-  "Chinese warlord factions": {
+  "Various Chinese Warlords": {
    "count": 1,
    "importance3plus": 1,
    "matched": null,
@@ -19224,23 +19297,23 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "warlord factions": {
+  "Chinese Nationalist Party": {
    "count": 1,
    "importance3plus": 1,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
   },
-  "Chinese Nationalist Party": {
+  "Chinese warlords": {
    "count": 1,
-   "importance3plus": 0,
+   "importance3plus": 1,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
   },
-  "Chinese warlords": {
+  "warlord factions": {
    "count": 1,
-   "importance3plus": 0,
+   "importance3plus": 1,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
@@ -19778,6 +19851,13 @@
    "ids": {}
   },
   "African liberation movements": {
+   "count": 1,
+   "importance3plus": 1,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
+  "Biafra": {
    "count": 1,
    "importance3plus": 1,
    "matched": null,
@@ -20687,20 +20767,6 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "Libya (Gaddafi government)": {
-   "count": 1,
-   "importance3plus": 1,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
-  "National Transitional Council": {
-   "count": 1,
-   "importance3plus": 1,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
   "various foreign states": {
    "count": 1,
    "importance3plus": 1,
@@ -20722,6 +20788,20 @@
    "matchedCount": 0,
    "ids": {}
   },
+  "Libya (Gaddafi government)": {
+   "count": 1,
+   "importance3plus": 1,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
+  "National Transitional Council": {
+   "count": 1,
+   "importance3plus": 1,
+   "matched": null,
+   "matchedCount": 0,
+   "ids": {}
+  },
   "AMISOM": {
    "count": 1,
    "importance3plus": 1,
@@ -20736,16 +20816,16 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "M23 rebels": {
+  "Islamists": {
    "count": 1,
-   "importance3plus": 0,
+   "importance3plus": 1,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
   },
-  "Islamists": {
+  "M23 rebels": {
    "count": 1,
-   "importance3plus": 1,
+   "importance3plus": 0,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
@@ -20813,14 +20893,14 @@
    "matchedCount": 0,
    "ids": {}
   },
-  "Russia-backed separatists": {
+  "G5 Sahel": {
    "count": 1,
    "importance3plus": 1,
    "matched": null,
    "matchedCount": 0,
    "ids": {}
   },
-  "G5 Sahel": {
+  "Russia-backed separatists": {
    "count": 1,
    "importance3plus": 1,
    "matched": null,
@@ -21066,20 +21146,6 @@
    "ids": {}
   },
   "Kingdom of Alodia (Alwa)": {
-   "count": 1,
-   "importance3plus": 1,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
-  "Bornu Empire (al-Kanemi)": {
-   "count": 1,
-   "importance3plus": 1,
-   "matched": null,
-   "matchedCount": 0,
-   "ids": {}
-  },
-  "Sokoto jihadists": {
    "count": 1,
    "importance3plus": 1,
    "matched": null,

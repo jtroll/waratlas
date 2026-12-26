@@ -38,12 +38,20 @@ not all under MIT and carry their own licenses, summarized below. See
   - data/empires.json — Polygon geometry is a mix of:
       • aourednik / historical-basemaps (GPL-3.0)
         https://github.com/aourednik/historical-basemaps
+      • CShapes 2.0 (ETH Zürich, CC BY-NC-SA 4.0 — non-commercial)
+        https://icr.ethz.ch/data/cshapes/
+        Schvitz et al. (2022), Journal of Conflict Resolution 66(1): 144–161
       • Cliopatria / Seshat Global History Databank (CC BY 4.0)
         https://doi.org/10.5281/zenodo.13363121
       • Natural Earth 10m cultural vectors (public domain)
       • Hand-constructed polygons drawn from scholarly atlases.
     Note: portions derived from aourednik / historical-basemaps remain
-    subject to the GPL-3.0 license.
+    subject to GPL-3.0, and portions derived from CShapes 2.0 remain subject
+    to CC BY-NC-SA 4.0 (non-commercial use only).
+
+  - lib/population.ts — Historical world population estimates (3100 BCE–2026 CE)
+    derived from HYDE 3.3 (Klein Goldewijk et al., 2023, CC BY 3.0) and UN World
+    Population Prospects 2024.
 
   - data/empire-wikipedia.json — Empire summaries fetched from English
     Wikipedia via the public REST API. Reused under CC BY-SA 4.0 with

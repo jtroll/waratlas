@@ -31,7 +31,7 @@ const SHORT_CACHE = 'public, max-age=3600, s-maxage=86400';
 //   - worker-src blob:         : mapbox-gl spawns workers from blob: URLs
 //   - frame-ancestors 'self'   : prevent clickjacking (redundant w/ X-Frame-Options
 //                                 but covers browsers that ignore the legacy header)
-const CSP_DIRECTIVES = [
+const BASE_CSP_DIRECTIVES = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
   "style-src 'self' 'unsafe-inline'",
@@ -40,39 +40,53 @@ const CSP_DIRECTIVES = [
   "connect-src 'self' https://api.mapbox.com https://events.mapbox.com https://*.tiles.mapbox.com https://*.mapbox.com",
   "worker-src 'self' blob:",
   "child-src 'self' blob:",
-  "frame-ancestors 'self'",
   "base-uri 'self'",
   "form-action 'self'",
   "object-src 'none'",
   // NB: no `upgrade-insecure-requests` — it is ignored (and warned about) in
   // Report-Only mode; add it back only when promoting to enforcing.
-].join('; ');
+];
 
-const SECURITY_HEADERS = [
+const CSP_DIRECTIVES = [...BASE_CSP_DIRECTIVES, "frame-ancestors 'self'"].join('; ');
+const EMBED_CSP_DIRECTIVES = [...BASE_CSP_DIRECTIVES, 'frame-ancestors *'].join('; ');
+
+const SHARED_SECURITY_HEADERS = [
   { key: 'X-Content-Type-Options', value: 'nosniff' },
-  { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
   { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
   { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), interest-cohort=()' },
   // HSTS — tell browsers to never speak plain HTTP to this origin again.
   // 1-year max-age, includeSubDomains. No `preload` (the preload list is a
   // one-way commitment; opt in via hstspreload.org once stable).
   { key: 'Strict-Transport-Security', value: 'max-age=31536000; includeSubDomains' },
+];
+
+const SECURITY_HEADERS = [
+  ...SHARED_SECURITY_HEADERS,
+  { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
   // CSP in Report-Only mode. Promote the key to 'Content-Security-Policy'
   // after monitoring DevTools console for violation reports.
   { key: 'Content-Security-Policy-Report-Only', value: CSP_DIRECTIVES },
+];
+
+const EMBED_SECURITY_HEADERS = [
+  ...SHARED_SECURITY_HEADERS,
+  { key: 'Content-Security-Policy-Report-Only', value: EMBED_CSP_DIRECTIVES },
 ];
 
 const nextConfig = {
   reactStrictMode: true,
   compress: true,
 
-  // The /c/[id], /e/[id] permalink pages and the sitemap read data/*.json
-  // with fs at request time; make sure every file they touch is traced into
-  // the serverless bundle on Vercel even though nothing statically imports it.
+  // The /c/[id], /e/[id] permalink pages, their dynamic OG images, and the
+  // sitemap read data/*.json with fs at request time; make sure every file
+  // they touch is traced into the serverless bundle on Vercel even though
+  // nothing statically imports it.
   experimental: {
     outputFileTracingIncludes: {
       '/c/[id]': ['./data/conflicts.json', './data/empires.json'],
+      '/c/[id]/opengraph-image': ['./data/conflicts.json'],
       '/e/[id]': ['./data/conflicts.json', './data/empires.json', './data/empire-wikipedia.json'],
+      '/e/[id]/opengraph-image': ['./data/conflicts.json', './data/empires.json'],
       '/sitemap.xml': ['./data/conflicts.json', './data/empires.json'],
     },
   },
@@ -105,9 +119,14 @@ const nextConfig = {
         source: '/sw.js',
         headers: [{ key: 'Cache-Control', value: 'public, max-age=0, must-revalidate' }],
       },
-      // Defense-in-depth security headers for all responses.
+      // /embed allows cross-origin iframes (frame-ancestors *, no X-Frame-Options).
       {
-        source: '/:path*',
+        source: '/embed',
+        headers: EMBED_SECURITY_HEADERS,
+      },
+      // Defense-in-depth security headers for all other responses.
+      {
+        source: '/((?!embed$).*)',
         headers: SECURITY_HEADERS,
       },
     ];

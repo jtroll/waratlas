@@ -266,6 +266,18 @@ export default function SourcesPage() {
               area sanity checks. ~186 features sourced this way.
             </li>
             <li>
+              <strong><a href="https://icr.ethz.ch/data/cshapes/" target="_blank" rel="noopener noreferrer">CShapes 2.0 (ETH Zürich)</a></strong>{' '}
+              (<License href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</License>,
+              non-commercial) — historical state boundaries for 1886–2019, used
+              for 46 Cold War and modern sovereign states (including divided
+              Germany, Vietnam, Korea, Yugoslavia, Pakistan 1947–1971, and
+              post-1991 successors). Cite: Schvitz, G., Girardin, L., Rüegger,
+              S., Weidmann, N. B., Cederman, L.-E., &amp; Gleditsch, K. S.
+              (2022). &quot;Mapping The International System, 1886–2019: The
+              CShapes 2.0 Dataset.&quot; <em>Journal of Conflict Resolution</em>{' '}
+              66(1): 144–161.
+            </li>
+            <li>
               <strong>Hand-traced from Wikipedia article geography.</strong>{' '}
               Where historical-basemaps lacks a polygon or offers only a
               low-resolution shape, the boundary is constructed
@@ -645,7 +657,24 @@ export default function SourcesPage() {
           </ul>
         </Section>
 
-        <Section title="Sharing the atlas (URL parameters)">
+        <Section title="World population context (HYDE 3.3)">
+          <p>
+            For conflicts with a recorded death toll, the sidebar and permalink
+            pages show the toll as an approximate percentage of global
+            population at the conflict&apos;s start year (e.g. An Lushan
+            Rebellion ≈ 15% of humanity vs. WWII ≈ 3.5%). Global population
+            anchors from 3100 BCE to 2000 CE come from{' '}
+            <a href="https://doi.org/10.24416/UU01-AE8M9H" target="_blank" rel="noopener noreferrer">
+              HYDE 3.3
+            </a>{' '}
+            (<License href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</License>;
+            Klein Goldewijk et al., 2023), interpolated log-linearly between
+            benchmark dates, paired with UN World Population Prospects (2024)
+            for 2000–2026.
+          </p>
+        </Section>
+
+        <Section title="Sharing &amp; embedding the atlas">
           <p>
             The state of the map lives in the URL fragment, after{' '}
             <Code>#</Code>, joined with <Code>&amp;</Code>. Conflicts and empires
@@ -663,6 +692,14 @@ export default function SourcesPage() {
             Example: <Code>/#year=1942&amp;conflict=world-war-2</Code> opens the
             atlas in 1942 with World War II selected;{' '}
             <Code>/#exhibit=scramble-for-africa</Code> starts an exhibit.
+          </p>
+          <p>
+            <strong>Embedding in articles or courses:</strong> use{' '}
+            <Code>/embed</Code> with the same hash parameters inside an{' '}
+            <Code>&lt;iframe&gt;</Code> — e.g.{' '}
+            <Code>&lt;iframe src=&quot;https://waratlas.org/embed#year=1942&amp;conflict=world-war-2&quot; width=&quot;100%&quot; height=&quot;540&quot;&gt;&lt;/iframe&gt;</Code>.
+            Embed mode skips the first-visit welcome tour and includes a subtle
+            full-screen link back to the main atlas.
           </p>
         </Section>
 

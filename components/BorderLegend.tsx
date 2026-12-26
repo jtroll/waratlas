@@ -53,7 +53,7 @@ interface BorderLegendProps {
 export default function BorderLegend({ variant = 'floating', year = 0 }: BorderLegendProps) {
   const inline = variant === 'inline';
   const [expanded, setExpanded] = useState(false);
-  const showModern = year >= 1900;
+  const showModern = year >= 1992;
   const Tag = inline ? 'div' : 'aside';
 
   return (
@@ -115,6 +115,26 @@ export default function BorderLegend({ variant = 'floating', year = 0 }: BorderL
         Dashed lines mark empires whose extent we can date but whose borders are
         contested in the literature.
       </p>
+
+      <div style={{ marginTop: 10, paddingTop: 8, borderTop: '1px solid var(--rule)' }}>
+        <p className="eyebrow m-0 mb-1.5">Markers</p>
+        <div className="flex items-center gap-2.5 mb-1">
+          <span
+            aria-hidden="true"
+            className="inline-block shrink-0"
+            style={{ width: 8, height: 8, borderRadius: '50%', background: 'rgb(222, 79, 68)' }}
+          />
+          <span className="font-ui text-wars-text-2" style={{ fontSize: 12 }}>Wars &amp; battles</span>
+        </div>
+        <div className="flex items-center gap-2.5">
+          <span
+            aria-hidden="true"
+            className="inline-block shrink-0"
+            style={{ width: 8, height: 8, borderRadius: '50%', background: 'rgb(196, 86, 132)' }}
+          />
+          <span className="font-ui text-wars-text-2" style={{ fontSize: 12 }}>Genocide &amp; mass violence</span>
+        </div>
+      </div>
 
       {showModern && (
         <div style={{ marginTop: 10, paddingTop: 8, borderTop: '1px solid var(--rule)' }}>

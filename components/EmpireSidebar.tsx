@@ -61,6 +61,7 @@ export type EmpireSource =
   | 'reconstructed-clipped-country'
   | 'approximate-cultural-extent'
   | 'cliopatria-seshat'
+  | 'cshapes-2.0'
   | 'manual';
 
 /**

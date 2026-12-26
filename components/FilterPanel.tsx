@@ -5,11 +5,15 @@ import type { Conflict } from '@/lib/types';
 import { downloadConflictsCSV, downloadConflictsGeoJSON } from '@/lib/export';
 import BorderLegend from './BorderLegend';
 
+import { CATEGORY_LABELS, type ConflictCategory } from '@/lib/conflict-category';
+
 export interface ConflictFilters {
   /** Minimum importance 1-5; 1 means "show all". */
   minImportance: number;
   /** Region key — null means all. */
   region: 'all' | 'europe' | 'mena' | 'africa' | 'americas' | 'east-asia' | 'south-asia' | 'oceania';
+  /** Conflict scale / type filter. */
+  category: 'all' | ConflictCategory;
   /** Free-text search applied to name/description/countries. */
   search: string;
   /** Show only conflicts with importance ≥ this AND duration ≥ years */
@@ -19,6 +23,7 @@ export interface ConflictFilters {
 export const DEFAULT_FILTERS: ConflictFilters = {
   minImportance: 1,
   region: 'all',
+  category: 'all',
   search: '',
   minDurationYears: 0,
 };
@@ -30,6 +35,7 @@ export function isDefaultFilters(f: ConflictFilters): boolean {
   return (
     f.minImportance <= DEFAULT_FILTERS.minImportance &&
     f.region === DEFAULT_FILTERS.region &&
+    f.category === DEFAULT_FILTERS.category &&
     f.search.trim() === '' &&
     f.minDurationYears <= DEFAULT_FILTERS.minDurationYears
   );
@@ -137,6 +143,7 @@ function FilterPanel({
   const isFiltering =
     filters.minImportance > 1 ||
     filters.region !== 'all' ||
+    filters.category !== 'all' ||
     filters.search.length > 0 ||
     filters.minDurationYears > 0;
 
@@ -440,6 +447,35 @@ function FilterPanel({
                     {r.label}
                   </option>
                 ))}
+              </select>
+            </div>
+
+            {/* Type / Category */}
+            <div className="mb-3">
+              <label htmlFor="filter-category" className="eyebrow block mb-1.5">Type</label>
+              <select
+                id="filter-category"
+                value={filters.category}
+                onChange={(e) =>
+                  onChange({ ...filters, category: e.target.value as ConflictFilters['category'] })
+                }
+                className="fp-select w-full font-ui"
+                style={{
+                  ...fieldStyle,
+                  appearance: 'none',
+                  WebkitAppearance: 'none',
+                  MozAppearance: 'none',
+                  paddingRight: 28,
+                  backgroundImage: CHEVRON,
+                  backgroundRepeat: 'no-repeat',
+                  backgroundPosition: 'right 10px center',
+                  cursor: 'pointer',
+                }}
+              >
+                <option value="all">{CATEGORY_LABELS.all}</option>
+                <option value="war">{CATEGORY_LABELS.war}</option>
+                <option value="battle">{CATEGORY_LABELS.battle}</option>
+                <option value="mass-violence">{CATEGORY_LABELS['mass-violence']}</option>
               </select>
             </div>
 

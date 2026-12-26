@@ -38,9 +38,11 @@ export default function ConflictOgImage({ params }: { params: { id: string } }) 
       : conflict.casualties != null
         ? `${formatCasualties(conflict.casualties)} est. dead`
         : 'Casualties unrecorded';
-  const popShare = conflict
+  const popShareRaw = conflict
     ? formatWorldPopShare(conflict.casualties, conflict.startYear, conflict.casualtyRange)
     : null;
+  const popShare = popShareRaw ? popShareRaw.replace(/≈/g, '~') : null;
+  const footerTag = `WAR ATLAS · /C/${(conflict?.id ?? params.id).toUpperCase().slice(0, 32)}`;
 
   const pin = conflict
     ? projectPoint(conflict.coordinates[0], conflict.coordinates[1], 320, 160)
@@ -101,6 +103,7 @@ export default function ConflictOgImage({ params }: { params: { id: string } }) 
           <div style={{ display: 'flex', flexDirection: 'column', flex: 1, maxWidth: 720 }}>
             <div
               style={{
+                display: 'flex',
                 fontSize: title.length > 38 ? 44 : 56,
                 lineHeight: 1.08,
                 letterSpacing: '-0.02em',
@@ -112,6 +115,7 @@ export default function ConflictOgImage({ params }: { params: { id: string } }) 
             </div>
             <div
               style={{
+                display: 'flex',
                 fontSize: 22,
                 lineHeight: 1.45,
                 fontStyle: conflict?.hook ? 'italic' : 'normal',
@@ -123,6 +127,7 @@ export default function ConflictOgImage({ params }: { params: { id: string } }) 
             {belligerents && (
               <div
                 style={{
+                  display: 'flex',
                   marginTop: 18,
                   fontSize: 15,
                   fontFamily: 'sans-serif',
@@ -215,6 +220,7 @@ export default function ConflictOgImage({ params }: { params: { id: string } }) 
             {conflict && (
               <div
                 style={{
+                  display: 'flex',
                   position: 'absolute',
                   right: 10,
                   bottom: 8,
@@ -251,8 +257,8 @@ export default function ConflictOgImage({ params }: { params: { id: string } }) 
               </span>
             )}
           </div>
-          <div style={{ fontSize: 14, fontFamily: 'monospace', letterSpacing: '0.08em', color: '#7c7870' }}>
-            WAR ATLAS · /C/{(conflict?.id ?? params.id).toUpperCase().slice(0, 32)}
+          <div style={{ display: 'flex', fontSize: 14, fontFamily: 'monospace', letterSpacing: '0.08em', color: '#7c7870' }}>
+            {footerTag}
           </div>
         </div>
       </div>

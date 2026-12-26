@@ -78,6 +78,82 @@ export default function ChangelogPage() {
 
         {/* ───── Entries (newest first) ───── */}
 
+        <Entry date="26 Dec 2026" tag="r16 · v0.3.0 · accuracy, modern states & UX">
+          <p>
+            The atlas moves to <strong>version 0.3.0</strong>: a major accuracy,
+            performance, and usability pass across the conflict dataset, modern
+            state borders, and interactive map — with zero border vertices dropped.
+          </p>
+          <ul>
+            <li>
+              <strong>Cold War &amp; modern states (CShapes 2.0).</strong> Added
+              46 sovereign state polygons from ETH Zürich&apos;s{' '}
+              <em>CShapes 2.0</em> (CC BY-NC-SA 4.0, non-commercial) covering
+              1886–2026 — including divided Germany, North/South Vietnam and Korea,
+              Yugoslavia, Pakistan 1947–1971, and post-1991 successors (488
+              polities total, 214 solid-bordered). Modern basemap borders now stay
+              hidden until 1992 instead of bleeding through the 20th century, and
+              belligerent-to-polity linking climbs from 67.4% to 73.0% of all
+              conflicts (56.2% post-1945).
+            </li>
+            <li>
+              <strong>Live conflict tracking (UCDP v26.1 + monthly sync).</strong>{' '}
+              Refreshed 14 ongoing conflicts (Ukraine, Gaza, Sudan, Amhara, Sahel,
+              Myanmar, Lebanon, and others) from official UCDP Battle-Related Deaths
+              v26.1 and UCDP Candidate data through November 2026, backed by an
+              automated monthly GitHub Action sync.
+            </li>
+            <li>
+              <strong>Deduplication &amp; honest death tallies.</strong> Merged 65
+              verified duplicate major wars (preserving permanent URL redirects —
+              103 redirects total), added 20 missing parent-war links, fixed four
+              erroneous date ranges (including Operation Barbarossa 1941), stopped
+              double-counting sub-battles inside parent-war TopBar casualty sums,
+              and fixed callout cards joining belligerents with{' '}
+              <code>vs</code> between allies (now <code>·</code>).
+            </li>
+            <li>
+              <strong>World population context (HYDE 3.3).</strong> Conflict
+              sidebars and permalink pages now show casualties as an approximate
+              percentage of world population at the conflict&apos;s start year
+              using HYDE 3.3 + UN WPP anchors (3100 BCE–2026 CE).
+            </li>
+            <li>
+              <strong>100% empire Wikipedia summaries.</strong> Backfilled all 98
+              previously missing summaries plus all 46 new modern states so every
+              polity in the atlas (488/488) has an overview.
+            </li>
+            <li>
+              <strong>Conflict types, filtered timeline &amp; stacked-dot picker.</strong>{' '}
+              Added a Type filter (<em>Wars &amp; campaigns</em>,{' '}
+              <em>Battles &amp; sieges</em>, <em>Genocide &amp; mass violence</em>)
+              with distinct crimson-rose markers for mass violence, connected the
+              5,000-year timeline histogram to active filters so density bars update
+              live, added a picker popover when clicking overlapping dots, and made
+              linked polities clickable directly from the conflict sidebar.
+            </li>
+            <li>
+              <strong>Dynamic social cards &amp; iframe embeds.</strong> Added
+              per-conflict and per-empire OpenGraph preview cards
+              (<code>/c/[id]/opengraph-image</code>,{' '}
+              <code>/e/[id]/opengraph-image</code>) and a clean{' '}
+              <code>/embed</code> route for embedding interactive maps and exhibits
+              in articles or courses.
+            </li>
+            <li>
+              <strong>Performance &amp; packaging fixes.</strong> Added lossless-vertex
+              4-decimal coordinate rounding at build time (cutting served empire
+              geometry bytes nearly in half while keeping full-precision source files
+              and every vertex intact), removed unnecessary global 13 MB JSON
+              preloads and Mapbox CSS from prose/permalink pages, started historical
+              data downloads in parallel with Mapbox style load, fixed Vercel
+              serverless file tracing for <code>/c/[id]</code>, <code>/e/[id]</code>,
+              and <code>/sitemap.xml</code>, and aligned source attributions and
+              data licenses (GPL-3.0, CC BY-SA 4.0, CC BY-NC-SA 4.0).
+            </li>
+          </ul>
+        </Entry>
+
         <Entry date="4 Sep 2026" tag="r15 · v0.2.0 · features">
           <p>
             The atlas moves to <strong>version 0.2.0</strong>: a faster,

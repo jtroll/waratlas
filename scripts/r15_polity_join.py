@@ -117,7 +117,7 @@ def with_polity_ids(rec: OrderedDict, ids: list[str]) -> OrderedDict:
 def main(dry: bool) -> None:
     raw = CONFLICTS.read_text(encoding='utf-8')
     recs = json.loads(raw, object_pairs_hook=OrderedDict)
-    assert json.dumps(recs, indent=2, ensure_ascii=False) == raw, 'conflicts.json serialisation drifted; refusing to write'
+    assert json.dumps(recs, indent=2, ensure_ascii=False) == raw.rstrip('\n'), 'conflicts.json serialisation drifted; refusing to write'
     resolve, years = build_resolver()
 
     label_count = Counter()

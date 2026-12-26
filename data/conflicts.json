@@ -17260,15 +17260,15 @@
       "Aragon",
       "Nasrid Emirate of Granada"
     ],
+    "polityIds": [
+      "kingdom-of-castile",
+      "kingdom-of-aragon"
+    ],
     "partOf": [],
     "casualties": 50000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Granada_War",
     "importance": 4,
-    "description": "The final campaign of the Reconquista saw Catholic monarchs Ferdinand and Isabella conquer the last Muslim state in Iberia. This victory consolidated Spanish Christian power and freed resources for overseas expansion.",
-    "polityIds": [
-      "kingdom-of-castile",
-      "kingdom-of-aragon"
-    ]
+    "description": "The final campaign of the Reconquista saw Catholic monarchs Ferdinand and Isabella conquer the last Muslim state in Iberia. This victory consolidated Spanish Christian power and freed resources for overseas expansion."
   },
   {
     "id": "ottoman-conquest-herzegovina",
@@ -39180,6 +39180,7 @@
     ],
     "polityIds": [
       "german-empire",
+      "united-states-1886",
       "british-empire-1880"
     ],
     "partOf": [],
@@ -39437,6 +39438,9 @@
       "United States",
       "Lakota Sioux"
     ],
+    "polityIds": [
+      "united-states-1886"
+    ],
     "description": "Massacre of Lakota Sioux at Wounded Knee Creek, ending Ghost Dance movement and Major US-Native American conflict.",
     "locations": [],
     "partOf": [],
@@ -39458,6 +39462,9 @@
     "countries": [
       "United States",
       "Sioux nation"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "partOf": [],
     "casualties": 300,
@@ -39901,6 +39908,9 @@
     "countries": [
       "Kingdom of Spain",
       "Riffian tribes"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -40505,6 +40515,9 @@
       "Cuba",
       "Spain"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "description": "War of independence establishing Cuba as sovereign nation, involving US intervention.",
     "locations": [],
     "partOf": [],
@@ -40710,6 +40723,9 @@
       "Spain",
       "Philippine revolutionaries"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [],
     "casualties": 34000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Philippine_Revolution",
@@ -40735,6 +40751,7 @@
       "Ethiopia"
     ],
     "polityIds": [
+      "italy-modern",
       "africa-ethiopian-empire-menelik"
     ],
     "partOf": [],
@@ -40937,6 +40954,10 @@
       "Spanish Empire",
       "First Philippine Republic"
     ],
+    "polityIds": [
+      "united-states-1886",
+      "spain-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Manila_(1898)",
@@ -40959,6 +40980,10 @@
     "countries": [
       "United States",
       "Spanish Empire"
+    ],
+    "polityIds": [
+      "united-states-1886",
+      "spain-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -41116,6 +41141,10 @@
       "United States",
       "Spain"
     ],
+    "polityIds": [
+      "united-states-1886",
+      "spain-modern"
+    ],
     "description": "War resulting in US victory and Spanish loss of remaining American colonies.",
     "locations": [],
     "partOf": [],
@@ -41164,6 +41193,9 @@
     "countries": [
       "United States",
       "Central American states"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "description": "Series of US military interventions in Central America and Caribbean to protect economic interests.",
     "locations": [],
@@ -41423,6 +41455,7 @@
     "polityIds": [
       "qing-dynasty-1790",
       "british-empire-1900",
+      "united-states-1886",
       "german-empire",
       "russian-empire",
       "empire-of-japan-1895",
@@ -41472,6 +41505,9 @@
     "countries": [
       "United States",
       "Philippines"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "partOf": [],
     "casualties": 220000,
@@ -41617,6 +41653,9 @@
     "countries": [
       "United States",
       "Moro people"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "partOf": [],
     "casualties": 100000,
@@ -42055,7 +42094,8 @@
     ],
     "polityIds": [
       "british-empire-1900",
-      "africa-ethiopian-empire-menelik"
+      "africa-ethiopian-empire-menelik",
+      "italy-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -42081,6 +42121,9 @@
     "countries": [
       "France",
       "Mauritanian emirates"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -42676,6 +42719,9 @@
       "Kingdom of Spain",
       "Reguibat / Ma al-Aynayn's confederation"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Ma_al-Aynayn",
@@ -42966,6 +43012,9 @@
       "Kingdom of Spain",
       "Riffian tribes"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Melillan_campaign",
@@ -43015,6 +43064,9 @@
     "casualties": 1000000,
     "countries": [
       "Mexico"
+    ],
+    "polityIds": [
+      "mexico-modern"
     ],
     "description": "Major social revolution transforming Mexican society, establishing democratic republic and land reforms.",
     "locations": [],
@@ -43426,6 +43478,10 @@
       "United States",
       "Mexico"
     ],
+    "polityIds": [
+      "united-states-1886",
+      "mexico-modern"
+    ],
     "description": "US military occupation of Veracruz during Mexican Revolution.",
     "locations": [],
     "partOf": [],
@@ -43599,6 +43655,7 @@
     "polityIds": [
       "german-empire",
       "british-empire-1900",
+      "south-africa",
       "africa-rwanda-kingdom"
     ],
     "partOf": [],
@@ -43696,7 +43753,8 @@
       "russian-empire",
       "german-empire",
       "austro-hungarian",
-      "ottoman-late"
+      "ottoman-late",
+      "united-states-1886"
     ],
     "partOf": [],
     "casualties": 20000000,
@@ -43873,7 +43931,8 @@
     ],
     "polityIds": [
       "ottoman-late",
-      "british-empire-1900"
+      "british-empire-1900",
+      "australia-modern"
     ],
     "partOf": [
       "world-war-1"
@@ -44040,6 +44099,9 @@
     "countries": [
       "United States",
       "Haiti"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "description": "19-year US military occupation of Haiti.",
     "locations": [],
@@ -44215,6 +44277,7 @@
     ],
     "polityIds": [
       "british-empire-1900",
+      "south-africa",
       "german-empire"
     ],
     "partOf": [],
@@ -44260,6 +44323,10 @@
     "countries": [
       "United States",
       "Mexico"
+    ],
+    "polityIds": [
+      "united-states-1886",
+      "mexico-modern"
     ],
     "description": "US military expedition into Mexico pursuing Pancho Villa.",
     "locations": [],
@@ -44309,6 +44376,9 @@
     "countries": [
       "United States",
       "Dominican Republic"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "description": "8-year US military occupation of Dominican Republic.",
     "locations": [],
@@ -44807,6 +44877,10 @@
       "France",
       "Rif Confederation"
     ],
+    "polityIds": [
+      "spain-modern",
+      "france-modern"
+    ],
     "partOf": [],
     "casualties": 200000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Rif_War",
@@ -44829,6 +44903,9 @@
     "countries": [
       "Kingdom of Spain",
       "Republic of the Rif"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -44855,6 +44932,9 @@
       "South Africa",
       "Bondelswarts Nama",
       "German Empire"
+    ],
+    "polityIds": [
+      "south-africa"
     ],
     "partOf": [],
     "casualties": null,
@@ -44949,6 +45029,9 @@
       "Third French Republic",
       "Republic of the Rif"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Alhucemas_landing",
@@ -44971,6 +45054,9 @@
     "countries": [
       "France",
       "Druze Community"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [],
     "casualties": 6000,
@@ -45022,6 +45108,9 @@
       "China",
       "warlord factions"
     ],
+    "polityIds": [
+      "republic-of-china-1912"
+    ],
     "partOf": [],
     "casualties": 250000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Northern_Expedition",
@@ -45041,6 +45130,9 @@
     "casualties": 90000,
     "countries": [
       "Mexico"
+    ],
+    "polityIds": [
+      "mexico-modern"
     ],
     "description": "Conflict between Mexican government and Catholic rebels over religious freedom.",
     "locations": [],
@@ -45064,6 +45156,9 @@
     "countries": [
       "Republic of China",
       "Chinese Communist Party"
+    ],
+    "polityIds": [
+      "republic-of-china-1912"
     ],
     "partOf": [],
     "casualties": 1000000,
@@ -45095,6 +45190,9 @@
     "countries": [
       "China",
       "Communist Party of China"
+    ],
+    "polityIds": [
+      "republic-of-china-1912"
     ],
     "partOf": [],
     "casualties": 8000000,
@@ -45490,6 +45588,9 @@
       "Saudi Arabia",
       "Yemen"
     ],
+    "polityIds": [
+      "saudi-arabia"
+    ],
     "partOf": [],
     "casualties": 3000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Saudi%E2%80%93Yemeni_War",
@@ -45665,6 +45766,7 @@
       "Soviet Union"
     ],
     "polityIds": [
+      "spain-modern",
       "third-reich-1938",
       "soviet-union-1938"
     ],
@@ -45745,6 +45847,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1937"
     ],
     "partOf": [
@@ -45806,6 +45909,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1937"
     ],
     "partOf": [
@@ -45834,6 +45938,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1937"
     ],
     "partOf": [
@@ -45862,6 +45967,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1937"
     ],
     "partOf": [],
@@ -45908,6 +46014,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1937"
     ],
     "partOf": [
@@ -46012,9 +46119,13 @@
     ],
     "polityIds": [
       "third-reich-1939",
+      "italy-modern",
       "empire-of-japan-1937",
       "british-empire-1939",
-      "soviet-union-1938"
+      "france-modern",
+      "soviet-union-1938",
+      "united-states-1886",
+      "republic-of-china-1912"
     ],
     "partOf": [],
     "casualties": 85000000,
@@ -46146,6 +46257,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1937"
     ],
     "partOf": [
@@ -46181,7 +46293,8 @@
     ],
     "polityIds": [
       "british-empire-1939",
-      "ethiopian-empire"
+      "ethiopian-empire",
+      "south-africa"
     ],
     "partOf": [],
     "casualties": null,
@@ -46333,7 +46446,8 @@
     ],
     "polityIds": [
       "british-empire-1939",
-      "third-reich-1941"
+      "third-reich-1941",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -46392,7 +46506,8 @@
       "United States"
     ],
     "polityIds": [
-      "empire-of-japan-1937"
+      "empire-of-japan-1937",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -46422,6 +46537,7 @@
     ],
     "polityIds": [
       "british-empire-1939",
+      "south-africa",
       "ethiopian-empire"
     ],
     "partOf": [
@@ -46453,6 +46569,7 @@
     ],
     "polityIds": [
       "british-empire-1939",
+      "south-africa",
       "ethiopian-empire"
     ],
     "partOf": [
@@ -46515,6 +46632,7 @@
       "Kingdom of Italy"
     ],
     "polityIds": [
+      "australia-modern",
       "british-empire-1939",
       "third-reich-1941"
     ],
@@ -46547,7 +46665,9 @@
     ],
     "polityIds": [
       "empire-of-japan-1937",
-      "dutch-east-indies"
+      "dutch-east-indies",
+      "australia-modern",
+      "united-states-1886"
     ],
     "partOf": [],
     "casualties": null,
@@ -46731,7 +46851,9 @@
       "Australia"
     ],
     "polityIds": [
-      "empire-of-japan-1937"
+      "empire-of-japan-1937",
+      "united-states-1886",
+      "australia-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -46852,6 +46974,8 @@
     ],
     "polityIds": [
       "british-empire-1939",
+      "australia-modern",
+      "south-africa",
       "third-reich-1942"
     ],
     "partOf": [],
@@ -46877,6 +47001,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -46958,6 +47083,7 @@
       "Vichy France"
     ],
     "polityIds": [
+      "united-states-1886",
       "british-empire-1939"
     ],
     "partOf": [],
@@ -47037,6 +47163,7 @@
       "Kingdom of Italy"
     ],
     "polityIds": [
+      "united-states-1886",
       "british-empire-1939",
       "third-reich-1942"
     ],
@@ -47081,7 +47208,9 @@
     ],
     "polityIds": [
       "british-empire-1939",
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "republic-of-china-1912",
+      "united-states-1886"
     ],
     "partOf": [],
     "casualties": null,
@@ -47108,6 +47237,7 @@
       "Kingdom of Italy"
     ],
     "polityIds": [
+      "united-states-1886",
       "british-empire-1939",
       "third-reich-1942"
     ],
@@ -47222,7 +47352,9 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "british-empire-1939",
+      "italy-modern",
       "third-reich-1942"
     ],
     "partOf": [
@@ -47307,7 +47439,9 @@
       "Australia"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "united-states-1886",
+      "empire-of-japan-1942",
+      "australia-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -47360,6 +47494,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "british-empire-1939",
       "third-reich-1942"
     ],
@@ -47433,6 +47568,7 @@
       "Empire of Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [],
@@ -47463,6 +47599,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "british-empire-1939",
       "third-reich-1942"
     ],
@@ -47521,6 +47658,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -47548,6 +47686,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -47629,6 +47768,9 @@
       "Indonesia",
       "Netherlands"
     ],
+    "polityIds": [
+      "indonesia-modern"
+    ],
     "partOf": [],
     "casualties": 100000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution",
@@ -47698,6 +47840,10 @@
       "Republic of China",
       "People's Republic of China"
     ],
+    "polityIds": [
+      "republic-of-china-1912",
+      "peoples-republic-of-china"
+    ],
     "partOf": [],
     "casualties": 6000000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Chinese_Civil_War",
@@ -47753,6 +47899,10 @@
       "Viet Minh",
       "Vietnam"
     ],
+    "polityIds": [
+      "france-modern",
+      "north-vietnam"
+    ],
     "partOf": [],
     "casualties": 500000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/First_Indochina_War",
@@ -47775,6 +47925,9 @@
       "Philippines",
       "Hukbalahap",
       "United States"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "partOf": [],
     "casualties": null,
@@ -47845,6 +47998,9 @@
       "India",
       "Pakistan"
     ],
+    "polityIds": [
+      "republic-of-india"
+    ],
     "partOf": [],
     "casualties": 20000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Indo-Pakistani_War_of_1947%E2%80%9348",
@@ -47869,6 +48025,9 @@
       "France",
       "MDRM"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Malagasy_Uprising",
@@ -47890,6 +48049,9 @@
     "countries": [
       "India",
       "Pakistan"
+    ],
+    "polityIds": [
+      "republic-of-india"
     ],
     "partOf": [],
     "casualties": 2000000,
@@ -47919,6 +48081,9 @@
       "India",
       "Pakistan"
     ],
+    "polityIds": [
+      "republic-of-india"
+    ],
     "partOf": [],
     "casualties": 30000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/First_Indo-Pakistani_War",
@@ -47939,6 +48104,10 @@
     "countries": [
       "India",
       "Pakistan"
+    ],
+    "polityIds": [
+      "republic-of-india",
+      "pakistan-1971"
     ],
     "partOf": [],
     "casualties": 100000,
@@ -47969,6 +48138,9 @@
       "KIA",
       "CPB",
       "Tatmadaw"
+    ],
+    "polityIds": [
+      "myanmar-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -48036,6 +48208,9 @@
       "Rohingya Solidarity Organisation",
       "ARSA"
     ],
+    "polityIds": [
+      "myanmar-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Rohingya_conflict",
@@ -48061,6 +48236,10 @@
       "Egypt",
       "Jordan",
       "Syria"
+    ],
+    "polityIds": [
+      "egypt-modern",
+      "syria-modern"
     ],
     "partOf": [],
     "casualties": 10000,
@@ -48217,6 +48396,9 @@
       "Burma",
       "Communist Party of Burma"
     ],
+    "polityIds": [
+      "myanmar-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Communist_insurgency_in_Burma",
@@ -48238,6 +48420,9 @@
     ],
     "countries": [
       "South Africa"
+    ],
+    "polityIds": [
+      "south-africa"
     ],
     "partOf": [],
     "casualties": 70000,
@@ -48281,6 +48466,9 @@
       "Myanmar",
       "Karen National Union"
     ],
+    "polityIds": [
+      "myanmar-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Karen_conflict",
@@ -48305,6 +48493,9 @@
       "Indonesia",
       "Islamic State of Indonesia"
     ],
+    "polityIds": [
+      "indonesia-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Darul_Islam_rebellion",
@@ -48326,6 +48517,10 @@
       "China",
       "Taiwan",
       "United States"
+    ],
+    "polityIds": [
+      "republic-of-china-1912",
+      "united-states-1886"
     ],
     "partOf": [],
     "casualties": 1000,
@@ -48349,6 +48544,9 @@
     "countries": [
       "Indonesia",
       "Republic of South Maluku"
+    ],
+    "polityIds": [
+      "indonesia-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -48376,6 +48574,10 @@
       "Soviet Union"
     ],
     "polityIds": [
+      "north-korea",
+      "south-korea",
+      "united-states-1886",
+      "peoples-republic-of-china",
       "soviet-union-1960"
     ],
     "partOf": [],
@@ -48422,6 +48624,9 @@
       "United States",
       "FALN"
     ],
+    "polityIds": [
+      "united-states-1886"
+    ],
     "partOf": [],
     "casualties": 100,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Terrorism_in_Puerto_Rico",
@@ -48446,6 +48651,10 @@
       "Egypt",
       "United Kingdom"
     ],
+    "polityIds": [
+      "egypt-modern",
+      "united-kingdom-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Egyptian_revolution_of_1952",
@@ -48467,6 +48676,9 @@
     "countries": [
       "Kingdom of Egypt",
       "United Kingdom"
+    ],
+    "polityIds": [
+      "united-kingdom-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -48509,6 +48721,9 @@
     "countries": [
       "Egypt",
       "Kingdom of Egypt"
+    ],
+    "polityIds": [
+      "egypt-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -48600,6 +48815,10 @@
       "North Korea",
       "South Korea"
     ],
+    "polityIds": [
+      "north-korea",
+      "south-korea"
+    ],
     "partOf": [],
     "casualties": 500,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone",
@@ -48621,6 +48840,10 @@
     "countries": [
       "North Korea",
       "South Korea"
+    ],
+    "polityIds": [
+      "north-korea",
+      "south-korea"
     ],
     "partOf": [],
     "casualties": 5000,
@@ -48645,6 +48868,9 @@
       "France",
       "Việt Minh"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Dien_Bien_Phu",
@@ -48666,6 +48892,9 @@
       "Guatemala",
       "United States"
     ],
+    "polityIds": [
+      "united-states-1886"
+    ],
     "description": "US-backed coup overthrowing democratically elected Arbenz government.",
     "locations": [],
     "partOf": [],
@@ -48685,6 +48914,9 @@
     "countries": [
       "France",
       "FLN independence fighters"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [],
     "casualties": 1000000,
@@ -48714,6 +48946,9 @@
       "France",
       "Cameroon",
       "Union des populations du Cameroun"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -48767,6 +49002,11 @@
       "United States",
       "Cambodia",
       "Laos"
+    ],
+    "polityIds": [
+      "north-vietnam",
+      "south-vietnam",
+      "united-states-1886"
     ],
     "partOf": [],
     "casualties": 3000000,
@@ -48841,6 +49081,11 @@
       "United Kingdom",
       "France"
     ],
+    "polityIds": [
+      "egypt-modern",
+      "united-kingdom-modern",
+      "france-modern"
+    ],
     "partOf": [],
     "casualties": 3000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Suez_Crisis",
@@ -48862,6 +49107,9 @@
     "countries": [
       "Cuba",
       "Spain"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [],
     "casualties": 10000,
@@ -48888,6 +49136,9 @@
       "Kingdom of Spain",
       "Kingdom of Morocco",
       "Moroccan Army of Liberation"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -48922,6 +49173,9 @@
       "Indonesia",
       "Permesta"
     ],
+    "polityIds": [
+      "indonesia-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Permesta",
@@ -48945,6 +49199,9 @@
     "countries": [
       "Indonesia",
       "Revolutionary Government of the Republic of Indonesia"
+    ],
+    "polityIds": [
+      "indonesia-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -48992,6 +49249,9 @@
     "countries": [
       "United Kingdom",
       "Mau Mau"
+    ],
+    "polityIds": [
+      "united-kingdom-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -49084,6 +49344,9 @@
     "countries": [
       "South Kasai",
       "Democratic Republic of the Congo"
+    ],
+    "polityIds": [
+      "drc-modern"
     ],
     "partOf": [
       "congo-crisis"
@@ -49199,6 +49462,9 @@
       "India",
       "militant groups"
     ],
+    "polityIds": [
+      "republic-of-india"
+    ],
     "partOf": [],
     "casualties": 50000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Insurgency_in_Northeast_India",
@@ -49245,6 +49511,9 @@
       "United States",
       "Cuba"
     ],
+    "polityIds": [
+      "united-states-1959"
+    ],
     "partOf": [],
     "casualties": 3000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Bay_of_Pigs_invasion",
@@ -49267,6 +49536,9 @@
     "countries": [
       "Myanmar",
       "Kachin Independence Army"
+    ],
+    "polityIds": [
+      "myanmar-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -49338,6 +49610,9 @@
     "countries": [
       "Indonesia",
       "Netherlands"
+    ],
+    "polityIds": [
+      "indonesia-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -49443,6 +49718,9 @@
       "United Kingdom",
       "TNKU"
     ],
+    "polityIds": [
+      "united-kingdom-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Brunei_revolt",
@@ -49464,6 +49742,10 @@
     "countries": [
       "China",
       "India"
+    ],
+    "polityIds": [
+      "peoples-republic-of-china",
+      "republic-of-india"
     ],
     "partOf": [],
     "casualties": 5000,
@@ -49489,6 +49771,7 @@
       "Soviet Union"
     ],
     "polityIds": [
+      "united-states-1959",
       "soviet-union-1960"
     ],
     "description": "Nuclear standoff between US and Soviet Union over Soviet missiles in Cuba.",
@@ -49528,6 +49811,10 @@
     "countries": [
       "India",
       "China"
+    ],
+    "polityIds": [
+      "republic-of-india",
+      "peoples-republic-of-china"
     ],
     "partOf": [],
     "casualties": 15000,
@@ -49622,6 +49909,9 @@
       "Malaysia",
       "Indonesia"
     ],
+    "polityIds": [
+      "indonesia-modern"
+    ],
     "partOf": [],
     "casualties": 10000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Indonesia%E2%80%93Malaysia_confrontation",
@@ -49647,6 +49937,10 @@
       "Yemen Arab Republic",
       "Saudi Arabia",
       "Kingdom of Yemen"
+    ],
+    "polityIds": [
+      "egypt-modern",
+      "saudi-arabia"
     ],
     "partOf": [],
     "casualties": null,
@@ -49694,6 +49988,9 @@
     "countries": [
       "Indonesia",
       "Free Papua Movement"
+    ],
+    "polityIds": [
+      "indonesia-modern"
     ],
     "partOf": [],
     "casualties": 100000,
@@ -49789,6 +50086,9 @@
     "countries": [
       "Democratic Republic of the Congo"
     ],
+    "polityIds": [
+      "drc-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kwilu_rebellion",
@@ -49811,6 +50111,9 @@
     "countries": [
       "Indonesia",
       "Malaysia"
+    ],
+    "polityIds": [
+      "indonesia-modern"
     ],
     "partOf": [],
     "casualties": 3000,
@@ -49934,6 +50237,9 @@
       "Kenya",
       "United Kingdom"
     ],
+    "polityIds": [
+      "united-kingdom-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Tanganyika_Rifles",
@@ -49982,6 +50288,9 @@
       "Gabon",
       "France"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/1964_Gabonese_coup_d%27%C3%A9tat",
@@ -50004,6 +50313,10 @@
       "Belgium",
       "United States",
       "Democratic Republic of the Congo"
+    ],
+    "polityIds": [
+      "united-states-1959",
+      "drc-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -50150,6 +50463,10 @@
       "United Kingdom",
       "Indonesia"
     ],
+    "polityIds": [
+      "united-kingdom-modern",
+      "indonesia-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Plaman_Mapu",
@@ -50193,6 +50510,9 @@
       "Dominican Republic",
       "United States"
     ],
+    "polityIds": [
+      "united-states-1959"
+    ],
     "description": "Brief civil war followed by US military intervention.",
     "locations": [],
     "partOf": [],
@@ -50215,6 +50535,9 @@
     "countries": [
       "India",
       "Pakistan"
+    ],
+    "polityIds": [
+      "republic-of-india"
     ],
     "partOf": [],
     "casualties": 10000,
@@ -50240,6 +50563,9 @@
       "India",
       "Pakistan"
     ],
+    "polityIds": [
+      "republic-of-india"
+    ],
     "partOf": [],
     "casualties": 50000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Indo-Pakistani_War",
@@ -50263,6 +50589,9 @@
     "countries": [
       "Indonesia",
       "PKI"
+    ],
+    "polityIds": [
+      "indonesia-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -50289,6 +50618,9 @@
       "FROLINAT",
       "France",
       "Libya"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -50478,6 +50810,9 @@
       "Lesotho",
       "South Africa"
     ],
+    "polityIds": [
+      "south-africa"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Lesotho",
@@ -50502,6 +50837,9 @@
       "Namibia",
       "South Africa"
     ],
+    "polityIds": [
+      "south-africa"
+    ],
     "partOf": [],
     "casualties": 25000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Namibian_War_of_Independence",
@@ -50523,6 +50861,9 @@
       "South Africa",
       "Angola",
       "Cuba"
+    ],
+    "polityIds": [
+      "south-africa"
     ],
     "partOf": [],
     "casualties": 100000,
@@ -50570,6 +50911,9 @@
     "countries": [
       "Democratic Republic of the Congo"
     ],
+    "polityIds": [
+      "drc-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Stanleyville_mutinies",
@@ -50597,6 +50941,10 @@
       "Jordan",
       "Syria"
     ],
+    "polityIds": [
+      "egypt-modern",
+      "syria-modern"
+    ],
     "partOf": [],
     "casualties": 20000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Six-Day_War",
@@ -50623,6 +50971,9 @@
     "countries": [
       "Nigeria",
       "Biafra"
+    ],
+    "polityIds": [
+      "nigeria-modern"
     ],
     "partOf": [],
     "casualties": 1000000,
@@ -50669,6 +51020,7 @@
       "Soviet Union"
     ],
     "polityIds": [
+      "egypt-modern",
       "soviet-union-1960"
     ],
     "partOf": [],
@@ -50720,6 +51072,9 @@
     "countries": [
       "India",
       "Maoist insurgents"
+    ],
+    "polityIds": [
+      "republic-of-india"
     ],
     "partOf": [],
     "casualties": 10000,
@@ -50790,6 +51145,9 @@
       "Djibouti",
       "France"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Djibouti",
@@ -50837,6 +51195,9 @@
       "Irish Republican Army",
       "IRA"
     ],
+    "polityIds": [
+      "united-kingdom-modern"
+    ],
     "partOf": [],
     "casualties": 3500,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Troubles",
@@ -50858,6 +51219,9 @@
     "countries": [
       "Spain",
       "ETA"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [],
     "casualties": 900,
@@ -51039,6 +51403,9 @@
       "Pakistan",
       "Bangladesh"
     ],
+    "polityIds": [
+      "pakistan-1971"
+    ],
     "partOf": [
       "india-pakistan-war-1971",
       "bangladesh-liberation-war"
@@ -51075,6 +51442,10 @@
       "Pakistan",
       "Bangladesh",
       "India"
+    ],
+    "polityIds": [
+      "pakistan-1971",
+      "republic-of-india"
     ],
     "partOf": [],
     "casualties": 1000000,
@@ -51123,6 +51494,10 @@
       "India",
       "Pakistan"
     ],
+    "polityIds": [
+      "republic-of-india",
+      "pakistan-1971"
+    ],
     "partOf": [],
     "casualties": 12000,
     "casualtyRange": {
@@ -51155,6 +51530,10 @@
     "countries": [
       "India",
       "Pakistan"
+    ],
+    "polityIds": [
+      "republic-of-india",
+      "pakistan-1971"
     ],
     "partOf": [],
     "casualties": 12000,
@@ -51227,6 +51606,9 @@
       "Palestine",
       "Israel",
       "Germany"
+    ],
+    "polityIds": [
+      "west-germany"
     ],
     "partOf": [],
     "casualties": 200,
@@ -51343,6 +51725,10 @@
       "Israel",
       "Egypt"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "egypt-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Operation_Nickel_Grass",
@@ -51367,6 +51753,10 @@
       "Israel",
       "Egypt",
       "Syria"
+    ],
+    "polityIds": [
+      "egypt-modern",
+      "syria-modern"
     ],
     "partOf": [],
     "casualties": 20000,
@@ -51509,6 +51899,9 @@
       "Zaire",
       "South Africa"
     ],
+    "polityIds": [
+      "south-africa"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Quifangondo",
@@ -51557,6 +51950,9 @@
       "Morocco",
       "Spain"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [
       "western-sahara-conflict"
     ],
@@ -51603,6 +51999,9 @@
     "countries": [
       "Indonesia",
       "East Timor"
+    ],
+    "polityIds": [
+      "indonesia-modern"
     ],
     "partOf": [
       "east-timor-conflict-1975"
@@ -51665,6 +52064,9 @@
       "FNLA",
       "MPLA"
     ],
+    "polityIds": [
+      "south-africa"
+    ],
     "partOf": [
       "south-african-border-war"
     ],
@@ -51711,6 +52113,9 @@
     "countries": [
       "PNG",
       "Indonesia"
+    ],
+    "polityIds": [
+      "indonesia-modern"
     ],
     "partOf": [],
     "casualties": 5000,
@@ -51825,6 +52230,9 @@
       "Syria",
       "PLO"
     ],
+    "polityIds": [
+      "syria-modern"
+    ],
     "partOf": [],
     "casualties": 150000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Lebanese_Civil_War",
@@ -51850,6 +52258,9 @@
       "Angola",
       "South Africa",
       "UNITA"
+    ],
+    "polityIds": [
+      "south-africa"
     ],
     "partOf": [
       "angolan-civil-war"
@@ -51946,6 +52357,9 @@
     "countries": [
       "Japan"
     ],
+    "polityIds": [
+      "japan-modern"
+    ],
     "partOf": [],
     "casualties": 0,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Nagasaki_Peace_Memorial",
@@ -51969,6 +52383,9 @@
     "countries": [
       "Indonesia",
       "East Timorese independence movement"
+    ],
+    "polityIds": [
+      "indonesia-modern"
     ],
     "partOf": [],
     "casualties": 200000,
@@ -52017,6 +52434,9 @@
       "Hmong rebels",
       "Vietnam"
     ],
+    "polityIds": [
+      "north-vietnam"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Insurgency_in_Laos",
@@ -52038,6 +52458,9 @@
     "countries": [
       "France",
       "Corsican independence groups"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [],
     "casualties": 500,
@@ -52143,6 +52566,9 @@
     "countries": [
       "South Africa"
     ],
+    "polityIds": [
+      "south-africa"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Soweto_uprising",
@@ -52234,6 +52660,9 @@
       "Western Somali Liberation Front",
       "Somalia"
     ],
+    "polityIds": [
+      "ethiopia-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Western_Somali_Liberation_Front",
@@ -52261,6 +52690,10 @@
       "South Africa",
       "United States"
     ],
+    "polityIds": [
+      "south-africa",
+      "united-states-1959"
+    ],
     "partOf": [
       "angolan-civil-war"
     ],
@@ -52286,6 +52719,9 @@
       "Indonesia",
       "Aceh",
       "Free Aceh Movement"
+    ],
+    "polityIds": [
+      "indonesia-modern"
     ],
     "partOf": [],
     "casualties": 170000,
@@ -52364,6 +52800,9 @@
       "Morocco",
       "France"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Shaba_I",
@@ -52412,6 +52851,9 @@
       "Somalia",
       "Ethiopia"
     ],
+    "polityIds": [
+      "ethiopia-modern"
+    ],
     "partOf": [],
     "casualties": 100000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Ogaden_War",
@@ -52459,6 +52901,9 @@
       "FRELIMO",
       "South Africa"
     ],
+    "polityIds": [
+      "south-africa"
+    ],
     "partOf": [],
     "casualties": 900000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Mozambican_Civil_War",
@@ -52482,6 +52927,9 @@
       "Cambodia",
       "Thailand",
       "Vietnam"
+    ],
+    "polityIds": [
+      "vietnam-modern"
     ],
     "partOf": [],
     "casualties": 100000,
@@ -52507,6 +52955,9 @@
       "Angola",
       "SWAPO"
     ],
+    "polityIds": [
+      "south-africa"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Cassinga",
@@ -52531,6 +52982,9 @@
       "South Africa",
       "Angola",
       "SWAPO"
+    ],
+    "polityIds": [
+      "south-africa"
     ],
     "partOf": [
       "south-african-border-war"
@@ -52559,6 +53013,10 @@
       "Belgium",
       "United States"
     ],
+    "polityIds": [
+      "france-modern",
+      "united-states-1959"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Kolwezi",
@@ -52580,6 +53038,9 @@
       "Dominica",
       "United Kingdom"
     ],
+    "polityIds": [
+      "united-kingdom-modern"
+    ],
     "description": "Conflict surrounding Dominica's independence.",
     "locations": [],
     "partOf": [],
@@ -52599,6 +53060,9 @@
     ],
     "countries": [
       "Iran"
+    ],
+    "polityIds": [
+      "iran-modern"
     ],
     "partOf": [],
     "casualties": 30000,
@@ -52621,6 +53085,9 @@
     "countries": [
       "Nicaragua",
       "United States"
+    ],
+    "polityIds": [
+      "united-states-1959"
     ],
     "partOf": [],
     "casualties": 50000,
@@ -52674,6 +53141,10 @@
       "France",
       "United States"
     ],
+    "polityIds": [
+      "france-modern",
+      "united-states-1959"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Chadian%E2%80%93Libyan_conflict",
@@ -52697,6 +53168,9 @@
       "Vietnam",
       "Khmer Rouge",
       "Democratic Kampuchea"
+    ],
+    "polityIds": [
+      "vietnam-modern"
     ],
     "partOf": [],
     "casualties": 500000,
@@ -52742,6 +53216,10 @@
     "countries": [
       "China",
       "Vietnam"
+    ],
+    "polityIds": [
+      "peoples-republic-of-china",
+      "vietnam-modern"
     ],
     "partOf": [],
     "casualties": 50000,
@@ -52837,6 +53315,9 @@
       "Thailand",
       "Khmer Rouge"
     ],
+    "polityIds": [
+      "vietnam-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Vietnamese_border_raids_in_Thailand",
@@ -52860,6 +53341,9 @@
       "Contras",
       "Sandinista",
       "United States"
+    ],
+    "polityIds": [
+      "united-states-1959"
     ],
     "partOf": [],
     "casualties": 50000,
@@ -52996,6 +53480,9 @@
       "Nigeria",
       "Maitatsine movement"
     ],
+    "polityIds": [
+      "nigeria-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Maitatsine",
@@ -53018,6 +53505,10 @@
     "countries": [
       "Iran",
       "Iraq"
+    ],
+    "polityIds": [
+      "iran-modern",
+      "iraq-modern"
     ],
     "partOf": [],
     "casualties": 1000000,
@@ -53179,6 +53670,9 @@
       "Angola",
       "SWAPO"
     ],
+    "polityIds": [
+      "south-africa"
+    ],
     "partOf": [
       "south-african-border-war"
     ],
@@ -53227,6 +53721,9 @@
       "South Africa",
       "Mozambique",
       "ANC"
+    ],
+    "polityIds": [
+      "south-africa"
     ],
     "partOf": [
       "south-africa-apartheid-conflicts"
@@ -53277,6 +53774,9 @@
       "United States",
       "Libya"
     ],
+    "polityIds": [
+      "united-states-1959"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/United_States%E2%80%93Libya_relations",
@@ -53300,6 +53800,9 @@
       "Nicaragua",
       "United States",
       "Honduras"
+    ],
+    "polityIds": [
+      "united-states-1959"
     ],
     "partOf": [],
     "casualties": 30000,
@@ -53343,6 +53846,9 @@
       "Nigeria",
       "Cameroon"
     ],
+    "polityIds": [
+      "nigeria-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Bakassi",
@@ -53365,6 +53871,9 @@
       "United Kingdom",
       "Argentina"
     ],
+    "polityIds": [
+      "united-kingdom-modern"
+    ],
     "partOf": [],
     "casualties": 3000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Falkland_Islands_War",
@@ -53385,6 +53894,9 @@
     "countries": [
       "Argentina",
       "United Kingdom"
+    ],
+    "polityIds": [
+      "united-kingdom-modern"
     ],
     "description": "War between Argentina and Britain over Falkland Islands sovereignty.",
     "locations": [],
@@ -53435,6 +53947,9 @@
       "South Africa",
       "Lesotho",
       "ANC"
+    ],
+    "polityIds": [
+      "south-africa"
     ],
     "partOf": [
       "lesotho-border-conflicts"
@@ -53550,6 +54065,9 @@
       "South Africa",
       "ANC"
     ],
+    "polityIds": [
+      "south-africa"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_Street_bombing",
@@ -53570,6 +54088,9 @@
     "countries": [
       "United States",
       "Grenada"
+    ],
+    "polityIds": [
+      "united-states-1959"
     ],
     "partOf": [],
     "casualties": 200,
@@ -53592,6 +54113,9 @@
     "countries": [
       "United States",
       "Grenada"
+    ],
+    "polityIds": [
+      "united-states-1959"
     ],
     "description": "US military intervention to overthrow Marxist regime in Grenada.",
     "locations": [],
@@ -53616,6 +54140,9 @@
       "South Africa",
       "Angola",
       "SWAPO"
+    ],
+    "polityIds": [
+      "south-africa"
     ],
     "partOf": [
       "south-african-border-war"
@@ -53821,6 +54348,9 @@
       "ANC",
       "Inkatha"
     ],
+    "polityIds": [
+      "south-africa"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Inkatha_Freedom_Party",
@@ -53842,6 +54372,9 @@
     "countries": [
       "Lesotho",
       "South Africa"
+    ],
+    "polityIds": [
+      "south-africa"
     ],
     "partOf": [
       "lesotho-border-conflicts"
@@ -53867,6 +54400,9 @@
     "countries": [
       "United States",
       "Libya"
+    ],
+    "polityIds": [
+      "united-states-1959"
     ],
     "partOf": [],
     "casualties": null,
@@ -53895,6 +54431,9 @@
       "France",
       "Libya (Gaddafi)",
       "Chad (Habré)"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -53941,6 +54480,9 @@
       "South Africa",
       "ANC",
       "MK"
+    ],
+    "polityIds": [
+      "south-africa"
     ],
     "partOf": [],
     "casualties": null,
@@ -54041,6 +54583,9 @@
       "Angola",
       "Cuba"
     ],
+    "polityIds": [
+      "south-africa"
+    ],
     "partOf": [
       "south-african-border-war"
     ],
@@ -54069,6 +54614,9 @@
       "South Africa",
       "UNITA"
     ],
+    "polityIds": [
+      "south-africa"
+    ],
     "partOf": [
       "south-african-border-war",
       "angolan-civil-war"
@@ -54096,6 +54644,9 @@
       "Angola",
       "Cuba",
       "UNITA"
+    ],
+    "polityIds": [
+      "south-africa"
     ],
     "partOf": [
       "south-african-border-war"
@@ -54252,6 +54803,10 @@
       "Cameroon",
       "Chad"
     ],
+    "polityIds": [
+      "south-sudan",
+      "drc-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Lord%27s_Resistance_Army_insurgency",
@@ -54298,6 +54853,9 @@
       "Angola",
       "Cuba",
       "UNITA"
+    ],
+    "polityIds": [
+      "south-africa"
     ],
     "partOf": [
       "south-african-border-war"
@@ -54392,6 +54950,10 @@
       "Philippines",
       "Others"
     ],
+    "polityIds": [
+      "peoples-republic-of-china",
+      "vietnam-modern"
+    ],
     "partOf": [],
     "casualties": 100,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Spratly_Islands",
@@ -54418,6 +54980,10 @@
       "Pakistan",
       "Kashmir",
       "militant groups"
+    ],
+    "polityIds": [
+      "republic-of-india",
+      "pakistan-1971"
     ],
     "partOf": [],
     "casualties": 70000,
@@ -54451,6 +55017,9 @@
     "countries": [
       "United States",
       "Panama"
+    ],
+    "polityIds": [
+      "united-states-1959"
     ],
     "description": "US military invasion of Panama to overthrow Manuel Noriega.",
     "locations": [],
@@ -54610,6 +55179,12 @@
       "Saudi Arabia",
       "United Kingdom"
     ],
+    "polityIds": [
+      "iraq-modern",
+      "united-states-1959",
+      "saudi-arabia",
+      "united-kingdom-modern"
+    ],
     "partOf": [],
     "casualties": 200000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Gulf_War",
@@ -54635,6 +55210,10 @@
       "United States",
       "Coalition",
       "Iraq"
+    ],
+    "polityIds": [
+      "united-states-1959",
+      "iraq-modern"
     ],
     "partOf": [
       "gulf-war"
@@ -54795,6 +55374,9 @@
       "Slovenia",
       "Yugoslavia"
     ],
+    "polityIds": [
+      "yugoslavia"
+    ],
     "partOf": [
       "yugoslav-wars"
     ],
@@ -54875,6 +55457,9 @@
       "Yugoslavia",
       "Serbia"
     ],
+    "polityIds": [
+      "yugoslavia"
+    ],
     "partOf": [
       "yugoslav-wars"
     ],
@@ -54903,6 +55488,9 @@
       "Serbia",
       "Kosovo",
       "Slovenia"
+    ],
+    "polityIds": [
+      "yugoslavia"
     ],
     "partOf": [],
     "casualties": 300000,
@@ -55068,6 +55656,9 @@
     "countries": [
       "South Africa",
       "Inkatha"
+    ],
+    "polityIds": [
+      "south-africa"
     ],
     "partOf": [],
     "casualties": null,
@@ -55409,6 +56000,9 @@
       "United States",
       "Somali National Alliance"
     ],
+    "polityIds": [
+      "united-states-1959"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Mogadishu_(1993)",
@@ -55473,6 +56067,9 @@
     "countries": [
       "Nigeria",
       "Ogoni (MOSOP)"
+    ],
+    "polityIds": [
+      "nigeria-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -55540,6 +56137,9 @@
       "Bophuthatswana",
       "AWB",
       "South Africa"
+    ],
+    "polityIds": [
+      "south-africa"
     ],
     "partOf": [],
     "casualties": null,
@@ -55621,6 +56221,9 @@
       "Russia",
       "Chechnya"
     ],
+    "polityIds": [
+      "russian-federation"
+    ],
     "partOf": [],
     "casualties": 100000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/First_Chechen_War",
@@ -55641,6 +56244,9 @@
     "countries": [
       "Russia",
       "Chechen separatists"
+    ],
+    "polityIds": [
+      "russian-federation"
     ],
     "partOf": [],
     "casualties": 200000,
@@ -55709,6 +56315,9 @@
     "countries": [
       "France",
       "Comoros"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -55849,6 +56458,9 @@
       "Democratic Republic of the Congo",
       "Mai-Mai"
     ],
+    "polityIds": [
+      "drc-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Mai-Mai",
@@ -55924,6 +56536,9 @@
       "Islamic State Central Africa Province",
       "Democratic Republic of the Congo",
       "ADF"
+    ],
+    "polityIds": [
+      "drc-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -56111,6 +56726,9 @@
       "Botswana",
       "Lesotho"
     ],
+    "polityIds": [
+      "south-africa"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Operation_Boleas",
@@ -56132,6 +56750,9 @@
     "countries": [
       "Eritrea",
       "Ethiopia"
+    ],
+    "polityIds": [
+      "ethiopia-modern"
     ],
     "partOf": [],
     "casualties": 100000,
@@ -56158,6 +56779,9 @@
       "Democratic Republic of the Congo",
       "Uganda",
       "MLC"
+    ],
+    "polityIds": [
+      "drc-modern"
     ],
     "partOf": [
       "second-congo-war"
@@ -56209,6 +56833,9 @@
       "Rwanda",
       "Uganda",
       "RCD"
+    ],
+    "polityIds": [
+      "drc-modern"
     ],
     "partOf": [
       "second-congo-war"
@@ -56310,6 +56937,10 @@
       "Australia",
       "UN"
     ],
+    "polityIds": [
+      "indonesia-modern",
+      "australia-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/1999_East_Timorese_crisis",
@@ -56331,6 +56962,9 @@
     "countries": [
       "Ethiopia",
       "Eritrea"
+    ],
+    "polityIds": [
+      "ethiopia-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -56378,6 +57012,10 @@
       "India",
       "Pakistan"
     ],
+    "polityIds": [
+      "republic-of-india",
+      "pakistan-1971"
+    ],
     "partOf": [
       "kashmir-conflict"
     ],
@@ -56404,6 +57042,9 @@
     ],
     "countries": [
       "Nigeria"
+    ],
+    "polityIds": [
+      "nigeria-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -56453,6 +57094,9 @@
       "FNI",
       "FRPI"
     ],
+    "polityIds": [
+      "drc-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Ituri_conflict",
@@ -56477,6 +57121,9 @@
       "Russia",
       "Chechnya"
     ],
+    "polityIds": [
+      "russian-federation"
+    ],
     "partOf": [],
     "casualties": 200000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Chechen_War",
@@ -56497,6 +57144,9 @@
     "countries": [
       "Australia",
       "East Timor"
+    ],
+    "polityIds": [
+      "australia-modern"
     ],
     "partOf": [],
     "casualties": 0,
@@ -56545,6 +57195,9 @@
       "Rwanda",
       "FDLR"
     ],
+    "polityIds": [
+      "drc-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Democratic_Forces_for_the_Liberation_of_Rwanda",
@@ -56568,6 +57221,9 @@
       "United Kingdom",
       "Sierra Leone",
       "RUF"
+    ],
+    "polityIds": [
+      "united-kingdom-modern"
     ],
     "partOf": [
       "liberia-sierra-leone-conflict"
@@ -56636,6 +57292,9 @@
     ],
     "countries": [
       "Nigeria"
+    ],
+    "polityIds": [
+      "nigeria-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -56729,6 +57388,9 @@
     "countries": [
       "Nigeria"
     ],
+    "polityIds": [
+      "nigeria-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Jos_riots",
@@ -56753,6 +57415,9 @@
       "United States",
       "al-Qaeda",
       "Taliban"
+    ],
+    "polityIds": [
+      "united-states-1959"
     ],
     "partOf": [],
     "casualties": 1000000,
@@ -56804,6 +57469,9 @@
       "United States",
       "NATO",
       "Taliban"
+    ],
+    "polityIds": [
+      "united-states-1959"
     ],
     "partOf": [],
     "casualties": 900000,
@@ -56861,6 +57529,9 @@
       "Forces Nouvelles",
       "France"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/First_Ivorian_Civil_War",
@@ -56904,6 +57575,9 @@
     "countries": [
       "France",
       "Ivory Coast"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -56951,6 +57625,9 @@
     "countries": [
       "Sudan"
     ],
+    "polityIds": [
+      "sudan-2011"
+    ],
     "partOf": [],
     "casualties": 300000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/War_in_Darfur",
@@ -56973,6 +57650,10 @@
       "European Union",
       "France",
       "Democratic Republic of the Congo"
+    ],
+    "polityIds": [
+      "france-modern",
+      "drc-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -56998,6 +57679,11 @@
       "United Kingdom",
       "insurgents"
     ],
+    "polityIds": [
+      "iraq-modern",
+      "united-states-1959",
+      "united-kingdom-modern"
+    ],
     "partOf": [],
     "casualties": 600000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Iraq_War",
@@ -57018,6 +57704,9 @@
     "countries": [
       "Australia",
       "Solomon Islands"
+    ],
+    "polityIds": [
+      "australia-modern"
     ],
     "partOf": [],
     "casualties": 100,
@@ -57042,6 +57731,9 @@
       "Ethiopia",
       "Anuak",
       "Nuer"
+    ],
+    "polityIds": [
+      "ethiopia-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -57095,6 +57787,9 @@
       "NDPVF",
       "Niger Delta Avengers"
     ],
+    "polityIds": [
+      "nigeria-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Conflict_in_the_Niger_Delta",
@@ -57145,6 +57840,9 @@
       "Chad",
       "France"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Central_African_Republic_Bush_War",
@@ -57165,6 +57863,10 @@
     "countries": [
       "Ukraine",
       "Russia"
+    ],
+    "polityIds": [
+      "ukraine-modern",
+      "russian-federation"
     ],
     "partOf": [],
     "casualties": 10000,
@@ -57267,6 +57969,9 @@
       "Ethiopia",
       "Islamic Courts Union"
     ],
+    "polityIds": [
+      "ethiopia-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Baidoa",
@@ -57311,6 +58016,9 @@
     "countries": [
       "Mexico"
     ],
+    "polityIds": [
+      "mexico-modern"
+    ],
     "partOf": [],
     "casualties": 250000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Mexican_Drug_War",
@@ -57336,6 +58044,9 @@
       "Rwanda",
       "CNDP"
     ],
+    "polityIds": [
+      "drc-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Congress_for_the_Defence_of_the_People",
@@ -57360,6 +58071,9 @@
       "Ethiopia",
       "Transitional Federal Government",
       "Islamic Courts Union"
+    ],
+    "polityIds": [
+      "ethiopia-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -57406,6 +58120,9 @@
     "countries": [
       "Democratic Republic of the Congo",
       "Bundu dia Kongo"
+    ],
+    "polityIds": [
+      "drc-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -57499,6 +58216,9 @@
       "Russia",
       "South Ossetia"
     ],
+    "polityIds": [
+      "russian-federation"
+    ],
     "partOf": [],
     "casualties": 2000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Russo-Georgian_War",
@@ -57523,6 +58243,9 @@
     "countries": [
       "Georgia",
       "Russia"
+    ],
+    "polityIds": [
+      "russian-federation"
     ],
     "partOf": [],
     "casualties": 3000,
@@ -57592,6 +58315,9 @@
       "Democratic Republic of the Congo",
       "South Sudan",
       "LRA"
+    ],
+    "polityIds": [
+      "drc-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -57709,6 +58435,9 @@
       "Cameroon",
       "Chad"
     ],
+    "polityIds": [
+      "nigeria-modern"
+    ],
     "partOf": [],
     "casualties": 350000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Boko_Haram",
@@ -57771,6 +58500,9 @@
       "China",
       "Uyghur groups"
     ],
+    "polityIds": [
+      "peoples-republic-of-china"
+    ],
     "partOf": [],
     "casualties": 10000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/2009_Urumqi_riots",
@@ -57795,6 +58527,10 @@
     "countries": [
       "Sudan",
       "South Sudan"
+    ],
+    "polityIds": [
+      "sudan-2011",
+      "south-sudan"
     ],
     "partOf": [],
     "casualties": null,
@@ -57842,6 +58578,9 @@
       "France",
       "UN"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Ivorian_Civil_War",
@@ -57861,6 +58600,9 @@
     ],
     "countries": [
       "Egypt"
+    ],
+    "polityIds": [
+      "egypt-modern"
     ],
     "partOf": [],
     "casualties": 800,
@@ -57955,6 +58697,9 @@
     "countries": [
       "Nigeria"
     ],
+    "polityIds": [
+      "nigeria-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Nigerian_bandit_conflict",
@@ -57978,6 +58723,9 @@
     "countries": [
       "Egypt",
       "Islamic State - Sinai Province"
+    ],
+    "polityIds": [
+      "egypt-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -58003,6 +58751,9 @@
       "Sudan",
       "SPLM-N"
     ],
+    "polityIds": [
+      "sudan-2011"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Sudanese_nomadic_conflicts",
@@ -58027,6 +58778,11 @@
       "ISIS",
       "Russia",
       "United States"
+    ],
+    "polityIds": [
+      "syria-modern",
+      "russian-federation",
+      "united-states-1959"
     ],
     "partOf": [],
     "casualties": 600000,
@@ -58122,6 +58878,9 @@
     "countries": [
       "Sudan",
       "SPLM-N"
+    ],
+    "polityIds": [
+      "sudan-2011"
     ],
     "partOf": [],
     "casualties": null,
@@ -58261,6 +59020,10 @@
       "Sudan",
       "South Sudan"
     ],
+    "polityIds": [
+      "sudan-2011",
+      "south-sudan"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Heglig_Crisis",
@@ -58282,6 +59045,9 @@
     ],
     "countries": [
       "South Africa"
+    ],
+    "polityIds": [
+      "south-africa"
     ],
     "partOf": [],
     "casualties": null,
@@ -58315,6 +59081,9 @@
       "Wagner Group",
       "Tuareg rebels",
       "Islamists"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [],
     "casualties": 8399,
@@ -58466,6 +59235,9 @@
       "Myanmar",
       "Rohingya"
     ],
+    "polityIds": [
+      "myanmar-modern"
+    ],
     "partOf": [],
     "casualties": 25000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Rohingya_people",
@@ -58487,6 +59259,9 @@
     "countries": [
       "China",
       "Philippines"
+    ],
+    "polityIds": [
+      "peoples-republic-of-china"
     ],
     "partOf": [],
     "casualties": 0,
@@ -58510,6 +59285,10 @@
       "Japan",
       "China"
     ],
+    "polityIds": [
+      "japan-modern",
+      "peoples-republic-of-china"
+    ],
     "partOf": [],
     "casualties": 0,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Senkaku_Islands",
@@ -58532,6 +59311,9 @@
     "countries": [
       "South Africa",
       "Central African Republic"
+    ],
+    "polityIds": [
+      "south-africa"
     ],
     "partOf": [
       "central-african-conflict"
@@ -58560,6 +59342,9 @@
       "Ansar Dine",
       "MUJAO"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Konna",
@@ -58580,6 +59365,9 @@
     ],
     "countries": [
       "Egypt"
+    ],
+    "polityIds": [
+      "egypt-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -58607,6 +59395,11 @@
       "ISIS",
       "Coalition"
     ],
+    "polityIds": [
+      "iraq-modern",
+      "syria-modern",
+      "united-states-1959"
+    ],
     "partOf": [],
     "casualties": 500000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Military_intervention_against_ISIL",
@@ -58632,6 +59425,9 @@
     "countries": [
       "Egypt",
       "Muslim Brotherhood supporters"
+    ],
+    "polityIds": [
+      "egypt-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -58681,6 +59477,9 @@
       "Mali",
       "ECOWAS"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Operation_Serval",
@@ -58703,6 +59502,9 @@
     "countries": [
       "France",
       "Central African Republic"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -58796,6 +59598,9 @@
     "countries": [
       "South Sudan"
     ],
+    "polityIds": [
+      "south-sudan"
+    ],
     "partOf": [],
     "casualties": 400000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/South_Sudanese_Civil_War",
@@ -58844,6 +59649,9 @@
       "Nigeria",
       "Boko Haram"
     ],
+    "polityIds": [
+      "nigeria-modern"
+    ],
     "partOf": [
       "boko-haram-insurgency-2009"
     ],
@@ -58867,6 +59675,10 @@
     "countries": [
       "Russia",
       "Ukraine"
+    ],
+    "polityIds": [
+      "russian-federation",
+      "ukraine-modern"
     ],
     "partOf": [
       "russo-ukrainian-war-2022"
@@ -58917,6 +59729,9 @@
       "Libya (GNA)",
       "House of Representatives",
       "United States"
+    ],
+    "polityIds": [
+      "united-states-1959"
     ],
     "partOf": [],
     "casualties": null,
@@ -58982,6 +59797,10 @@
       "Russia",
       "Ukraine"
     ],
+    "polityIds": [
+      "russian-federation",
+      "ukraine-modern"
+    ],
     "partOf": [
       "russo-ukrainian-war-2022"
     ],
@@ -59008,6 +59827,9 @@
       "Houthis",
       "Saudi Arabia",
       "UAE"
+    ],
+    "polityIds": [
+      "saudi-arabia"
     ],
     "partOf": [],
     "casualties": 400000,
@@ -59053,6 +59875,9 @@
       "Turkey",
       "UAE"
     ],
+    "polityIds": [
+      "russian-federation"
+    ],
     "partOf": [],
     "casualties": 10000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Libyan_Civil_War_(2014%E2%80%93present)",
@@ -59079,6 +59904,9 @@
       "France",
       "G5 Sahel"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Operation_Barkhane",
@@ -59102,6 +59930,10 @@
       "Ukraine",
       "Russia",
       "Russia-backed separatists"
+    ],
+    "polityIds": [
+      "ukraine-modern",
+      "russian-federation"
     ],
     "partOf": [
       "russo-ukrainian-war-2022"
@@ -59218,6 +60050,9 @@
       "Niger",
       "Benin"
     ],
+    "polityIds": [
+      "nigeria-modern"
+    ],
     "partOf": [
       "lake-chad-crisis"
     ],
@@ -59306,6 +60141,10 @@
       "Russia",
       "Syria"
     ],
+    "polityIds": [
+      "russian-federation",
+      "syria-modern"
+    ],
     "partOf": [],
     "casualties": 1000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Turkish_involvement_in_the_Syrian_civil_war",
@@ -59329,6 +60168,9 @@
       "Yemen",
       "Houthis",
       "Saudi Arabia"
+    ],
+    "polityIds": [
+      "saudi-arabia"
     ],
     "partOf": [],
     "casualties": 377000,
@@ -59356,6 +60198,9 @@
       "Islamic State",
       "United States"
     ],
+    "polityIds": [
+      "united-states-1959"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Sirte_(2016)",
@@ -59379,6 +60224,9 @@
     "countries": [
       "Democratic Republic of the Congo",
       "Kamuina Nsapu"
+    ],
+    "polityIds": [
+      "drc-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -59442,6 +60290,9 @@
     "countries": [
       "Myanmar"
     ],
+    "polityIds": [
+      "myanmar-modern"
+    ],
     "coordinates": [
       92.1833,
       21.1717
@@ -59497,6 +60348,9 @@
     "countries": [
       "Democratic Republic of the Congo",
       "CODECO"
+    ],
+    "polityIds": [
+      "drc-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -59571,6 +60425,9 @@
       "UAE",
       "Qatar"
     ],
+    "polityIds": [
+      "saudi-arabia"
+    ],
     "partOf": [],
     "casualties": 0,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Qatar_diplomatic_crisis",
@@ -59596,6 +60453,9 @@
       "Central African Republic",
       "Russia"
     ],
+    "polityIds": [
+      "russian-federation"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Wagner_Group_activities_in_Africa",
@@ -59619,6 +60479,9 @@
     "countries": [
       "Sudan",
       "Forces of Freedom and Change"
+    ],
+    "polityIds": [
+      "sudan-2011"
     ],
     "partOf": [],
     "casualties": null,
@@ -59686,6 +60549,9 @@
       "Hong Kong",
       "China"
     ],
+    "polityIds": [
+      "peoples-republic-of-china"
+    ],
     "partOf": [],
     "casualties": 100,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/2019%E2%80%932020_Hong_Kong_protests",
@@ -59707,6 +60573,9 @@
     "countries": [
       "India",
       "Kashmir"
+    ],
+    "polityIds": [
+      "republic-of-india"
     ],
     "partOf": [],
     "casualties": 500,
@@ -59776,6 +60645,9 @@
       "Ethiopia",
       "TPLF"
     ],
+    "polityIds": [
+      "ethiopia-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Mekelle",
@@ -59826,6 +60698,9 @@
       "Russia",
       "Rwanda"
     ],
+    "polityIds": [
+      "russian-federation"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Central_African_Republic_Civil_War",
@@ -59848,6 +60723,9 @@
     "countries": [
       "Ethiopia",
       "Tigray People's Liberation Front"
+    ],
+    "polityIds": [
+      "ethiopia-modern"
     ],
     "partOf": [],
     "casualties": 400000,
@@ -59880,6 +60758,10 @@
       "China",
       "India"
     ],
+    "polityIds": [
+      "peoples-republic-of-china",
+      "republic-of-india"
+    ],
     "partOf": [],
     "casualties": 200,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/2020_China%E2%80%93India_border_skirmishes",
@@ -59902,6 +60784,9 @@
     ],
     "countries": [
       "South Africa"
+    ],
+    "polityIds": [
+      "south-africa"
     ],
     "partOf": [],
     "casualties": null,
@@ -59993,6 +60878,9 @@
     "countries": [
       "Myanmar"
     ],
+    "polityIds": [
+      "myanmar-modern"
+    ],
     "partOf": [],
     "casualties": 12136,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/2021_Myanmar_coup_d%27%C3%A9tat_and_protests",
@@ -60027,6 +60915,9 @@
     "countries": [
       "Tigray Defence Forces",
       "Ethiopia"
+    ],
+    "polityIds": [
+      "ethiopia-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -60071,6 +60962,9 @@
     "countries": [
       "Belarus",
       "Poland"
+    ],
+    "polityIds": [
+      "poland-modern"
     ],
     "partOf": [],
     "casualties": 100,
@@ -60117,6 +61011,10 @@
     "countries": [
       "Ukraine",
       "Russia"
+    ],
+    "polityIds": [
+      "ukraine-modern",
+      "russian-federation"
     ],
     "partOf": [],
     "casualties": 447998,
@@ -60201,6 +61099,9 @@
     "countries": [
       "Sudan"
     ],
+    "polityIds": [
+      "sudan-2011"
+    ],
     "partOf": [],
     "casualties": 100000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/2023_Sudan_conflict",
@@ -60236,6 +61137,9 @@
     "countries": [
       "Ethiopia",
       "Fano militia"
+    ],
+    "polityIds": [
+      "ethiopia-modern"
     ],
     "partOf": [],
     "casualties": 9397,
@@ -60359,6 +61263,10 @@
       "Israel",
       "Hezbollah",
       "United States"
+    ],
+    "polityIds": [
+      "iran-modern",
+      "united-states-1959"
     ],
     "partOf": [],
     "casualties": 3864,
@@ -63951,6 +64859,9 @@
     "countries": [
       "United States",
       "Moro people (Tausug)"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "partOf": [],
     "casualties": null,
@@ -68112,6 +69023,9 @@
       "India",
       "Portugal"
     ],
+    "polityIds": [
+      "republic-of-india"
+    ],
     "partOf": [],
     "casualties": 52,
     "casualtyRange": {
@@ -68231,6 +69145,9 @@
       "India",
       "Princely State of Hyderabad (Nizam/Razakars)"
     ],
+    "polityIds": [
+      "republic-of-india"
+    ],
     "partOf": [],
     "casualties": null,
     "casualtyRange": {
@@ -68310,6 +69227,9 @@
     "countries": [
       "Tunisia",
       "France"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [],
     "casualties": 654,
@@ -68510,6 +69430,9 @@
       "People's Republic of China",
       "Tibetan rebels"
     ],
+    "polityIds": [
+      "peoples-republic-of-china"
+    ],
     "partOf": [],
     "casualties": null,
     "casualtyRange": {
@@ -68548,6 +69471,9 @@
     "countries": [
       "United Kingdom",
       "EOKA (Greek Cypriot guerrillas)"
+    ],
+    "polityIds": [
+      "united-kingdom-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -68710,6 +69636,9 @@
       "Pakistan",
       "Baloch separatist groups (BLA and others)"
     ],
+    "polityIds": [
+      "pakistan-1971"
+    ],
     "partOf": [],
     "casualties": null,
     "casualtyRange": {
@@ -68750,6 +69679,9 @@
     "countries": [
       "India",
       "Khalistani militants (Bhindranwale)"
+    ],
+    "polityIds": [
+      "republic-of-india"
     ],
     "partOf": [
       "Insurgency in Punjab, India"
@@ -68872,6 +69804,9 @@
     "countries": [
       "United Kingdom",
       "NLF and FLOSY (Yemeni nationalist insurgents)"
+    ],
+    "polityIds": [
+      "united-kingdom-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -70884,6 +71819,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -71061,6 +71997,10 @@
       "Iran",
       "Iraq"
     ],
+    "polityIds": [
+      "iran-modern",
+      "iraq-modern"
+    ],
     "partOf": [
       "iran-iraq-war"
     ],
@@ -71094,6 +72034,9 @@
     "countries": [
       "Biafran Rebels",
       "Nigeria"
+    ],
+    "polityIds": [
+      "nigeria-modern"
     ],
     "partOf": [
       "nigerian-civil-war"
@@ -71560,6 +72503,9 @@
       "Israel",
       "Egypt"
     ],
+    "polityIds": [
+      "egypt-modern"
+    ],
     "partOf": [
       "suez-crisis"
     ],
@@ -71593,6 +72539,9 @@
     "countries": [
       "Israel",
       "Egypt"
+    ],
+    "polityIds": [
+      "egypt-modern"
     ],
     "partOf": [
       "six-day-war"
@@ -71704,6 +72653,7 @@
       "Ottoman Empire"
     ],
     "polityIds": [
+      "australia-modern",
       "german-empire",
       "ottoman-late"
     ],
@@ -72904,7 +73854,8 @@
       "Italy"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -73118,6 +74069,7 @@
       "Ethiopia"
     ],
     "polityIds": [
+      "italy-modern",
       "ethiopian-empire"
     ],
     "partOf": [
@@ -73266,6 +74218,8 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
+      "australia-modern",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -73382,6 +74336,7 @@
       "Ethiopia"
     ],
     "polityIds": [
+      "italy-modern",
       "ethiopian-empire"
     ],
     "partOf": [
@@ -74522,7 +75477,8 @@
       "Italy"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -74812,6 +75768,9 @@
     "countries": [
       "Mexican Government",
       "Pancho Villa Rebels"
+    ],
+    "polityIds": [
+      "mexico-modern"
     ],
     "partOf": [
       "mexican-revolution"
@@ -75181,6 +76140,10 @@
     "countries": [
       "Iran",
       "Iraq"
+    ],
+    "polityIds": [
+      "iran-modern",
+      "iraq-modern"
     ],
     "partOf": [
       "iran-iraq-war"
@@ -75702,6 +76665,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -76475,7 +77439,8 @@
     ],
     "polityIds": [
       "british-empire-1939",
-      "third-reich-1942"
+      "third-reich-1942",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -76796,6 +77761,9 @@
     "countries": [
       "Italy",
       "Albania"
+    ],
+    "polityIds": [
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -78189,6 +79157,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -78527,6 +79496,7 @@
       "United Kingdom"
     ],
     "polityIds": [
+      "italy-modern",
       "british-empire-1939"
     ],
     "partOf": [
@@ -78671,6 +79641,10 @@
       "Iran",
       "Iraq"
     ],
+    "polityIds": [
+      "iran-modern",
+      "iraq-modern"
+    ],
     "partOf": [
       "iran-iraq-war"
     ],
@@ -78704,6 +79678,10 @@
     "countries": [
       "Iraq",
       "Iran"
+    ],
+    "polityIds": [
+      "iraq-modern",
+      "iran-modern"
     ],
     "partOf": [
       "iran-iraq-war"
@@ -79179,7 +80157,8 @@
       "Vichy France"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -79214,6 +80193,9 @@
     "countries": [
       "France",
       "FLN"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [
       "algerian-war-of-independence"
@@ -79726,6 +80708,9 @@
     "countries": [
       "Italy",
       "Senussi Rebels"
+    ],
+    "polityIds": [
+      "italy-modern"
     ],
     "partOf": [
       "italo-senussi-war-1911"
@@ -80811,6 +81796,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -81599,6 +82585,9 @@
       "Israel",
       "Syria"
     ],
+    "polityIds": [
+      "syria-modern"
+    ],
     "partOf": [
       "yom-kippur-war"
     ],
@@ -81738,6 +82727,10 @@
     "countries": [
       "Iraq",
       "Iran"
+    ],
+    "polityIds": [
+      "iraq-modern",
+      "iran-modern"
     ],
     "partOf": [
       "iran-iraq-war"
@@ -82022,6 +83015,10 @@
     "countries": [
       "United States",
       "Mexico"
+    ],
+    "polityIds": [
+      "united-states-1886",
+      "mexico-modern"
     ],
     "partOf": [
       "mexican-revolution"
@@ -82508,6 +83505,7 @@
     ],
     "polityIds": [
       "british-empire-1900",
+      "australia-modern",
       "ottoman-late"
     ],
     "partOf": [
@@ -83945,7 +84943,8 @@
     ],
     "polityIds": [
       "third-reich-1941",
-      "british-empire-1939"
+      "british-empire-1939",
+      "france-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -84373,6 +85372,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -84776,6 +85776,11 @@
       "United States",
       "North Vietnam",
       "Viet Cong"
+    ],
+    "polityIds": [
+      "south-vietnam",
+      "united-states-1959",
+      "north-vietnam"
     ],
     "partOf": [
       "vietnam-war"
@@ -85665,6 +86670,9 @@
       "Rif Rebels",
       "Spain"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [
       "rif-war-1920"
     ],
@@ -85701,6 +86709,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "british-empire-1939",
       "third-reich-1942"
     ],
@@ -86024,6 +87033,9 @@
       "Viet Cong",
       "South Vietnam"
     ],
+    "polityIds": [
+      "south-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -86058,6 +87070,11 @@
       "United States",
       "South Vietnam",
       "North Vietnam"
+    ],
+    "polityIds": [
+      "united-states-1959",
+      "south-vietnam",
+      "north-vietnam"
     ],
     "partOf": [
       "vietnam-war"
@@ -86128,7 +87145,8 @@
       "United States"
     ],
     "polityIds": [
-      "third-reich-1942"
+      "third-reich-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -87067,6 +88085,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -87292,6 +88311,8 @@
     ],
     "polityIds": [
       "british-empire-1921",
+      "united-states-1886",
+      "france-modern",
       "soviet-union-1938"
     ],
     "partOf": [],
@@ -87657,7 +88678,8 @@
       "France"
     ],
     "polityIds": [
-      "third-reich-1941"
+      "third-reich-1941",
+      "france-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -87694,6 +88716,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -89083,7 +90106,8 @@
       "United States"
     ],
     "polityIds": [
-      "americas-mexico-1848"
+      "americas-mexico-1848",
+      "united-states-1886"
     ],
     "partOf": [
       "apache-wars"
@@ -89947,6 +90971,9 @@
       "Spain",
       "Cuban Rebels"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [
       "cuban-war-of-independence"
     ],
@@ -90669,6 +91696,10 @@
       "United States",
       "Viet Cong"
     ],
+    "polityIds": [
+      "south-vietnam",
+      "united-states-1959"
+    ],
     "partOf": [
       "vietnam-war",
       "the A Shau Valley"
@@ -91061,6 +92092,9 @@
       "Israel",
       "Egypt"
     ],
+    "polityIds": [
+      "egypt-modern"
+    ],
     "partOf": [
       "arab-israeli-war-1948"
     ],
@@ -91095,6 +92129,9 @@
       "Oromo Rebels",
       "Eritrea",
       "Ethiopia"
+    ],
+    "polityIds": [
+      "ethiopia-modern"
     ],
     "partOf": [
       "Civil War"
@@ -91198,6 +92235,9 @@
       "Eritrean Rebels",
       "Ethiopia"
     ],
+    "polityIds": [
+      "ethiopia-modern"
+    ],
     "partOf": [
       "eritrean-war-independence-1961"
     ],
@@ -91232,6 +92272,11 @@
       "France",
       "United States",
       "Iraq"
+    ],
+    "polityIds": [
+      "france-modern",
+      "united-states-1959",
+      "iraq-modern"
     ],
     "partOf": [
       "gulf-war"
@@ -91998,6 +93043,9 @@
       "Chadian Government",
       "Northern Chadian Rebels"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [
       "chad-civil-war"
     ],
@@ -92299,6 +93347,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -93604,6 +94653,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -94407,7 +95457,8 @@
       "New Zealand"
     ],
     "polityIds": [
-      "ottoman-late"
+      "ottoman-late",
+      "australia-modern"
     ],
     "partOf": [
       "world-war-1"
@@ -94553,6 +95604,9 @@
     "countries": [
       "United States",
       "Moros"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "partOf": [
       "moro-rebellion-1899"
@@ -95515,6 +96569,10 @@
       "United States",
       "Iraq"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "iraq-modern"
+    ],
     "partOf": [
       "gulf-war"
     ],
@@ -95586,6 +96644,11 @@
       "United States",
       "South Vietnam",
       "North Vietnam"
+    ],
+    "polityIds": [
+      "united-states-1959",
+      "south-vietnam",
+      "north-vietnam"
     ],
     "partOf": [
       "vietnam-war"
@@ -96438,6 +97501,9 @@
       "Philippines",
       "United States"
     ],
+    "polityIds": [
+      "united-states-1886"
+    ],
     "partOf": [
       "philippine-american-war"
     ],
@@ -96583,6 +97649,9 @@
       "Philippine Rebels",
       "Spain"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [
       "philippine-revolution-1896"
     ],
@@ -96618,6 +97687,7 @@
       "Japan"
     ],
     "polityIds": [
+      "australia-modern",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -96699,7 +97769,9 @@
     ],
     "polityIds": [
       "third-reich-1941",
-      "british-empire-1939"
+      "yugoslavia",
+      "british-empire-1939",
+      "australia-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -97761,6 +98833,10 @@
     "countries": [
       "North Vietnam",
       "South Vietnam"
+    ],
+    "polityIds": [
+      "north-vietnam",
+      "south-vietnam"
     ],
     "partOf": [
       "vietnam-war"
@@ -99012,7 +100088,9 @@
       "Italy"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "australia-modern",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -99123,6 +100201,9 @@
       "Eritrea",
       "Ethiopia"
     ],
+    "polityIds": [
+      "ethiopia-modern"
+    ],
     "partOf": [
       "eritrean-war-independence-1961"
     ],
@@ -99156,6 +100237,9 @@
     "countries": [
       "Ethiopia",
       "Eritrea"
+    ],
+    "polityIds": [
+      "ethiopia-modern"
     ],
     "partOf": [
       "eritrea-ethiopia-border-war"
@@ -99232,7 +100316,8 @@
     ],
     "polityIds": [
       "third-reich-1942",
-      "british-empire-1939"
+      "british-empire-1939",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -100076,6 +101161,10 @@
       "Iraq",
       "Iran"
     ],
+    "polityIds": [
+      "iraq-modern",
+      "iran-modern"
+    ],
     "partOf": [
       "iran-iraq-war"
     ],
@@ -100109,6 +101198,10 @@
     "countries": [
       "Iraq",
       "Iran"
+    ],
+    "polityIds": [
+      "iraq-modern",
+      "iran-modern"
     ],
     "partOf": [
       "iran-iraq-war"
@@ -100144,6 +101237,10 @@
       "Iraq",
       "Iran"
     ],
+    "polityIds": [
+      "iraq-modern",
+      "iran-modern"
+    ],
     "partOf": [
       "iran-iraq-war"
     ],
@@ -100178,6 +101275,10 @@
       "Iraq",
       "Iran"
     ],
+    "polityIds": [
+      "iraq-modern",
+      "iran-modern"
+    ],
     "partOf": [
       "iran-iraq-war"
     ],
@@ -100211,6 +101312,10 @@
     "countries": [
       "United Kingdom",
       "Iraq"
+    ],
+    "polityIds": [
+      "united-kingdom-modern",
+      "iraq-modern"
     ],
     "partOf": [
       "iraq-war"
@@ -100611,6 +101716,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -100648,7 +101754,8 @@
       "United States"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2",
@@ -100686,6 +101793,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -101240,6 +102348,10 @@
       "United Kingdom",
       "Indonesia"
     ],
+    "polityIds": [
+      "united-kingdom-modern",
+      "indonesia-modern"
+    ],
     "partOf": [
       "indonesian-konfrontasi-1963"
     ],
@@ -101461,6 +102573,9 @@
       "United States",
       "Moros"
     ],
+    "polityIds": [
+      "united-states-1886"
+    ],
     "partOf": [
       "moro-rebellion-1899"
     ],
@@ -101608,6 +102723,9 @@
       "Cuba",
       "United States",
       "Cuban Anticommunist Rebels"
+    ],
+    "polityIds": [
+      "united-states-1959"
     ],
     "partOf": [
       "bay-of-pigs-invasion"
@@ -102517,7 +103635,8 @@
       "Italy"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -102806,6 +103925,9 @@
       "Israel",
       "Egypt"
     ],
+    "polityIds": [
+      "egypt-modern"
+    ],
     "partOf": [
       "arab-israeli-war-1948"
     ],
@@ -102850,6 +103972,7 @@
     "polityIds": [
       "qing-dynasty-1790",
       "british-empire-1900",
+      "united-states-1886",
       "german-empire",
       "austro-hungarian",
       "empire-of-japan-1895"
@@ -102962,7 +104085,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1937"
+      "empire-of-japan-1937",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "second-sino-japanese-war"
@@ -103109,6 +104233,9 @@
       "Syria",
       "Lebanese Christian Militia"
     ],
+    "polityIds": [
+      "syria-modern"
+    ],
     "partOf": [
       "lebanese-civil-war"
     ],
@@ -103142,6 +104269,9 @@
     "countries": [
       "Syria",
       "Lebanese Christian Militia"
+    ],
+    "polityIds": [
+      "syria-modern"
     ],
     "partOf": [
       "Civil War"
@@ -103397,7 +104527,8 @@
     ],
     "polityIds": [
       "third-reich-1941",
-      "british-empire-1939"
+      "british-empire-1939",
+      "france-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -103808,7 +104939,8 @@
       "Yugoslavia"
     ],
     "polityIds": [
-      "third-reich-1941"
+      "third-reich-1941",
+      "yugoslavia"
     ],
     "partOf": [
       "world-war-2"
@@ -103847,6 +104979,7 @@
     ],
     "polityIds": [
       "soviet-union-1938",
+      "yugoslavia",
       "third-reich-1942"
     ],
     "partOf": [
@@ -103919,6 +105052,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "german-empire"
     ],
     "partOf": [
@@ -104537,6 +105671,9 @@
     "countries": [
       "Biafran Rebels",
       "Nigeria"
+    ],
+    "polityIds": [
+      "nigeria-modern"
     ],
     "partOf": [
       "nigerian-civil-war"
@@ -105432,7 +106569,8 @@
     ],
     "polityIds": [
       "third-reich-1942",
-      "british-empire-1939"
+      "british-empire-1939",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -106126,6 +107264,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -106273,6 +107412,9 @@
     "countries": [
       "Pakistan",
       "India"
+    ],
+    "polityIds": [
+      "republic-of-india"
     ],
     "partOf": [
       "first-indo-pakistan-war"
@@ -106494,6 +107636,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -106857,6 +108000,9 @@
     "countries": [
       "Viet Cong",
       "United States"
+    ],
+    "polityIds": [
+      "united-states-1959"
     ],
     "partOf": [
       "vietnam-war"
@@ -107583,6 +108729,9 @@
       "South Vietnam",
       "Viet Cong"
     ],
+    "polityIds": [
+      "south-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -107726,6 +108875,9 @@
     "countries": [
       "Israel",
       "Egypt"
+    ],
+    "polityIds": [
+      "egypt-modern"
     ],
     "partOf": [
       "six-day-war"
@@ -107879,6 +109031,8 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
+      "australia-modern",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -108102,7 +109256,9 @@
     ],
     "polityIds": [
       "british-empire-1939",
-      "third-reich-1942"
+      "united-states-1886",
+      "third-reich-1942",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -108764,6 +109920,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -108801,6 +109958,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -108837,6 +109995,10 @@
       "United States",
       "Republic of Korea",
       "North Korea"
+    ],
+    "polityIds": [
+      "united-states-1886",
+      "north-korea"
     ],
     "partOf": [
       "korean-war"
@@ -109982,7 +111144,8 @@
     ],
     "polityIds": [
       "third-reich-1942",
-      "british-empire-1939"
+      "british-empire-1939",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -110165,6 +111328,10 @@
       "China",
       "India"
     ],
+    "polityIds": [
+      "peoples-republic-of-china",
+      "republic-of-india"
+    ],
     "partOf": [
       "sino-indian-war-1962"
     ],
@@ -110279,6 +111446,12 @@
       "South Vietnam",
       "North Vietnam",
       "Viet Cong"
+    ],
+    "polityIds": [
+      "united-states-1959",
+      "south-korea",
+      "south-vietnam",
+      "north-vietnam"
     ],
     "partOf": [
       "vietnam-war"
@@ -110748,6 +111921,7 @@
       "Japan"
     ],
     "polityIds": [
+      "australia-modern",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -111740,6 +112914,7 @@
     ],
     "polityIds": [
       "third-reich-1941",
+      "france-modern",
       "british-empire-1939"
     ],
     "partOf": [
@@ -111953,6 +113128,11 @@
       "United States",
       "South Korea",
       "North Korea"
+    ],
+    "polityIds": [
+      "united-states-1886",
+      "south-korea",
+      "north-korea"
     ],
     "partOf": [
       "korean-war"
@@ -113586,6 +114766,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -114624,6 +115805,9 @@
       "Brunei",
       "Brunei Rebels"
     ],
+    "polityIds": [
+      "united-kingdom-modern"
+    ],
     "partOf": [
       "brunei-revolt"
     ],
@@ -114659,6 +115843,7 @@
       "Japan"
     ],
     "polityIds": [
+      "australia-modern",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -115068,6 +116253,12 @@
       "Saudi Arabia",
       "Iraq"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "united-kingdom-modern",
+      "saudi-arabia",
+      "iraq-modern"
+    ],
     "partOf": [
       "gulf-war"
     ],
@@ -115470,6 +116661,9 @@
       "United States",
       "Moros"
     ],
+    "polityIds": [
+      "united-states-1886"
+    ],
     "partOf": [
       "moro-rebellion-1899"
     ],
@@ -115619,7 +116813,8 @@
     ],
     "polityIds": [
       "british-empire-1939",
-      "third-reich-1942"
+      "third-reich-1942",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -116782,6 +117977,9 @@
       "Pakistan",
       "India"
     ],
+    "polityIds": [
+      "republic-of-india"
+    ],
     "partOf": [
       "second-indo-pakistan-war"
     ],
@@ -117620,6 +118818,9 @@
     "countries": [
       "Cuban Rebels",
       "Spain"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [
       "cuban-war-of-independence"
@@ -118476,6 +119677,9 @@
       "Nigeria",
       "Biafran Rebels"
     ],
+    "polityIds": [
+      "nigeria-modern"
+    ],
     "partOf": [
       "nigerian-civil-war"
     ],
@@ -118585,7 +119789,8 @@
       "Italy"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -119634,6 +120839,9 @@
       "United States",
       "Philippines"
     ],
+    "polityIds": [
+      "united-states-1886"
+    ],
     "partOf": [
       "philippine-american-war"
     ],
@@ -119781,6 +120989,11 @@
       "North Vietnam",
       "United States",
       "South Vietnam"
+    ],
+    "polityIds": [
+      "north-vietnam",
+      "united-states-1959",
+      "south-vietnam"
     ],
     "partOf": [
       "vietnam-war"
@@ -120982,6 +122195,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "german-empire"
     ],
     "partOf": [
@@ -121268,6 +122482,9 @@
       "Viet Minh",
       "France"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [
       "indochina-war"
     ],
@@ -121381,7 +122598,8 @@
       "Italy"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -121527,6 +122745,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -121818,6 +123037,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -121969,7 +123189,8 @@
       "Italy"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -122078,7 +123299,8 @@
       "Italy"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -122189,6 +123411,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -123500,6 +124723,10 @@
       "Mexico",
       "United States"
     ],
+    "polityIds": [
+      "mexico-modern",
+      "united-states-1886"
+    ],
     "partOf": [
       "pershing-expedition"
     ],
@@ -124056,6 +125283,9 @@
       "United States",
       "Vichy France"
     ],
+    "polityIds": [
+      "united-states-1886"
+    ],
     "partOf": [
       "world-war-2"
     ],
@@ -124314,6 +125544,9 @@
     "countries": [
       "Mexican Government",
       "Mexican Rebels"
+    ],
+    "polityIds": [
+      "mexico-modern"
     ],
     "partOf": [
       "mexican-revolution",
@@ -126728,7 +127961,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "world-war-2"
@@ -127676,7 +128910,8 @@
       "China"
     ],
     "polityIds": [
-      "soviet-union-1938"
+      "soviet-union-1938",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "sino-soviet-conflict-1929"
@@ -127955,6 +129190,9 @@
     "countries": [
       "China",
       "Tibet"
+    ],
+    "polityIds": [
+      "peoples-republic-of-china"
     ],
     "partOf": [
       "annexation-of-tibet"
@@ -128991,6 +130229,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -129170,6 +130409,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1937"
     ],
     "partOf": [
@@ -129207,6 +130447,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1937"
     ],
     "partOf": [
@@ -129244,7 +130485,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "world-war-2"
@@ -129429,7 +130671,8 @@
     ],
     "polityIds": [
       "third-reich-1941",
-      "british-empire-1939"
+      "british-empire-1939",
+      "france-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -129502,6 +130745,9 @@
     "countries": [
       "Rifs",
       "Spain"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [
       "rif-war-1920"
@@ -130642,6 +131888,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "german-empire"
     ],
     "partOf": [
@@ -130978,6 +132225,11 @@
       "Viet Cong",
       "North Vietnam"
     ],
+    "polityIds": [
+      "south-vietnam",
+      "united-states-1959",
+      "north-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -131045,6 +132297,9 @@
     "countries": [
       "Pakistan",
       "India"
+    ],
+    "polityIds": [
+      "republic-of-india"
     ],
     "partOf": [
       "second-indo-pakistan-war"
@@ -131669,6 +132924,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -132179,6 +133435,9 @@
       "India",
       "Pakistan"
     ],
+    "polityIds": [
+      "republic-of-india"
+    ],
     "partOf": [
       "second-indo-pakistan-war"
     ],
@@ -132212,6 +133471,10 @@
     "countries": [
       "India",
       "Pakistan"
+    ],
+    "polityIds": [
+      "republic-of-india",
+      "pakistan-1971"
     ],
     "partOf": [
       "third-indo-pakistan-war"
@@ -132800,6 +134063,9 @@
       "Israel",
       "Egypt"
     ],
+    "polityIds": [
+      "egypt-modern"
+    ],
     "partOf": [
       "yom-kippur-war"
     ],
@@ -133358,6 +134624,12 @@
       "China",
       "North Korea"
     ],
+    "polityIds": [
+      "united-states-1886",
+      "france-modern",
+      "peoples-republic-of-china",
+      "north-korea"
+    ],
     "partOf": [
       "korean-war"
     ],
@@ -133654,6 +134926,10 @@
       "North Korea",
       "United States"
     ],
+    "polityIds": [
+      "north-korea",
+      "united-states-1886"
+    ],
     "partOf": [
       "korean-war"
     ],
@@ -133871,6 +135147,11 @@
       "South Korea",
       "United States"
     ],
+    "polityIds": [
+      "peoples-republic-of-china",
+      "south-korea",
+      "united-states-1886"
+    ],
     "partOf": [
       "korean-war"
     ],
@@ -134053,6 +135334,12 @@
       "United States",
       "South Korea",
       "United Kingdom"
+    ],
+    "polityIds": [
+      "peoples-republic-of-china",
+      "united-states-1886",
+      "south-korea",
+      "united-kingdom-modern"
     ],
     "partOf": [
       "korean-war"
@@ -134345,6 +135632,9 @@
       "United States",
       "Viet Cong"
     ],
+    "polityIds": [
+      "united-states-1959"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -134378,6 +135668,10 @@
     "countries": [
       "North Korea",
       "South Korea"
+    ],
+    "polityIds": [
+      "north-korea",
+      "south-korea"
     ],
     "partOf": [
       "korean-war"
@@ -134417,7 +135711,8 @@
     ],
     "polityIds": [
       "ottoman-late",
-      "british-empire-1900"
+      "british-empire-1900",
+      "australia-modern"
     ],
     "partOf": [
       "world-war-1"
@@ -134630,6 +135925,10 @@
       "United States",
       "Spain"
     ],
+    "polityIds": [
+      "united-states-1886",
+      "spain-modern"
+    ],
     "partOf": [
       "spanish-american-war"
     ],
@@ -134838,6 +136137,9 @@
     "countries": [
       "Mexican Rebels",
       "Mexican Government"
+    ],
+    "polityIds": [
+      "mexico-modern"
     ],
     "partOf": [
       "mexican-revolution"
@@ -135597,6 +136899,10 @@
       "United States",
       "Spain"
     ],
+    "polityIds": [
+      "united-states-1886",
+      "spain-modern"
+    ],
     "partOf": [
       "spanish-american-war"
     ],
@@ -136310,6 +137616,9 @@
       "Spain",
       "Cuban Rebels"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [
       "cuban-war-of-independence"
     ],
@@ -136455,6 +137764,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -136851,6 +138161,9 @@
     "countries": [
       "Mexican Rebels",
       "United States"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "partOf": [
       "pershing-expedition"
@@ -137810,6 +139123,9 @@
       "United States",
       "Viet Cong"
     ],
+    "polityIds": [
+      "united-states-1959"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -137843,6 +139159,9 @@
     "countries": [
       "United States",
       "Viet Cong"
+    ],
+    "polityIds": [
+      "united-states-1959"
     ],
     "partOf": [
       "vietnam-war"
@@ -138320,6 +139639,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -138716,6 +140036,9 @@
     "countries": [
       "Italy",
       "Greece"
+    ],
+    "polityIds": [
+      "italy-modern"
     ],
     "partOf": [
       "Corfu Incident"
@@ -139195,7 +140518,8 @@
       "United States"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -139232,6 +140556,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -141120,7 +142445,8 @@
     ],
     "polityIds": [
       "third-reich-1941",
-      "british-empire-1939"
+      "british-empire-1939",
+      "australia-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -141887,6 +143213,9 @@
     "countries": [
       "Zapatistas",
       "Mexican Government"
+    ],
+    "polityIds": [
+      "mexico-modern"
     ],
     "partOf": [
       "mexican-revolution"
@@ -142829,6 +144158,10 @@
     "countries": [
       "United States",
       "Spain"
+    ],
+    "polityIds": [
+      "united-states-1886",
+      "spain-modern"
     ],
     "partOf": [
       "spanish-american-war"
@@ -143834,6 +145167,10 @@
       "Viet Cong",
       "North Vietnam"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "north-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -144364,6 +145701,7 @@
     ],
     "polityIds": [
       "british-empire-1900",
+      "australia-modern",
       "ottoman-late",
       "german-empire"
     ],
@@ -144401,6 +145739,9 @@
       "France",
       "Druze Rebels"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [
       "druze-revolt-1925"
     ],
@@ -144434,6 +145775,9 @@
     "countries": [
       "France",
       "Druze Rebels"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [
       "druze-revolt-1925"
@@ -144722,6 +146066,10 @@
     "countries": [
       "North Vietnam",
       "South Vietnam"
+    ],
+    "polityIds": [
+      "north-vietnam",
+      "south-vietnam"
     ],
     "partOf": [
       "vietnam-war"
@@ -145925,7 +147273,8 @@
       "Australia"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "australia-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -145998,6 +147347,9 @@
     "countries": [
       "Spain",
       "Filippino Rebels"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [
       "philippine-revolution-1896"
@@ -146143,6 +147495,10 @@
       "South Vietnam",
       "Viet Cong"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "south-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -146287,6 +147643,9 @@
     "countries": [
       "France",
       "Viet Minh"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [
       "indochina-war"
@@ -146623,7 +147982,8 @@
     ],
     "polityIds": [
       "british-empire-1939",
-      "ethiopian-empire"
+      "ethiopian-empire",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -146911,6 +148271,9 @@
     "countries": [
       "Israel",
       "Syria"
+    ],
+    "polityIds": [
+      "syria-modern"
     ],
     "partOf": [
       "arab-israeli-war-1948"
@@ -147385,6 +148748,7 @@
       "Germany"
     ],
     "polityIds": [
+      "south-africa",
       "german-empire"
     ],
     "partOf": [
@@ -147423,6 +148787,7 @@
       "Ethiopia"
     ],
     "polityIds": [
+      "italy-modern",
       "ethiopian-empire"
     ],
     "partOf": [
@@ -148128,6 +149493,15 @@
       "Syria",
       "Iraq"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "united-kingdom-modern",
+      "france-modern",
+      "saudi-arabia",
+      "egypt-modern",
+      "syria-modern",
+      "iraq-modern"
+    ],
     "partOf": [
       "gulf-war"
     ],
@@ -148229,6 +149603,10 @@
     "countries": [
       "South Africa",
       "Italy"
+    ],
+    "polityIds": [
+      "south-africa",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -149128,7 +150506,8 @@
     ],
     "polityIds": [
       "third-reich-1942",
-      "british-empire-1939"
+      "british-empire-1939",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -149676,6 +151055,9 @@
     "countries": [
       "Ethiopia",
       "Somalia"
+    ],
+    "polityIds": [
+      "ethiopia-modern"
     ],
     "partOf": [
       "ogaden-war-1977"
@@ -151110,6 +152492,11 @@
       "South Vietnam",
       "North Vietnam"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "south-vietnam",
+      "north-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -151145,6 +152532,11 @@
       "South Vietnam",
       "North Vietnam"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "south-vietnam",
+      "north-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -151179,6 +152571,9 @@
       "Viet Minh",
       "France"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [
       "indochina-war"
     ],
@@ -151212,6 +152607,9 @@
     "countries": [
       "South Vietnam",
       "Viet Cong"
+    ],
+    "polityIds": [
+      "south-vietnam"
     ],
     "partOf": [
       "vietnam-war"
@@ -151286,6 +152684,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -151691,6 +153090,9 @@
     "countries": [
       "Spain",
       "Cuban Rebels"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [
       "cuban-war-of-independence"
@@ -153470,6 +154872,7 @@
     ],
     "polityIds": [
       "third-reich-1941",
+      "france-modern",
       "british-empire-1939"
     ],
     "partOf": [
@@ -154194,6 +155597,7 @@
     ],
     "polityIds": [
       "third-reich-1941",
+      "france-modern",
       "british-empire-1939"
     ],
     "partOf": [
@@ -154527,6 +155931,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -154564,6 +155969,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -154599,6 +156005,10 @@
     "countries": [
       "South Vietnam",
       "North Vietnam"
+    ],
+    "polityIds": [
+      "south-vietnam",
+      "north-vietnam"
     ],
     "partOf": [
       "vietnam-war"
@@ -155921,6 +157331,9 @@
       "Western Saharan Rebels",
       "Spain"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [
       "Western Saharan Wars"
     ],
@@ -156068,6 +157481,10 @@
       "Spain",
       "United States"
     ],
+    "polityIds": [
+      "spain-modern",
+      "united-states-1886"
+    ],
     "partOf": [
       "spanish-american-war"
     ],
@@ -156206,6 +157623,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -157327,6 +158745,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -157471,6 +158890,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -157582,6 +159002,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -157721,6 +159142,9 @@
     "countries": [
       "Nigeria",
       "Biafran Rebels"
+    ],
+    "polityIds": [
+      "nigeria-modern"
     ],
     "partOf": [
       "nigerian-civil-war"
@@ -158899,7 +160323,8 @@
     ],
     "polityIds": [
       "ottoman-late",
-      "british-empire-1900"
+      "british-empire-1900",
+      "australia-modern"
     ],
     "partOf": [
       "world-war-1"
@@ -160074,7 +161499,8 @@
       "United States"
     ],
     "polityIds": [
-      "third-reich-1942"
+      "third-reich-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -160189,6 +161615,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "british-empire-1939",
       "third-reich-1942"
     ],
@@ -160371,7 +161798,8 @@
       "Iraq"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "iraq-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -160406,6 +161834,9 @@
     "countries": [
       "Egypt",
       "Israel"
+    ],
+    "polityIds": [
+      "egypt-modern"
     ],
     "partOf": [
       "arab-israeli-war-1948"
@@ -162494,6 +163925,9 @@
       "Italy",
       "Rebels under Gabriele D'Annunzio"
     ],
+    "polityIds": [
+      "italy-modern"
+    ],
     "partOf": [
       "D'Annunzio's Rebellion"
     ],
@@ -163315,6 +164749,7 @@
     ],
     "polityIds": [
       "british-empire-1939",
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -164329,6 +165764,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -167042,6 +168478,7 @@
     ],
     "polityIds": [
       "third-reich-1941",
+      "france-modern",
       "british-empire-1939"
     ],
     "partOf": [
@@ -168370,6 +169807,9 @@
       "France",
       "FLN"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [
       "algerian-war-of-independence"
     ],
@@ -169685,7 +171125,8 @@
     ],
     "polityIds": [
       "ottoman-late",
-      "british-empire-1900"
+      "british-empire-1900",
+      "australia-modern"
     ],
     "partOf": [
       "world-war-1"
@@ -169900,6 +171341,7 @@
       "Ethiopia"
     ],
     "polityIds": [
+      "italy-modern",
       "ethiopian-empire"
     ],
     "partOf": [
@@ -170292,6 +171734,10 @@
       "India",
       "Pakistan"
     ],
+    "polityIds": [
+      "republic-of-india",
+      "pakistan-1971"
+    ],
     "partOf": [
       "third-indo-pakistan-war"
     ],
@@ -170442,7 +171888,8 @@
       "United States"
     ],
     "polityIds": [
-      "third-reich-1942"
+      "third-reich-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -171023,6 +172470,9 @@
       "Israel",
       "Egypt"
     ],
+    "polityIds": [
+      "egypt-modern"
+    ],
     "partOf": [
       "suez-crisis"
     ],
@@ -171056,6 +172506,9 @@
     "countries": [
       "Israel",
       "Egypt"
+    ],
+    "polityIds": [
+      "egypt-modern"
     ],
     "partOf": [
       "six-day-war"
@@ -171351,7 +172804,9 @@
       "Italy"
     ],
     "polityIds": [
-      "third-reich-1942"
+      "united-states-1886",
+      "third-reich-1942",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -171462,7 +172917,8 @@
       "Australia"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "australia-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -172226,6 +173682,9 @@
       "Israel",
       "Iraq"
     ],
+    "polityIds": [
+      "iraq-modern"
+    ],
     "partOf": [
       "arab-israeli-war-1948"
     ],
@@ -172921,7 +174380,8 @@
       "South Africa"
     ],
     "polityIds": [
-      "german-empire"
+      "german-empire",
+      "south-africa"
     ],
     "partOf": [
       "world-war-1"
@@ -173257,6 +174717,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -174703,6 +176164,9 @@
       "Somalia",
       "Ethiopia"
     ],
+    "polityIds": [
+      "ethiopia-modern"
+    ],
     "partOf": [
       "ogaden-war-1977"
     ],
@@ -174920,6 +176384,9 @@
       "Israel",
       "Syria"
     ],
+    "polityIds": [
+      "syria-modern"
+    ],
     "partOf": [
       "six-day-war"
     ],
@@ -174953,6 +176420,9 @@
     "countries": [
       "Israel",
       "Syria"
+    ],
+    "polityIds": [
+      "syria-modern"
     ],
     "partOf": [
       "yom-kippur-war"
@@ -174988,6 +176458,9 @@
       "Israel",
       "Syria"
     ],
+    "polityIds": [
+      "syria-modern"
+    ],
     "partOf": [
       "yom-kippur-war"
     ],
@@ -175021,6 +176494,9 @@
     "countries": [
       "Israel",
       "Syria"
+    ],
+    "polityIds": [
+      "syria-modern"
     ],
     "partOf": [
       "yom-kippur-war"
@@ -175307,6 +176783,7 @@
       "Japan"
     ],
     "polityIds": [
+      "australia-modern",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -176124,6 +177601,7 @@
     ],
     "polityIds": [
       "british-empire-1939",
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -177250,7 +178728,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1937"
+      "empire-of-japan-1937",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "japanese-invasion-of-manchuria"
@@ -177285,6 +178764,9 @@
     "countries": [
       "Greece",
       "Italy"
+    ],
+    "polityIds": [
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -177325,7 +178807,8 @@
     ],
     "polityIds": [
       "third-reich-1941",
-      "british-empire-1939"
+      "british-empire-1939",
+      "australia-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -177394,6 +178877,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -178421,6 +179905,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -178749,6 +180234,10 @@
       "United States",
       "Spain"
     ],
+    "polityIds": [
+      "united-states-1886",
+      "spain-modern"
+    ],
     "partOf": [
       "spanish-american-war"
     ],
@@ -178784,7 +180273,8 @@
       "United States"
     ],
     "polityIds": [
-      "empire-of-japan-1937"
+      "empire-of-japan-1937",
+      "united-states-1886"
     ],
     "partOf": [
       "Word War II"
@@ -178821,6 +180311,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -179042,7 +180533,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1937"
+      "empire-of-japan-1937",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "second-sino-japanese-war"
@@ -179078,6 +180570,10 @@
       "United States",
       "Spain"
     ],
+    "polityIds": [
+      "united-states-1886",
+      "spain-modern"
+    ],
     "partOf": [
       "spanish-american-war"
     ],
@@ -179111,6 +180607,10 @@
     "countries": [
       "United States",
       "Spain"
+    ],
+    "polityIds": [
+      "united-states-1886",
+      "spain-modern"
     ],
     "partOf": [
       "spanish-american-war"
@@ -179823,7 +181323,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "world-war-2"
@@ -180953,7 +182454,8 @@
       "Iraq"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "iraq-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -181171,6 +182673,10 @@
     "countries": [
       "North Korea",
       "United States"
+    ],
+    "polityIds": [
+      "north-korea",
+      "united-states-1886"
     ],
     "partOf": [
       "korean-war"
@@ -181614,6 +183120,9 @@
       "Pakistan",
       "Kashmiri Insurgents"
     ],
+    "polityIds": [
+      "republic-of-india"
+    ],
     "partOf": [
       "second-indo-pakistan-war"
     ],
@@ -181685,6 +183194,10 @@
     "countries": [
       "Iraq",
       "Iran"
+    ],
+    "polityIds": [
+      "iraq-modern",
+      "iran-modern"
     ],
     "partOf": [
       "iran-iraq-war"
@@ -182044,6 +183557,9 @@
       "France",
       "Syrian Legion dissidents",
       "Bedouin"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [
       "druze-revolt-1925"
@@ -182447,6 +183963,10 @@
     "countries": [
       "North Korea",
       "South Korea"
+    ],
+    "polityIds": [
+      "north-korea",
+      "south-korea"
     ],
     "partOf": [
       "korean-war"
@@ -183257,7 +184777,8 @@
     ],
     "polityIds": [
       "empire-of-japan-1937",
-      "manchukuo"
+      "manchukuo",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "japanese-invasion-of-manchuria"
@@ -183405,6 +184926,9 @@
       "Ethiopia",
       "Cuba",
       "Somalia"
+    ],
+    "polityIds": [
+      "ethiopia-modern"
     ],
     "partOf": [
       "ogaden-war-1977"
@@ -184616,6 +186140,11 @@
       "North Korea",
       "China"
     ],
+    "polityIds": [
+      "south-korea",
+      "north-korea",
+      "peoples-republic-of-china"
+    ],
     "partOf": [
       "korean-war"
     ],
@@ -185572,7 +187101,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "world-war-2"
@@ -186806,6 +188336,10 @@
       "India",
       "Pakistan"
     ],
+    "polityIds": [
+      "republic-of-india",
+      "pakistan-1971"
+    ],
     "partOf": [
       "third-indo-pakistan-war"
     ],
@@ -187072,6 +188606,8 @@
     ],
     "polityIds": [
       "british-empire-1900",
+      "australia-modern",
+      "united-states-1886",
       "german-empire"
     ],
     "partOf": [
@@ -187357,6 +188893,9 @@
     "countries": [
       "Viet Minh",
       "France"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [
       "indochina-war"
@@ -187935,6 +189474,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -188649,7 +190189,8 @@
       "United States"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -189999,6 +191540,9 @@
       "Saudi Arabia",
       "Yemen"
     ],
+    "polityIds": [
+      "saudi-arabia"
+    ],
     "partOf": [
       "saudi-yemen-war-1934"
     ],
@@ -190034,6 +191578,10 @@
       "South Vietnam",
       "Viet Cong"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "south-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -190067,6 +191615,10 @@
     "countries": [
       "North Vietnam",
       "South Vietnam"
+    ],
+    "polityIds": [
+      "north-vietnam",
+      "south-vietnam"
     ],
     "partOf": [
       "vietnam-war"
@@ -190256,6 +191808,8 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
+      "republic-of-china-1912",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -190725,6 +192279,8 @@
       "Japan"
     ],
     "polityIds": [
+      "australia-modern",
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -190799,7 +192355,8 @@
       "United States"
     ],
     "polityIds": [
-      "third-reich-1942"
+      "third-reich-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -191010,6 +192567,9 @@
     "countries": [
       "United States",
       "Viet Cong"
+    ],
+    "polityIds": [
+      "united-states-1959"
     ],
     "partOf": [
       "vietnam-war"
@@ -191234,7 +192794,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1937"
+      "empire-of-japan-1937",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "second-sino-japanese-war"
@@ -191271,7 +192832,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "world-war-2"
@@ -191446,6 +193008,9 @@
     "countries": [
       "Spain",
       "Cuban Revolutionaries"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [
       "cuban-war-of-independence"
@@ -191846,6 +193411,9 @@
       "United States",
       "Philippines"
     ],
+    "polityIds": [
+      "united-states-1886"
+    ],
     "partOf": [
       "philippine-american-war"
     ],
@@ -191992,6 +193560,10 @@
       "United Kingdom",
       "China"
     ],
+    "polityIds": [
+      "united-kingdom-modern",
+      "peoples-republic-of-china"
+    ],
     "partOf": [
       "korean-war"
     ],
@@ -192134,6 +193706,9 @@
       "Philippine Rebels",
       "Spain"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [
       "philippine-revolution-1896"
     ],
@@ -192167,6 +193742,9 @@
     "countries": [
       "Spain",
       "Philippines"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [
       "philippine-revolution-1896"
@@ -192237,6 +193815,10 @@
       "United States",
       "North Korea"
     ],
+    "polityIds": [
+      "united-states-1886",
+      "north-korea"
+    ],
     "partOf": [
       "korean-war"
     ],
@@ -192271,6 +193853,9 @@
       "Tigrayan Rebels",
       "Eritrea",
       "Ethiopia"
+    ],
+    "polityIds": [
+      "ethiopia-modern"
     ],
     "partOf": [
       "ethiopian-civil-war"
@@ -193505,7 +195090,8 @@
     ],
     "polityIds": [
       "british-empire-1939",
-      "soviet-union-1938"
+      "soviet-union-1938",
+      "iran-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -193542,7 +195128,8 @@
       "Iraq"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "iraq-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -193762,6 +195349,10 @@
       "United States",
       "South Vietnam",
       "Viet Cong"
+    ],
+    "polityIds": [
+      "united-states-1959",
+      "south-vietnam"
     ],
     "partOf": [
       "vietnam-war"
@@ -196877,6 +198468,9 @@
       "United Kingdom",
       "Omani Leftist Rebels"
     ],
+    "polityIds": [
+      "united-kingdom-modern"
+    ],
     "partOf": [
       "jebel-akhdar-war"
     ],
@@ -196912,6 +198506,9 @@
       "United Kingdom",
       "Omani Leftist Rebels"
     ],
+    "polityIds": [
+      "united-kingdom-modern"
+    ],
     "partOf": [
       "dhofar-rebellion"
     ],
@@ -196945,6 +198542,9 @@
     "countries": [
       "Israel",
       "Egypt"
+    ],
+    "polityIds": [
+      "egypt-modern"
     ],
     "partOf": [
       "six-day-war"
@@ -197282,6 +198882,9 @@
       "Israel",
       "Iraq"
     ],
+    "polityIds": [
+      "iraq-modern"
+    ],
     "partOf": [
       "arab-israeli-war-1948"
     ],
@@ -197426,6 +199029,7 @@
     ],
     "polityIds": [
       "british-empire-1900",
+      "australia-modern",
       "ottoman-late"
     ],
     "partOf": [
@@ -198408,6 +200012,9 @@
       "Mexico",
       "Escobar Rebels"
     ],
+    "polityIds": [
+      "mexico-modern"
+    ],
     "partOf": [
       "Escobar Rebellion"
     ],
@@ -198478,7 +200085,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1910"
+      "empire-of-japan-1910",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "first-chinese-civil-war"
@@ -198719,6 +200327,7 @@
       "Ottoman Empire"
     ],
     "polityIds": [
+      "australia-modern",
       "ottoman-late"
     ],
     "partOf": [
@@ -198904,6 +200513,9 @@
     "countries": [
       "Cuban Rebels",
       "Spain"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [
       "cuban-war-of-independence"
@@ -200023,6 +201635,9 @@
       "France",
       "FLN"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [
       "algerian-war-of-independence"
     ],
@@ -200170,6 +201785,9 @@
     "countries": [
       "Druze Rebels",
       "France"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [
       "druze-revolt-1925"
@@ -202220,6 +203838,10 @@
       "Northern Alliance",
       "Taliban"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "united-kingdom-modern"
+    ],
     "partOf": [
       "afghanistan-war"
     ],
@@ -202657,6 +204279,13 @@
       "North Korea",
       "China"
     ],
+    "polityIds": [
+      "south-korea",
+      "united-kingdom-modern",
+      "australia-modern",
+      "north-korea",
+      "peoples-republic-of-china"
+    ],
     "partOf": [
       "korean-war"
     ],
@@ -202690,6 +204319,10 @@
     "countries": [
       "India",
       "Pakistan"
+    ],
+    "polityIds": [
+      "republic-of-india",
+      "pakistan-1971"
     ],
     "partOf": [
       "third-indo-pakistan-war"
@@ -205947,6 +207580,11 @@
       "Qatar",
       "Iraq"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "saudi-arabia",
+      "iraq-modern"
+    ],
     "partOf": [
       "gulf-war"
     ],
@@ -206707,6 +208345,10 @@
       "South Vietnam",
       "Viet Cong"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "south-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -207068,6 +208710,10 @@
       "Iraq",
       "Iran"
     ],
+    "polityIds": [
+      "iraq-modern",
+      "iran-modern"
+    ],
     "partOf": [
       "iran-iraq-war"
     ],
@@ -207101,6 +208747,10 @@
     "countries": [
       "Iran",
       "Iraq"
+    ],
+    "polityIds": [
+      "iran-modern",
+      "iraq-modern"
     ],
     "partOf": [
       "iran-iraq-war"
@@ -209984,6 +211634,8 @@
       "Japan"
     ],
     "polityIds": [
+      "australia-modern",
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -210058,6 +211710,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -210396,7 +212049,8 @@
       "United States"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -210508,6 +212162,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -211064,6 +212719,11 @@
       "United States",
       "North Vietnam"
     ],
+    "polityIds": [
+      "south-vietnam",
+      "united-states-1959",
+      "north-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -211476,7 +213136,8 @@
     ],
     "polityIds": [
       "third-reich-1942",
-      "british-empire-1939"
+      "british-empire-1939",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -211855,6 +213516,10 @@
     "countries": [
       "United States",
       "China"
+    ],
+    "polityIds": [
+      "united-states-1886",
+      "peoples-republic-of-china"
     ],
     "partOf": [
       "korean-war"
@@ -212516,7 +214181,8 @@
     ],
     "polityIds": [
       "ottoman-late",
-      "british-empire-1900"
+      "british-empire-1900",
+      "australia-modern"
     ],
     "partOf": [
       "world-war-1"
@@ -213544,7 +215210,8 @@
       "United States"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -213730,6 +215397,10 @@
     "countries": [
       "North Korea",
       "United States"
+    ],
+    "polityIds": [
+      "north-korea",
+      "united-states-1886"
     ],
     "partOf": [
       "korean-war"
@@ -214021,6 +215692,10 @@
       "China",
       "South Korea"
     ],
+    "polityIds": [
+      "peoples-republic-of-china",
+      "south-korea"
+    ],
     "partOf": [
       "korean-war"
     ],
@@ -214093,6 +215768,9 @@
       "United States",
       "Taliban",
       "Al Qaeda"
+    ],
+    "polityIds": [
+      "united-states-1959"
     ],
     "partOf": [
       "afghanistan-war"
@@ -214652,6 +216330,9 @@
       "Iraq",
       "Kuwait"
     ],
+    "polityIds": [
+      "iraq-modern"
+    ],
     "partOf": [
       "gulf-war"
     ],
@@ -214685,6 +216366,10 @@
     "countries": [
       "United States",
       "Iraq"
+    ],
+    "polityIds": [
+      "united-states-1959",
+      "iraq-modern"
     ],
     "partOf": [
       "gulf-war"
@@ -214759,6 +216444,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -216227,6 +217913,9 @@
       "India",
       "Pakistan"
     ],
+    "polityIds": [
+      "republic-of-india"
+    ],
     "partOf": [
       "second-indo-pakistan-war"
     ],
@@ -216301,6 +217990,7 @@
       "Ethiopia"
     ],
     "polityIds": [
+      "italy-modern",
       "ethiopian-empire"
     ],
     "partOf": [
@@ -216863,6 +218553,9 @@
       "United States",
       "Moros"
     ],
+    "polityIds": [
+      "united-states-1886"
+    ],
     "partOf": [
       "moro-rebellion-1899"
     ],
@@ -217250,6 +218943,11 @@
       "Laos",
       "South Vietnam",
       "United States"
+    ],
+    "polityIds": [
+      "north-vietnam",
+      "south-vietnam",
+      "united-states-1959"
     ],
     "partOf": [
       "vietnam-war"
@@ -217875,6 +219573,10 @@
       "Vietnam",
       "China"
     ],
+    "polityIds": [
+      "vietnam-modern",
+      "peoples-republic-of-china"
+    ],
     "partOf": [
       "sino-vietnamese-war"
     ],
@@ -218159,7 +219861,8 @@
       "France"
     ],
     "polityIds": [
-      "third-reich-1941"
+      "third-reich-1941",
+      "france-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -219003,6 +220706,10 @@
       "United States",
       "Spain"
     ],
+    "polityIds": [
+      "united-states-1886",
+      "spain-modern"
+    ],
     "partOf": [
       "spanish-american-war"
     ],
@@ -219072,7 +220779,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "world-war-2"
@@ -219366,6 +221074,9 @@
     "countries": [
       "Israel",
       "Syria"
+    ],
+    "polityIds": [
+      "syria-modern"
     ],
     "partOf": [
       "yom-kippur-war"
@@ -220424,6 +222135,9 @@
     "countries": [
       "India",
       "Pakistan"
+    ],
+    "polityIds": [
+      "republic-of-india"
     ],
     "partOf": [
       "first-indo-pakistan-war"
@@ -221651,7 +223365,8 @@
     ],
     "polityIds": [
       "third-reich-1942",
-      "british-empire-1939"
+      "british-empire-1939",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -222140,6 +223855,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -222992,6 +224708,9 @@
     "countries": [
       "United Kingdom",
       "Salleh bin Sambas"
+    ],
+    "polityIds": [
+      "united-kingdom-modern"
     ],
     "partOf": [
       "brunei-revolt"
@@ -223901,7 +225620,9 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "british-empire-1939",
+      "france-modern",
       "third-reich-1942"
     ],
     "partOf": [
@@ -224964,6 +226685,10 @@
       "South Vietnam",
       "Viet Cong"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "south-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -225551,6 +227276,9 @@
       "Spain",
       "Cuban Rebels"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [
       "cuban-war-of-independence"
     ],
@@ -225864,6 +227592,7 @@
       "Ottoman Empire"
     ],
     "polityIds": [
+      "australia-modern",
       "ottoman-late"
     ],
     "partOf": [
@@ -225938,6 +227667,10 @@
       "India",
       "Pakistan"
     ],
+    "polityIds": [
+      "republic-of-india",
+      "pakistan-1971"
+    ],
     "partOf": [
       "third-indo-pakistan-war"
     ],
@@ -226010,6 +227743,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -226049,6 +227783,7 @@
     ],
     "polityIds": [
       "british-empire-1939",
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -226118,6 +227853,9 @@
     "countries": [
       "Australia",
       "Viet Cong"
+    ],
+    "polityIds": [
+      "australia-modern"
     ],
     "partOf": [
       "vietnam-war"
@@ -226682,6 +228420,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -227416,6 +229155,9 @@
       "Laos",
       "North Vietnam",
       "Pathet Lao"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [
       "laotian-civil-war"
@@ -229636,6 +231378,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -230080,7 +231823,8 @@
       "United States"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -230306,7 +232050,8 @@
       "Pakistan"
     ],
     "polityIds": [
-      "soviet-union-1960"
+      "soviet-union-1960",
+      "pakistan-1971"
     ],
     "partOf": [
       "soviet-afghanistan-war"
@@ -230418,6 +232163,7 @@
       "Ottoman Empire"
     ],
     "polityIds": [
+      "australia-modern",
       "ottoman-late"
     ],
     "partOf": [
@@ -230740,6 +232486,10 @@
       "Spain",
       "United States"
     ],
+    "polityIds": [
+      "spain-modern",
+      "united-states-1886"
+    ],
     "partOf": [
       "spanish-american-war"
     ],
@@ -231033,6 +232783,9 @@
       "France",
       "Prince Faizal of Hejaz"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [
       "franco-syrian-war"
     ],
@@ -231290,6 +233043,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -231327,6 +233081,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -231651,6 +233406,9 @@
     "countries": [
       "United States",
       "Moros"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "partOf": [
       "moro-rebellion-1899"
@@ -232304,6 +234062,9 @@
       "United States",
       "Philippines"
     ],
+    "polityIds": [
+      "united-states-1886"
+    ],
     "partOf": [
       "philippine-american-war"
     ],
@@ -232515,6 +234276,9 @@
       "Cuban Rebels",
       "Spain"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [
       "cuban-war-of-independence"
     ],
@@ -232623,6 +234387,9 @@
     "countries": [
       "Cuban Rebels",
       "Spain"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [
       "cuban-war-of-independence"
@@ -232876,6 +234643,10 @@
     "countries": [
       "Iraq",
       "Iran"
+    ],
+    "polityIds": [
+      "iraq-modern",
+      "iran-modern"
     ],
     "partOf": [
       "iran-iraq-war"
@@ -234072,6 +235843,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -234107,6 +235879,9 @@
     "countries": [
       "France",
       "Viet Minh"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [
       "indochina-war"
@@ -234591,7 +236366,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1937"
+      "empire-of-japan-1937",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "second-sino-japanese-war"
@@ -234912,6 +236688,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -235461,6 +237238,7 @@
     ],
     "polityIds": [
       "british-empire-1900",
+      "united-states-1886",
       "german-empire"
     ],
     "partOf": [
@@ -235683,6 +237461,7 @@
       "Germany"
     ],
     "polityIds": [
+      "france-modern",
       "third-reich-1942"
     ],
     "partOf": [
@@ -235720,6 +237499,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -236889,7 +238669,9 @@
       "Italy"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "france-modern",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -236927,6 +238709,7 @@
       "Eritrean Rebels"
     ],
     "polityIds": [
+      "ethiopia-modern",
       "soviet-union-1960"
     ],
     "partOf": [
@@ -237328,6 +239111,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -238057,6 +239841,10 @@
       "Taliban",
       "al Qaeda"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "united-kingdom-modern"
+    ],
     "partOf": [
       "afghanistan-war"
     ],
@@ -238090,6 +239878,9 @@
     "countries": [
       "Druze Rebels",
       "France"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [
       "druze-revolt-1925"
@@ -238516,7 +240307,8 @@
       "Italy"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -239251,6 +241043,7 @@
     ],
     "polityIds": [
       "british-empire-1900",
+      "australia-modern",
       "german-empire",
       "ottoman-late"
     ],
@@ -239397,6 +241190,10 @@
       "Iran",
       "Iraq"
     ],
+    "polityIds": [
+      "iran-modern",
+      "iraq-modern"
+    ],
     "partOf": [
       "iran-iraq-war"
     ],
@@ -239431,6 +241228,10 @@
       "Iran",
       "Iraq"
     ],
+    "polityIds": [
+      "iran-modern",
+      "iraq-modern"
+    ],
     "partOf": [
       "iran-iraq-war"
     ],
@@ -239464,6 +241265,10 @@
     "countries": [
       "Iraq",
       "Iran"
+    ],
+    "polityIds": [
+      "iraq-modern",
+      "iran-modern"
     ],
     "partOf": [
       "iran-iraq-war"
@@ -240014,6 +241819,9 @@
     "countries": [
       "Lithuania",
       "France"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [
       "Lithuanian War of Independence"
@@ -240598,6 +242406,7 @@
     ],
     "polityIds": [
       "third-reich-1942",
+      "italy-modern",
       "british-empire-1939"
     ],
     "partOf": [
@@ -240637,6 +242446,7 @@
     ],
     "polityIds": [
       "third-reich-1942",
+      "italy-modern",
       "british-empire-1939"
     ],
     "partOf": [
@@ -240746,7 +242556,8 @@
       "France"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "france-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -241450,7 +243261,9 @@
     ],
     "polityIds": [
       "british-empire-1939",
-      "third-reich-1942"
+      "united-states-1886",
+      "third-reich-1942",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -241817,6 +243630,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -241925,6 +243739,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "german-empire"
     ],
     "partOf": [
@@ -242036,6 +243851,9 @@
     "countries": [
       "Mexican Rebels",
       "Mexican Government"
+    ],
+    "polityIds": [
+      "mexico-modern"
     ],
     "partOf": [
       "mexican-revolution"
@@ -242985,6 +244803,7 @@
       "Japan"
     ],
     "polityIds": [
+      "australia-modern",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -243263,6 +245082,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -243902,6 +245722,9 @@
       "Oman",
       "Omani Rebels"
     ],
+    "polityIds": [
+      "united-kingdom-modern"
+    ],
     "partOf": [
       "dhofar-rebellion"
     ],
@@ -244009,6 +245832,9 @@
     "countries": [
       "Syria",
       "Israel"
+    ],
+    "polityIds": [
+      "syria-modern"
     ],
     "partOf": [
       "arab-israeli-war-1948"
@@ -244596,6 +246422,7 @@
     ],
     "polityIds": [
       "british-empire-1939",
+      "republic-of-china-1912",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -245409,6 +247236,10 @@
       "United Kingdom",
       "Indonesia"
     ],
+    "polityIds": [
+      "united-kingdom-modern",
+      "indonesia-modern"
+    ],
     "partOf": [
       "indonesian-konfrontasi-1963"
     ],
@@ -245859,6 +247690,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -246325,6 +248157,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -246668,7 +248501,8 @@
       "United States"
     ],
     "polityIds": [
-      "third-reich-1942"
+      "third-reich-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -247596,7 +249430,8 @@
       "United States"
     ],
     "polityIds": [
-      "third-reich-1942"
+      "third-reich-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -247925,6 +249760,9 @@
     "countries": [
       "France",
       "Malagasy Rebels"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [
       "madagascar-1947-uprising"
@@ -248323,6 +250161,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -249264,6 +251103,9 @@
       "Israel",
       "Syria"
     ],
+    "polityIds": [
+      "syria-modern"
+    ],
     "partOf": [
       "yom-kippur-war"
     ],
@@ -249334,6 +251176,9 @@
     "countries": [
       "United Kingdom",
       "Mau Mau Rebels"
+    ],
+    "polityIds": [
+      "united-kingdom-modern"
     ],
     "partOf": [
       "mau-mau-uprising"
@@ -249625,6 +251470,9 @@
     "countries": [
       "United States",
       "Moro Rebels"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "partOf": [
       "moro-rebellion-1899"
@@ -250022,7 +251870,8 @@
       "Australia"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "australia-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -250460,7 +252309,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1910"
+      "empire-of-japan-1910",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "japanese-invasion-of-manchuria"
@@ -250903,6 +252753,9 @@
       "Laos",
       "France"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [
       "indochina-war"
     ],
@@ -251289,6 +253142,9 @@
       "France",
       "Bedouin Rebels"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [
       "druze-revolt-1925"
     ],
@@ -251360,6 +253216,10 @@
     "countries": [
       "Iraq",
       "Iran"
+    ],
+    "polityIds": [
+      "iraq-modern",
+      "iran-modern"
     ],
     "partOf": [
       "iran-iraq-war"
@@ -251660,6 +253520,8 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -252421,6 +254283,9 @@
       "Mexico",
       "Pancho Villa Rebels"
     ],
+    "polityIds": [
+      "mexico-modern"
+    ],
     "partOf": [
       "mexican-revolution"
     ],
@@ -252888,6 +254753,9 @@
       "Spain",
       "Philippine Rebels"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [
       "philippine-revolution-1896"
     ],
@@ -252958,6 +254826,10 @@
     "countries": [
       "United States",
       "Iraq"
+    ],
+    "polityIds": [
+      "united-states-1959",
+      "iraq-modern"
     ],
     "partOf": [
       "iraq-war"
@@ -253065,6 +254937,11 @@
       "South Korea",
       "North Korea"
     ],
+    "polityIds": [
+      "united-states-1886",
+      "south-korea",
+      "north-korea"
+    ],
     "partOf": [
       "korean-war"
     ],
@@ -253099,6 +254976,11 @@
       "United States",
       "South Korea",
       "North Korea"
+    ],
+    "polityIds": [
+      "united-states-1886",
+      "south-korea",
+      "north-korea"
     ],
     "partOf": [
       "korean-war"
@@ -253278,6 +255160,11 @@
       "South Vietnam",
       "Viet Cong"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "australia-modern",
+      "south-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -253311,6 +255198,10 @@
     "countries": [
       "China",
       "India"
+    ],
+    "polityIds": [
+      "peoples-republic-of-china",
+      "republic-of-india"
     ],
     "partOf": [
       "sino-indian-war-1962"
@@ -253378,7 +255269,8 @@
       "United States"
     ],
     "polityIds": [
-      "soviet-union-1960"
+      "soviet-union-1960",
+      "united-states-1886"
     ],
     "partOf": [
       "korean-war"
@@ -253746,6 +255638,9 @@
       "China",
       "Kuomintang"
     ],
+    "polityIds": [
+      "republic-of-china-1912"
+    ],
     "partOf": [
       "xinhai-revolution"
     ],
@@ -253781,7 +255676,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1937"
+      "empire-of-japan-1937",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "second-sino-japanese-war"
@@ -253893,6 +255789,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -254323,7 +256220,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1937"
+      "empire-of-japan-1937",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "second-sino-japanese-war"
@@ -254360,6 +256258,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1937"
     ],
     "partOf": [
@@ -254799,6 +256698,7 @@
     ],
     "polityIds": [
       "british-empire-1939",
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -255249,6 +257149,7 @@
     ],
     "polityIds": [
       "british-empire-1939",
+      "france-modern",
       "third-reich-1941"
     ],
     "partOf": [
@@ -255360,6 +257261,10 @@
     "countries": [
       "United States",
       "Iraq"
+    ],
+    "polityIds": [
+      "united-states-1959",
+      "iraq-modern"
     ],
     "partOf": [
       "iraq-war"
@@ -255547,6 +257452,9 @@
       "Pakistan",
       "Kashmiri Tribesmen"
     ],
+    "polityIds": [
+      "republic-of-india"
+    ],
     "partOf": [
       "first-indo-pakistan-war"
     ],
@@ -255581,6 +257489,9 @@
       "Spanish Nationalists",
       "Italy",
       "Spanish Republicans"
+    ],
+    "polityIds": [
+      "italy-modern"
     ],
     "partOf": [
       "spanish-civil-war"
@@ -256563,7 +258474,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1910"
+      "empire-of-japan-1910",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "japanese-invasion-of-manchuria"
@@ -257685,6 +259597,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -258356,6 +260269,9 @@
       "France",
       "Viet Minh"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [
       "indochina-war"
     ],
@@ -258389,6 +260305,9 @@
     "countries": [
       "Viet Minh",
       "France"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [
       "indochina-war"
@@ -259577,6 +261496,10 @@
       "United States",
       "Spain"
     ],
+    "polityIds": [
+      "united-states-1886",
+      "spain-modern"
+    ],
     "partOf": [
       "spanish-american-war"
     ],
@@ -260326,6 +262249,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -260576,6 +262500,10 @@
     "countries": [
       "United States",
       "China"
+    ],
+    "polityIds": [
+      "united-states-1886",
+      "peoples-republic-of-china"
     ],
     "partOf": [
       "korean-war"
@@ -260919,7 +262847,9 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "british-empire-1939",
+      "france-modern",
       "third-reich-1942"
     ],
     "partOf": [
@@ -261281,7 +263211,8 @@
     ],
     "polityIds": [
       "third-reich-1941",
-      "british-empire-1939"
+      "british-empire-1939",
+      "france-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -262158,6 +264089,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "german-empire"
     ],
     "partOf": [
@@ -263240,7 +265172,8 @@
       "Russian Whites"
     ],
     "polityIds": [
-      "soviet-union-1938"
+      "soviet-union-1938",
+      "france-modern"
     ],
     "partOf": [
       "russian-civil-war"
@@ -264831,6 +266764,9 @@
       "Nigeria",
       "Biafran Rebels"
     ],
+    "polityIds": [
+      "nigeria-modern"
+    ],
     "partOf": [
       "nigerian-civil-war"
     ],
@@ -264978,6 +266914,11 @@
       "al Qaeda",
       "Taliban"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "united-kingdom-modern",
+      "australia-modern"
+    ],
     "partOf": [
       "afghanistan-war"
     ],
@@ -265012,6 +266953,9 @@
       "United States",
       "al Qaeda",
       "Taliban"
+    ],
+    "polityIds": [
+      "united-states-1959"
     ],
     "partOf": [
       "afghanistan-war"
@@ -265309,6 +267253,7 @@
       "Vichy France"
     ],
     "polityIds": [
+      "united-states-1886",
       "british-empire-1939"
     ],
     "partOf": [
@@ -266154,6 +268099,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -266555,6 +268501,10 @@
     "countries": [
       "North Korea",
       "United States"
+    ],
+    "polityIds": [
+      "north-korea",
+      "united-states-1886"
     ],
     "partOf": [
       "korean-war"
@@ -267720,6 +269670,9 @@
       "Nigeria",
       "Biafran Rebels"
     ],
+    "polityIds": [
+      "nigeria-modern"
+    ],
     "partOf": [
       "nigerian-civil-war"
     ],
@@ -268376,6 +270329,9 @@
       "United States",
       "Philippines"
     ],
+    "polityIds": [
+      "united-states-1886"
+    ],
     "partOf": [
       "philippine-american-war"
     ],
@@ -268411,6 +270367,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -268448,6 +270405,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -268488,6 +270446,7 @@
     ],
     "polityIds": [
       "empire-of-japan-1942",
+      "united-states-1886",
       "british-empire-1939"
     ],
     "partOf": [
@@ -268734,6 +270693,10 @@
     "countries": [
       "United States",
       "Italy"
+    ],
+    "polityIds": [
+      "united-states-1886",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -269671,7 +271634,8 @@
       "United States"
     ],
     "polityIds": [
-      "empire-of-japan-1937"
+      "empire-of-japan-1937",
+      "united-states-1886"
     ],
     "partOf": [
       "second-sino-japanese-war"
@@ -269993,6 +271957,9 @@
     "countries": [
       "United States",
       "Moro Rebels"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "partOf": [
       "moro-rebellion-1899"
@@ -270401,6 +272368,10 @@
       "Kurdish Rebels",
       "Iraq"
     ],
+    "polityIds": [
+      "iran-modern",
+      "iraq-modern"
+    ],
     "partOf": [
       "iran-iraq-war"
     ],
@@ -270660,6 +272631,8 @@
       "Japan"
     ],
     "polityIds": [
+      "australia-modern",
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -271348,6 +273321,9 @@
     "countries": [
       "Cuban Rebels",
       "Spain"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [
       "cuban-war-of-independence"
@@ -272427,6 +274403,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -273324,6 +275301,9 @@
     "countries": [
       "Cuban Rebels",
       "Spain"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [
       "cuban-war-of-independence"
@@ -275032,6 +277012,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -275253,6 +277234,9 @@
       "India",
       "Pakistan"
     ],
+    "polityIds": [
+      "republic-of-india"
+    ],
     "partOf": [
       "second-indo-pakistan-war"
     ],
@@ -275363,6 +277347,9 @@
       "Khmer Rouge",
       "Cambodian Royalists"
     ],
+    "polityIds": [
+      "north-vietnam"
+    ],
     "partOf": [
       "cambodian-civil-war"
     ],
@@ -275397,6 +277384,9 @@
       "Vietnam",
       "Cambodian Rebels",
       "Khmer Rouge"
+    ],
+    "polityIds": [
+      "vietnam-modern"
     ],
     "partOf": [
       "vietnamese-cambodian-war-1978"
@@ -275509,6 +277499,10 @@
       "North Vietnam",
       "South Vietnam"
     ],
+    "polityIds": [
+      "north-vietnam",
+      "south-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -275543,6 +277537,10 @@
       "United States",
       "South Vietnam",
       "Viet Cong"
+    ],
+    "polityIds": [
+      "united-states-1959",
+      "south-vietnam"
     ],
     "partOf": [
       "vietnam-war"
@@ -277106,6 +279104,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -277326,6 +279325,10 @@
       "United States",
       "Viet Cong"
     ],
+    "polityIds": [
+      "australia-modern",
+      "united-states-1959"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -277397,6 +279400,10 @@
     "countries": [
       "United Kingdom",
       "Indonesia"
+    ],
+    "polityIds": [
+      "united-kingdom-modern",
+      "indonesia-modern"
     ],
     "partOf": [
       "indonesian-konfrontasi-1963"
@@ -277586,6 +279593,9 @@
       "Viet Cong",
       "United States"
     ],
+    "polityIds": [
+      "united-states-1959"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -277621,6 +279631,11 @@
       "United States",
       "North Vietnam",
       "Viet Cong"
+    ],
+    "polityIds": [
+      "south-vietnam",
+      "united-states-1959",
+      "north-vietnam"
     ],
     "partOf": [
       "vietnam-war"
@@ -277773,7 +279788,8 @@
       "United States"
     ],
     "polityIds": [
-      "third-reich-1942"
+      "third-reich-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -278368,6 +280384,9 @@
     "countries": [
       "United States",
       "Philippines"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "partOf": [
       "philippine-american-war"
@@ -279247,6 +281266,9 @@
       "India",
       "Pro-Pakistan Tribesmen"
     ],
+    "polityIds": [
+      "republic-of-india"
+    ],
     "partOf": [
       "first-indo-pakistan-war"
     ],
@@ -279531,6 +281553,9 @@
     "countries": [
       "Nigeria",
       "Biafran Rebels"
+    ],
+    "polityIds": [
+      "nigeria-modern"
     ],
     "partOf": [
       "nigerian-civil-war"
@@ -280578,6 +282603,7 @@
     ],
     "polityIds": [
       "british-empire-1947",
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -280829,6 +282855,7 @@
     ],
     "polityIds": [
       "british-empire-1900",
+      "australia-modern",
       "german-empire"
     ],
     "partOf": [
@@ -281935,7 +283962,8 @@
     ],
     "polityIds": [
       "empire-of-japan-1942",
-      "british-empire-1939"
+      "british-empire-1939",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "world-war-2"
@@ -283370,6 +285398,9 @@
       "Spain",
       "Cuban Rebels"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [
       "cuban-war-of-independence"
     ],
@@ -283440,6 +285471,9 @@
     "countries": [
       "Philippine Rebels",
       "Spain"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [
       "philippine-revolution-1896"
@@ -283586,6 +285620,11 @@
       "United States",
       "South Korea",
       "North Korea"
+    ],
+    "polityIds": [
+      "united-states-1886",
+      "south-korea",
+      "north-korea"
     ],
     "partOf": [
       "korean-war"
@@ -283920,6 +285959,11 @@
       "South Korea",
       "North Korea"
     ],
+    "polityIds": [
+      "united-states-1886",
+      "south-korea",
+      "north-korea"
+    ],
     "partOf": [
       "korean-war"
     ],
@@ -284034,6 +286078,10 @@
       "Northern Alliance",
       "Taliban",
       "al Qaeda"
+    ],
+    "polityIds": [
+      "united-states-1959",
+      "united-kingdom-modern"
     ],
     "partOf": [
       "afghanistan-war"
@@ -284326,6 +286374,10 @@
       "North Vietnam",
       "South Vietnam"
     ],
+    "polityIds": [
+      "north-vietnam",
+      "south-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -284360,6 +286412,11 @@
       "South Vietnam",
       "United States",
       "North Vietnam"
+    ],
+    "polityIds": [
+      "south-vietnam",
+      "united-states-1959",
+      "north-vietnam"
     ],
     "partOf": [
       "vietnam-war"
@@ -285130,6 +287187,9 @@
       "Philippines",
       "United States"
     ],
+    "polityIds": [
+      "united-states-1886"
+    ],
     "partOf": [
       "philippine-american-war"
     ],
@@ -285569,6 +287629,9 @@
       "Israel",
       "Egypt"
     ],
+    "polityIds": [
+      "egypt-modern"
+    ],
     "partOf": [
       "suez-crisis"
     ],
@@ -285603,6 +287666,9 @@
       "Israel",
       "Egypt"
     ],
+    "polityIds": [
+      "egypt-modern"
+    ],
     "partOf": [
       "six-day-war"
     ],
@@ -285636,6 +287702,9 @@
     "countries": [
       "Syria",
       "Israel"
+    ],
+    "polityIds": [
+      "syria-modern"
     ],
     "partOf": [
       "yom-kippur-war"
@@ -286643,7 +288712,8 @@
       "United States"
     ],
     "polityIds": [
-      "third-reich-1942"
+      "third-reich-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -286899,6 +288969,9 @@
     "countries": [
       "France",
       "Druze Rebels"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [
       "druze-revolt-1925"
@@ -288242,6 +290315,9 @@
       "France",
       "Viet Minh"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [
       "indochina-war"
     ],
@@ -288530,6 +290606,7 @@
     ],
     "polityIds": [
       "british-empire-1947",
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -288566,6 +290643,9 @@
       "Mexican Rebels",
       "Mexico"
     ],
+    "polityIds": [
+      "mexico-modern"
+    ],
     "partOf": [
       "mexican-revolution"
     ],
@@ -288599,6 +290679,9 @@
     "countries": [
       "Mexico",
       "Mexican Rebels"
+    ],
+    "polityIds": [
+      "mexico-modern"
     ],
     "partOf": [
       "mexican-revolution"
@@ -288635,6 +290718,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -288706,7 +290790,8 @@
       "United States"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -289327,6 +291412,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "british-empire-1947",
       "third-reich-1942"
     ],
@@ -290189,7 +292275,8 @@
       "German volunteers"
     ],
     "polityIds": [
-      "british-empire-1921"
+      "british-empire-1921",
+      "france-modern"
     ],
     "partOf": [
       "latvian-war-of-independence"
@@ -292009,6 +294096,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -292086,6 +294174,7 @@
       "Ottoman Empire"
     ],
     "polityIds": [
+      "australia-modern",
       "german-empire",
       "ottoman-late"
     ],
@@ -294064,6 +296153,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -294434,6 +296524,9 @@
       "Muscat",
       "United Kingdom",
       "Oman"
+    ],
+    "polityIds": [
+      "united-kingdom-modern"
     ],
     "partOf": [
       "jebel-akhdar-war"
@@ -295912,6 +298005,11 @@
       "North Vietnam",
       "Viet Cong"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "south-vietnam",
+      "north-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -295945,6 +298043,10 @@
     "countries": [
       "North Vietnam",
       "South Vietnam"
+    ],
+    "polityIds": [
+      "north-vietnam",
+      "south-vietnam"
     ],
     "partOf": [
       "vietnam-war"
@@ -297308,6 +299410,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -297564,6 +299667,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -297745,6 +299849,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "german-empire"
     ],
     "partOf": [
@@ -298195,7 +300300,8 @@
       "United States"
     ],
     "polityIds": [
-      "third-reich-1942"
+      "third-reich-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -298383,6 +300489,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -298532,7 +300639,8 @@
       "South Africa"
     ],
     "polityIds": [
-      "german-empire"
+      "german-empire",
+      "south-africa"
     ],
     "partOf": [
       "world-war-1"
@@ -298716,6 +300824,8 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
+      "australia-modern",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -298751,6 +300861,10 @@
     "countries": [
       "Iraq",
       "Iran"
+    ],
+    "polityIds": [
+      "iraq-modern",
+      "iran-modern"
     ],
     "partOf": [
       "iran-iraq-war"
@@ -298930,6 +301044,9 @@
       "Laotian Communists",
       "Laotian Anti-Communists"
     ],
+    "polityIds": [
+      "north-vietnam"
+    ],
     "partOf": [
       "laotian-civil-war"
     ],
@@ -299041,6 +301158,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "british-empire-1939",
       "third-reich-1942"
     ],
@@ -299852,6 +301970,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -300118,6 +302237,8 @@
     ],
     "polityIds": [
       "british-empire-1900",
+      "united-states-1886",
+      "australia-modern",
       "german-empire"
     ],
     "partOf": [
@@ -300616,6 +302737,9 @@
       "United Kingdom",
       "Argentina"
     ],
+    "polityIds": [
+      "united-kingdom-modern"
+    ],
     "partOf": [
       "falklands-war"
     ],
@@ -300760,7 +302884,8 @@
       "South Africa"
     ],
     "polityIds": [
-      "german-empire"
+      "german-empire",
+      "south-africa"
     ],
     "partOf": [
       "world-war-1"
@@ -301628,6 +303753,9 @@
       "Spain",
       "Philippine Rebels"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [
       "philippine-revolution-1896"
     ],
@@ -301661,6 +303789,9 @@
     "countries": [
       "United States",
       "Philippines"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "partOf": [
       "philippine-american-war"
@@ -301835,6 +303966,9 @@
       "United States",
       "Filippino Rebels"
     ],
+    "polityIds": [
+      "united-states-1886"
+    ],
     "partOf": [
       "philippine-american-war"
     ],
@@ -301938,6 +304072,10 @@
       "United States",
       "Spain"
     ],
+    "polityIds": [
+      "united-states-1886",
+      "spain-modern"
+    ],
     "partOf": [
       "spanish-american-war"
     ],
@@ -301971,6 +304109,10 @@
     "countries": [
       "United States",
       "Spain"
+    ],
+    "polityIds": [
+      "united-states-1886",
+      "spain-modern"
     ],
     "partOf": [
       "spanish-american-war"
@@ -302154,6 +304296,10 @@
     "countries": [
       "United States",
       "Spain"
+    ],
+    "polityIds": [
+      "united-states-1886",
+      "spain-modern"
     ],
     "partOf": [
       "spanish-american-war"
@@ -302582,6 +304728,9 @@
       "Spain",
       "Katipunero Rebels"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [
       "philippine-revolution-1896"
     ],
@@ -302615,6 +304764,9 @@
     "countries": [
       "Philippines",
       "United States"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "partOf": [
       "philippine-american-war"
@@ -303317,6 +305469,9 @@
       "United States",
       "Philipino Rebels"
     ],
+    "polityIds": [
+      "united-states-1886"
+    ],
     "partOf": [
       "philippine-american-war"
     ],
@@ -303466,7 +305621,8 @@
       "United States"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -304423,6 +306579,10 @@
       "United States",
       "Spain"
     ],
+    "polityIds": [
+      "united-states-1886",
+      "spain-modern"
+    ],
     "partOf": [
       "spanish-american-war"
     ],
@@ -304494,6 +306654,10 @@
     "countries": [
       "United States",
       "Spain"
+    ],
+    "polityIds": [
+      "united-states-1886",
+      "spain-modern"
     ],
     "partOf": [
       "spanish-american-war"
@@ -304714,6 +306878,9 @@
       "Dominican Conservatives",
       "Dominican Leftists"
     ],
+    "polityIds": [
+      "united-states-1959"
+    ],
     "partOf": [
       "dominican-civil-war"
     ],
@@ -304853,6 +307020,9 @@
     "countries": [
       "Cuban Rebels",
       "Spain"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [
       "cuban-war-of-independence"
@@ -305439,6 +307609,9 @@
     "countries": [
       "Cuban Rebels",
       "Spain"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [
       "cuban-war-of-independence"
@@ -306918,7 +309091,9 @@
       "United States"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "australia-modern",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -307514,7 +309689,8 @@
       "United States"
     ],
     "polityIds": [
-      "third-reich-1942"
+      "third-reich-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -307808,7 +309984,8 @@
       "United States"
     ],
     "polityIds": [
-      "third-reich-1942"
+      "third-reich-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -308464,6 +310641,10 @@
     "countries": [
       "China",
       "India"
+    ],
+    "polityIds": [
+      "peoples-republic-of-china",
+      "republic-of-india"
     ],
     "partOf": [
       "sino-indian-war-1962"
@@ -309236,6 +311417,9 @@
       "United Kingdom",
       "Brunei Rebels"
     ],
+    "polityIds": [
+      "united-kingdom-modern"
+    ],
     "partOf": [
       "brunei-revolt"
     ],
@@ -309894,6 +312078,7 @@
       "Japan"
     ],
     "polityIds": [
+      "australia-modern",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -310111,6 +312296,10 @@
       "India",
       "Pakistan"
     ],
+    "polityIds": [
+      "republic-of-india",
+      "pakistan-1971"
+    ],
     "partOf": [
       "third-indo-pakistan-war"
     ],
@@ -310182,6 +312371,9 @@
       "India",
       "Pakistan",
       "Kashmiri Muslims"
+    ],
+    "polityIds": [
+      "republic-of-india"
     ],
     "partOf": [
       "first-indo-pakistan-war"
@@ -310401,6 +312593,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1937"
     ],
     "partOf": [
@@ -310552,7 +312745,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1937"
+      "empire-of-japan-1937",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "january-28-incident"
@@ -312395,6 +314589,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -312436,7 +314631,9 @@
     ],
     "polityIds": [
       "british-empire-1939",
-      "third-reich-1942"
+      "united-states-1886",
+      "third-reich-1942",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -312510,7 +314707,8 @@
       "Italy"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -312733,7 +314931,8 @@
     ],
     "polityIds": [
       "british-empire-1939",
-      "third-reich-1941"
+      "third-reich-1941",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -312923,6 +315122,7 @@
     ],
     "polityIds": [
       "british-empire-1939",
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -313321,6 +315521,9 @@
     "countries": [
       "Spain",
       "Philippine Rebels"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [
       "philippine-revolution-1896"
@@ -314167,6 +316370,10 @@
       "North Korea",
       "United States"
     ],
+    "polityIds": [
+      "north-korea",
+      "united-states-1886"
+    ],
     "partOf": [
       "korean-war"
     ],
@@ -314596,6 +316803,7 @@
       "United Kingdom"
     ],
     "polityIds": [
+      "italy-modern",
       "third-reich-1942",
       "british-empire-1939"
     ],
@@ -315077,6 +317285,9 @@
       "Pakistan",
       "Kashmiri Insurgents",
       "India"
+    ],
+    "polityIds": [
+      "republic-of-india"
     ],
     "partOf": [
       "first-indo-pakistan-war"
@@ -316957,6 +319168,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -317721,6 +319933,11 @@
       "South Vietnam",
       "North Vietnam"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "south-vietnam",
+      "north-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -317756,6 +319973,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -317828,6 +320046,10 @@
     "countries": [
       "North Vietnam",
       "United States"
+    ],
+    "polityIds": [
+      "north-vietnam",
+      "united-states-1959"
     ],
     "partOf": [
       "vietnam-war"
@@ -318151,6 +320373,9 @@
       "France",
       "FLN"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [
       "algerian-war-of-independence"
     ],
@@ -318372,7 +320597,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1937"
+      "empire-of-japan-1937",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "second-sino-japanese-war"
@@ -320998,6 +323224,9 @@
       "Israel",
       "Egypt"
     ],
+    "polityIds": [
+      "egypt-modern"
+    ],
     "partOf": [
       "suez-crisis"
     ],
@@ -321494,6 +323723,9 @@
       "Philippines",
       "United States"
     ],
+    "polityIds": [
+      "united-states-1886"
+    ],
     "partOf": [
       "philippine-american-war"
     ],
@@ -321672,6 +323904,9 @@
       "Egypt",
       "Israel"
     ],
+    "polityIds": [
+      "egypt-modern"
+    ],
     "partOf": [
       "yom-kippur-war"
     ],
@@ -321736,6 +323971,9 @@
     "countries": [
       "Israel",
       "Egypt"
+    ],
+    "polityIds": [
+      "egypt-modern"
     ],
     "partOf": [
       "yom-kippur-war"
@@ -321885,6 +324123,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1937"
     ],
     "partOf": [
@@ -321957,6 +324196,10 @@
     "countries": [
       "Iran",
       "Iraq"
+    ],
+    "polityIds": [
+      "iran-modern",
+      "iraq-modern"
     ],
     "partOf": [
       "iran-iraq-war"
@@ -322144,7 +324387,9 @@
     ],
     "polityIds": [
       "empire-of-japan-1942",
-      "british-empire-1939"
+      "british-empire-1939",
+      "australia-modern",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -322363,6 +324608,11 @@
       "South Vietnam",
       "North Vietnam",
       "Viet Cong"
+    ],
+    "polityIds": [
+      "united-states-1959",
+      "south-vietnam",
+      "north-vietnam"
     ],
     "partOf": [
       "vietnam-war"
@@ -322657,6 +324907,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -322767,6 +325018,10 @@
       "Iran",
       "Iraq"
     ],
+    "polityIds": [
+      "iran-modern",
+      "iraq-modern"
+    ],
     "partOf": [
       "iran-iraq-war"
     ],
@@ -322800,6 +325055,10 @@
     "countries": [
       "Iraq",
       "Iran"
+    ],
+    "polityIds": [
+      "iraq-modern",
+      "iran-modern"
     ],
     "partOf": [
       "iran-iraq-war"
@@ -322910,6 +325169,9 @@
       "France",
       "Syrian Druze Rebels"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [
       "druze-revolt-1925"
     ],
@@ -322943,6 +325205,9 @@
     "countries": [
       "France",
       "Syrian Druze Rebels"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [
       "druze-revolt-1925"
@@ -324662,6 +326927,10 @@
       "North Korea",
       "United States"
     ],
+    "polityIds": [
+      "north-korea",
+      "united-states-1886"
+    ],
     "partOf": [
       "korean-war"
     ],
@@ -324985,6 +327254,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1937"
     ],
     "partOf": [
@@ -326702,6 +328972,8 @@
       "Japan"
     ],
     "polityIds": [
+      "australia-modern",
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -326739,7 +329011,8 @@
       "Italy"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -326884,6 +329157,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -327723,6 +329997,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -328923,6 +331198,7 @@
       "Ethiopia"
     ],
     "polityIds": [
+      "italy-modern",
       "ethiopian-empire"
     ],
     "partOf": [
@@ -328960,6 +331236,7 @@
       "Ethiopia"
     ],
     "polityIds": [
+      "italy-modern",
       "ethiopian-empire"
     ],
     "partOf": [
@@ -329214,6 +331491,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -329364,6 +331642,8 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -329401,7 +331681,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1937"
+      "empire-of-japan-1937",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "second-sino-japanese-war"
@@ -329802,6 +332083,11 @@
       "Viet Cong",
       "North Vietnam"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "south-vietnam",
+      "north-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -330091,6 +332377,9 @@
     "countries": [
       "France",
       "Lao Rebels"
+    ],
+    "polityIds": [
+      "france-modern"
     ],
     "partOf": [
       "indochina-war"
@@ -331497,6 +333786,7 @@
     ],
     "polityIds": [
       "british-empire-1900",
+      "united-states-1886",
       "russian-empire"
     ],
     "partOf": [
@@ -331784,7 +334074,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1937"
+      "empire-of-japan-1937",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "second-sino-japanese-war"
@@ -331961,6 +334252,10 @@
     "countries": [
       "United States",
       "Iraq"
+    ],
+    "polityIds": [
+      "united-states-1959",
+      "iraq-modern"
     ],
     "partOf": [
       "iraq-war"
@@ -332278,6 +334573,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -332382,6 +334678,9 @@
     "countries": [
       "United States",
       "Philippines"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "partOf": [
       "philippine-american-war"
@@ -332748,6 +335047,9 @@
       "Riffian Rebels",
       "Spain"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [
       "rif-war-1920"
     ],
@@ -332781,6 +335083,9 @@
     "countries": [
       "Spain",
       "Riffian Rebels"
+    ],
+    "polityIds": [
+      "spain-modern"
     ],
     "partOf": [
       "rif-war-1920"
@@ -333405,6 +335710,10 @@
       "India",
       "Pakistan"
     ],
+    "polityIds": [
+      "republic-of-india",
+      "pakistan-1971"
+    ],
     "partOf": [
       "kargil-war"
     ],
@@ -333919,6 +336228,10 @@
       "Taliban",
       "al Qaeda"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "united-kingdom-modern"
+    ],
     "partOf": [
       "afghanistan-war"
     ],
@@ -334031,7 +336344,8 @@
       "Vichy France"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -334987,6 +337301,7 @@
       "Germany"
     ],
     "polityIds": [
+      "france-modern",
       "third-reich-1942"
     ],
     "partOf": [
@@ -335240,6 +337555,10 @@
       "United States",
       "North Vietnam"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "north-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -335275,7 +337594,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "world-war-2"
@@ -335938,6 +338258,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -336487,6 +338808,12 @@
       "North Korea",
       "United States",
       "South Korea"
+    ],
+    "polityIds": [
+      "peoples-republic-of-china",
+      "north-korea",
+      "united-states-1886",
+      "south-korea"
     ],
     "partOf": [
       "korean-war"
@@ -337711,6 +340038,7 @@
       "Germany"
     ],
     "polityIds": [
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -338029,6 +340357,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -338176,6 +340505,10 @@
       "China",
       "India"
     ],
+    "polityIds": [
+      "peoples-republic-of-china",
+      "republic-of-india"
+    ],
     "partOf": [
       "sino-indian-war-1962"
     ],
@@ -338249,7 +340582,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1910"
+      "empire-of-japan-1910",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "japanese-invasion-of-manchuria"
@@ -338284,6 +340618,9 @@
     "countries": [
       "Eritrea",
       "Ethiopia"
+    ],
+    "polityIds": [
+      "ethiopia-modern"
     ],
     "partOf": [
       "eritrea-ethiopia-border-war"
@@ -338543,6 +340880,7 @@
       "United Kingdom"
     ],
     "polityIds": [
+      "italy-modern",
       "british-empire-1939"
     ],
     "partOf": [
@@ -338654,6 +340992,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -338691,6 +341030,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -339681,6 +342021,12 @@
       "South Vietnam",
       "North Vietnam",
       "Viet Cong"
+    ],
+    "polityIds": [
+      "united-states-1959",
+      "south-korea",
+      "south-vietnam",
+      "north-vietnam"
     ],
     "partOf": [
       "vietnam-war"
@@ -341213,6 +343559,11 @@
       "United States",
       "Iraq"
     ],
+    "polityIds": [
+      "united-kingdom-modern",
+      "united-states-1959",
+      "iraq-modern"
+    ],
     "partOf": [
       "iraq-war"
     ],
@@ -341318,6 +343669,9 @@
       "Nigeria",
       "Biafran Rebels"
     ],
+    "polityIds": [
+      "nigeria-modern"
+    ],
     "partOf": [
       "nigerian-civil-war"
     ],
@@ -341420,6 +343774,11 @@
       "North Korea",
       "South Korea",
       "United States"
+    ],
+    "polityIds": [
+      "north-korea",
+      "south-korea",
+      "united-states-1886"
     ],
     "partOf": [
       "korean-war"
@@ -341565,6 +343924,9 @@
       "Pakistan",
       "Kashmiri Muslim Rebels",
       "India"
+    ],
+    "polityIds": [
+      "republic-of-india"
     ],
     "partOf": [
       "first-indo-pakistan-war"
@@ -344527,6 +346889,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -344565,6 +346928,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -344602,7 +346966,8 @@
       "United States"
     ],
     "polityIds": [
-      "empire-of-japan-1942"
+      "empire-of-japan-1942",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -346097,6 +348462,9 @@
       "Cuban Rebels",
       "Spain"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [
       "cuban-war-of-independence"
     ],
@@ -346345,6 +348713,9 @@
       "France",
       "Viet Minh"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [
       "indochina-war"
     ],
@@ -346378,6 +348749,9 @@
     "countries": [
       "United States",
       "Philippines"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "partOf": [
       "philippine-american-war"
@@ -348133,6 +350507,9 @@
       "France",
       "Viet Minh"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [
       "indochina-war"
     ],
@@ -349005,6 +351382,7 @@
     ],
     "polityIds": [
       "british-empire-1939",
+      "united-states-1886",
       "third-reich-1942"
     ],
     "partOf": [
@@ -349381,6 +351759,9 @@
       "Yugoslavia",
       "Croatian Serbs",
       "Croatia"
+    ],
+    "polityIds": [
+      "yugoslavia"
     ],
     "partOf": [
       "croatian-war-independence"
@@ -349783,7 +352164,8 @@
       "Italy"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -349857,6 +352239,11 @@
       "United States",
       "United Kingdom",
       "Iraq"
+    ],
+    "polityIds": [
+      "united-states-1959",
+      "united-kingdom-modern",
+      "iraq-modern"
     ],
     "partOf": [
       "gulf-war"
@@ -350430,6 +352817,7 @@
       "Japan"
     ],
     "polityIds": [
+      "united-states-1886",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -350467,7 +352855,8 @@
       "United States"
     ],
     "polityIds": [
-      "empire-of-japan-1937"
+      "empire-of-japan-1937",
+      "united-states-1886"
     ],
     "partOf": [
       "world-war-2"
@@ -350941,6 +353330,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -352928,6 +355318,8 @@
     ],
     "polityIds": [
       "british-empire-1947",
+      "united-states-1886",
+      "france-modern",
       "third-reich-1942"
     ],
     "partOf": [
@@ -353078,6 +355470,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -353150,6 +355543,9 @@
     "countries": [
       "Netherlands",
       "Indonesia"
+    ],
+    "polityIds": [
+      "indonesia-modern"
     ],
     "partOf": [
       "trikora-operation"
@@ -353325,6 +355721,7 @@
       "Japan"
     ],
     "polityIds": [
+      "australia-modern",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -353506,6 +355903,10 @@
     "countries": [
       "South Korea",
       "China"
+    ],
+    "polityIds": [
+      "south-korea",
+      "peoples-republic-of-china"
     ],
     "partOf": [
       "korean-war"
@@ -355526,7 +357927,8 @@
       "Italy"
     ],
     "polityIds": [
-      "british-empire-1939"
+      "british-empire-1939",
+      "italy-modern"
     ],
     "partOf": [
       "world-war-2"
@@ -355669,6 +358071,10 @@
     "countries": [
       "North Korea",
       "South Korea"
+    ],
+    "polityIds": [
+      "north-korea",
+      "south-korea"
     ],
     "partOf": [
       "korean-war"
@@ -356102,7 +358508,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1937"
+      "empire-of-japan-1937",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "second-sino-japanese-war"
@@ -356717,6 +359124,10 @@
       "South Vietnam",
       "North Vietnam"
     ],
+    "polityIds": [
+      "south-vietnam",
+      "north-vietnam"
+    ],
     "partOf": [
       "vietnam-war"
     ],
@@ -357223,6 +359634,7 @@
     "polityIds": [
       "british-empire-1900",
       "russian-empire",
+      "united-states-1886",
       "qing-dynasty-1790"
     ],
     "partOf": [
@@ -357941,7 +360353,8 @@
     ],
     "polityIds": [
       "empire-of-japan-1942",
-      "british-empire-1939"
+      "british-empire-1939",
+      "republic-of-china-1912"
     ],
     "partOf": [
       "world-war-2"
@@ -358225,6 +360638,12 @@
       "North Korea",
       "China"
     ],
+    "polityIds": [
+      "south-korea",
+      "united-states-1886",
+      "north-korea",
+      "peoples-republic-of-china"
+    ],
     "partOf": [
       "korean-war"
     ],
@@ -358258,6 +360677,10 @@
     "countries": [
       "South Korea",
       "North Korea"
+    ],
+    "polityIds": [
+      "south-korea",
+      "north-korea"
     ],
     "partOf": [
       "korean-war"
@@ -359241,6 +361664,9 @@
       "Israel",
       "Syria"
     ],
+    "polityIds": [
+      "syria-modern"
+    ],
     "partOf": [
       "lebanese-civil-war"
     ],
@@ -359637,6 +362063,9 @@
       "Spain",
       "Philippine Rebels"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [
       "philippine-revolution-1896"
     ],
@@ -359671,6 +362100,9 @@
       "Philippine Rebels",
       "Spain"
     ],
+    "polityIds": [
+      "spain-modern"
+    ],
     "partOf": [
       "philippine-revolution-1896"
     ],
@@ -359704,6 +362136,9 @@
     "countries": [
       "United States",
       "Philippines"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "partOf": [
       "philippine-american-war"
@@ -360261,6 +362696,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -360482,6 +362918,7 @@
       "Japan"
     ],
     "polityIds": [
+      "republic-of-china-1912",
       "empire-of-japan-1942"
     ],
     "partOf": [
@@ -361145,6 +363582,9 @@
     "countries": [
       "India",
       "Pakistan"
+    ],
+    "polityIds": [
+      "republic-of-india"
     ],
     "partOf": [
       "first-indo-pakistan-war"
@@ -361971,6 +364411,10 @@
       "Afghanistan",
       "Taliban"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "france-modern"
+    ],
     "partOf": [],
     "casualties": 10,
     "wikipediaUrl": null,
@@ -362101,6 +364545,10 @@
       "Afghanistan",
       "Taliban"
     ],
+    "polityIds": [
+      "united-states-1959",
+      "france-modern"
+    ],
     "partOf": [],
     "casualties": 35,
     "wikipediaUrl": null,
@@ -362229,6 +364677,9 @@
       "United States",
       "United Mine Workers",
       "Baldwin–Felts Detective Agency"
+    ],
+    "polityIds": [
+      "united-states-1886"
     ],
     "partOf": [],
     "casualties": 95,
@@ -362453,6 +364904,9 @@
       "United States",
       "United Arab Emirates"
     ],
+    "polityIds": [
+      "united-states-1959"
+    ],
     "partOf": [],
     "casualties": 16,
     "wikipediaUrl": null,
@@ -362546,6 +365000,8 @@
       "Empire of Japan"
     ],
     "polityIds": [
+      "united-states-1886",
+      "australia-modern",
       "empire-of-japan-1942"
     ],
     "partOf": [],
@@ -362712,6 +365168,10 @@
       "United States",
       "Afghanistan",
       "Taliban"
+    ],
+    "polityIds": [
+      "france-modern",
+      "united-states-1959"
     ],
     "partOf": [],
     "casualties": 2,
@@ -364509,6 +366969,7 @@
     ],
     "polityIds": [
       "empire-of-japan-1910",
+      "republic-of-china-1912",
       "manchukuo"
     ],
     "partOf": [],
@@ -368780,7 +371241,8 @@
     "polityIds": [
       "german-empire",
       "soviet-union-1938",
-      "british-empire-1900"
+      "british-empire-1900",
+      "france-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -368984,6 +371446,9 @@
       "Omani Leftist Rebels",
       "Muscat",
       "Oman"
+    ],
+    "polityIds": [
+      "united-kingdom-modern"
     ],
     "partOf": [],
     "casualties": null,
@@ -372785,6 +375250,9 @@
       "France",
       "Prince Faizal of Hejaz"
     ],
+    "polityIds": [
+      "france-modern"
+    ],
     "partOf": [],
     "casualties": null,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Franco-Syrian_War",
@@ -372812,6 +375280,9 @@
     "countries": [
       "China",
       "Tibet"
+    ],
+    "polityIds": [
+      "peoples-republic-of-china"
     ],
     "partOf": [],
     "casualties": null,
@@ -372842,7 +375313,8 @@
       "China"
     ],
     "polityIds": [
-      "soviet-union-1938"
+      "soviet-union-1938",
+      "republic-of-china-1912"
     ],
     "partOf": [],
     "casualties": null,
@@ -372905,7 +375377,8 @@
       "China"
     ],
     "polityIds": [
-      "empire-of-japan-1937"
+      "empire-of-japan-1937",
+      "republic-of-china-1912"
     ],
     "partOf": [],
     "casualties": null,

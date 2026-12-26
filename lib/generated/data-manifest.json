@@ -1,8 +1,8 @@
 {
-  "conflictsCore": "/data/conflicts-core.0cd57f7de4.json",
+  "conflictsCore": "/data/conflicts-core.8ee221464a.json",
   "conflictsText": "/data/conflicts-text.519abfb081.json",
-  "empires": "/data/empires.f462b869b0.json",
-  "empiresIndex": "/data/empires-index.e35cd95852.json",
+  "empires": "/data/empires.b62655b4a4.json",
+  "empiresIndex": "/data/empires-index.d5ea649d0d.json",
   "cities": "/data/cities.03738b3dc1.json",
-  "empireWikipedia": "/data/empire-wikipedia.2d497c97b5.json"
+  "empireWikipedia": "/data/empire-wikipedia.92f00a735d.json"
 }

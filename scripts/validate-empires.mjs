@@ -27,7 +27,7 @@ import path from 'node:path';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const POLITY_TYPES = new Set(['state', 'tributary', 'confederation', 'culture', 'nomadic-range', 'chiefdom']);
 const SOURCES = new Set(['historical-basemaps', 'hand-crafted-from-atlases', 'reconstructed-clipped-country',
-  'approximate-cultural-extent', 'cliopatria-seshat', 'manual']);
+  'approximate-cultural-extent', 'cliopatria-seshat', 'cshapes-2.0', 'manual']);
 
 const errors = [];
 const fail = (msg) => errors.push(msg);

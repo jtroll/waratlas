@@ -3542,5 +3542,373 @@
     "url": "https://en.wikipedia.org/wiki/Chincha_culture",
     "fetchedAt": "2026-12-26T07:45:32Z",
     "license": "CC BY-SA 4.0"
+  },
+  "united-states-1886": {
+    "title": "United States",
+    "description": "Country primarily in North America",
+    "extract": "The United States of America (USA), also known as the United States (U.S.) or America, is a country primarily located in North America. It is a federal republic consisting of 50 states and a federal capital district, Washington, D.C. The 48 contiguous states border Canada to the north and Mexico to the south, with the semi-exclave of Alaska in the northwest and the archipelago of Hawaii in the Pacific Ocean. The United States also asserts sovereignty over five major island territories and various uninhabited islands in Oceania and the Caribbean. It has the world's fourth-largest total area and third-largest population, exceeding 342 million.",
+    "url": "https://en.wikipedia.org/wiki/United_States",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "united-states-1959": {
+    "title": "United States",
+    "description": "Country primarily in North America",
+    "extract": "The United States of America (USA), also known as the United States (U.S.) or America, is a country primarily located in North America. It is a federal republic consisting of 50 states and a federal capital district, Washington, D.C. The 48 contiguous states border Canada to the north and Mexico to the south, with the semi-exclave of Alaska in the northwest and the archipelago of Hawaii in the Pacific Ocean. The United States also asserts sovereignty over five major island territories and various uninhabited islands in Oceania and the Caribbean. It has the world's fourth-largest total area and third-largest population, exceeding 342 million.",
+    "url": "https://en.wikipedia.org/wiki/United_States",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "canada-modern": {
+    "title": "Canada",
+    "description": "Country in North America",
+    "extract": "Canada is a country in North America. Its ten provinces and three territories extend from the Atlantic Ocean to the Pacific Ocean and northward into the Arctic Ocean, making it the second-largest country by total area, with the longest coastline of any country. Its border with the United States is the longest international land border. The country is characterized by a wide range of both meteorologic and geological regions. With a population of over 41 million, it has widely varying population densities, with the majority residing in its urban areas and large areas being sparsely populated. Its capital is Ottawa and its three largest metropolitan areas are Toronto, Montreal, and Vancouver.",
+    "url": "https://en.wikipedia.org/wiki/Canada",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "mexico-modern": {
+    "title": "Mexico",
+    "description": "Country in North America",
+    "extract": "Mexico, officially the United Mexican States, is a country in North America. It is the northernmost country in Latin America, bordering the United States of America to the north and Guatemala and Belize to the southeast, while having maritime boundaries with the Pacific Ocean to the west, the Caribbean Sea to the southeast, and the Gulf of Mexico to the east. Mexico covers 1,972,550 km2, and is the thirteenth-largest country in the world by land area. With a population around 131 million as of 2025, Mexico is the tenth-most populous country in the world and is home to the largest number of native Spanish speakers. Mexico City is the capital and largest city in Mexico, which ranks among the most populous metropolitan areas in the world.",
+    "url": "https://en.wikipedia.org/wiki/Mexico",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "brazil-modern": {
+    "title": "Brazil",
+    "description": "Country in South America",
+    "extract": "Brazil, officially the Federative Republic of Brazil, is the largest country in South America, the world's fifth-largest country by area, and the seventh-largest country by population, with over 214 million people. Brazil is a federation composed of 26 states and a Federal District, which hosts the capital, Brasília. Its most populous city is São Paulo, followed by Rio de Janeiro. Brazil has the largest Lusophone population in the world and is the only Portuguese-speaking country in the Americas, where it is the official language.",
+    "url": "https://en.wikipedia.org/wiki/Brazil",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "argentina-modern": {
+    "title": "Argentina",
+    "description": "Country in South America",
+    "extract": "Argentina, officially the Argentine Republic, is a country in the far south of South America. It covers an area of 2,780,085 km2 (1,073,397 mi2), making it the second-largest country in South America, after Brazil, the fourth-largest country in the Americas, and the eighth-largest country in the world. Argentina shares the bulk of the Southern Cone with Chile to the west and is bordered by Bolivia and Paraguay to the north, Brazil to the northeast, Uruguay the South Atlantic Ocean to the east, and the Drake Passage to the south. Argentina is a federal state divided into twenty-three provinces, and one autonomous city, which is the federal capital and largest city of the nation, Buenos Aires. The provinces and the capital have their own constitutions but exist under a federal system. Argentina claims sovereignty over the Falkland Islands, South Georgia and the South Sandwich Islands, the Southern Patagonian Ice Field, and a part of Antarctica.",
+    "url": "https://en.wikipedia.org/wiki/Argentina",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "united-kingdom-modern": {
+    "title": "United Kingdom",
+    "description": "Country in Northwestern Europe",
+    "extract": "The United Kingdom of Great Britain and Northern Ireland, commonly known as the United Kingdom (UK) or Britain, is an island country in Northwestern Europe, off the coast of the continental mainland. It comprises England, Scotland, Wales and Northern Ireland, with a population of over 69 million in 2025. The UK includes the island of Great Britain, the north-eastern part of the island of Ireland, and most of the smaller islands within the British Isles, covering 94,354 square miles (244,376 km2). It shares a land border with the Republic of Ireland and is surrounded by the Atlantic Ocean, the North Sea, the English Channel, the Celtic Sea and the Irish Sea, while maintaining sovereignty over the Crown Dependencies and the British Overseas Territories. The capital and largest city of England and the UK is London; Edinburgh, Cardiff and Belfast are the national capitals of Scotland, Wales and Northern Ireland, respectively.",
+    "url": "https://en.wikipedia.org/wiki/United_Kingdom",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "france-modern": {
+    "title": "France",
+    "description": "Country primarily in Western Europe",
+    "extract": "France, officially the French Republic, is a country primarily located in Western Europe. Its overseas regions and territories include French Guiana in South America, Saint Pierre and Miquelon in the North Atlantic, the French West Indies, and many islands in Oceania and the Indian Ocean. Metropolitan France shares borders with Belgium and Luxembourg to the north; Germany to the northeast; Switzerland to the east; Italy and Monaco to the southeast; Andorra and Spain to the south; and a maritime border with the United Kingdom to the northwest. Its metropolitan area extends from the Rhine to the Atlantic Ocean and from the Mediterranean Sea to the English Channel and the North Sea. Its 18 integral regions—five of which are overseas—span a combined area of 632,702 km2 (244,288 sq mi), with a total population estimated at over 69.1 million in 2026, making it the second-most populous member state of the European Union (EU). Its capital, largest city and main cultural and economic centre is Paris, with a metropolitan population of over 13 million.",
+    "url": "https://en.wikipedia.org/wiki/France",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "west-germany": {
+    "title": "West Germany",
+    "description": "Federal Republic of Germany (1949–1990)",
+    "extract": "West Germany was the common English name for the Federal Republic of Germany (FRG) from its formation on 23 May 1949 until its reunification with East Germany on 3 October 1990. It was sometimes known as the Bonn Republic after its capital city of Bonn, or as the Second German Republic. During the Cold War, the western portion of Germany and the associated territory of West Berlin were parts of the Western Bloc. West Germany was formed as a political entity during the Allied occupation of Germany after World War II, established from twelve states formed in the three Allied zones of occupation held by the United States, the United Kingdom, and France.",
+    "url": "https://en.wikipedia.org/wiki/West_Germany",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "east-germany": {
+    "title": "East Germany",
+    "description": "Country in Central Europe (1949–1990)",
+    "extract": "East Germany, officially the German Democratic Republic (GDR), was a country in Central Europe from its formation on 7 October 1949 until its reunification with West Germany on 3 October 1990. Until 1989, it was generally viewed as a communist state and described itself as a socialist workers' and peasants' state.",
+    "url": "https://en.wikipedia.org/wiki/East_Germany",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "germany-1990": {
+    "title": "Germany",
+    "description": "Country in Europe",
+    "extract": "Germany, officially the Federal Republic of Germany, is a country in Western and Central Europe. It lies between the Baltic Sea and the North Sea to the north with the Alps to the south. It consists of 16 federal states with a combined area of 357,022 km2 (137,847 sq mi) and a total population of over 83 million, making it the most populous member state of the European Union (EU). Germany borders Denmark to the north; Poland and the Czech Republic to the east; Austria and Switzerland to the south; and France, Luxembourg, Belgium, and the Netherlands to the west. The nation's capital and most populous city is Berlin and its main financial centre is Frankfurt; the largest urban area is the Ruhr.",
+    "url": "https://en.wikipedia.org/wiki/Germany",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "italy-modern": {
+    "title": "Italy",
+    "description": "Country in Southern and Western Europe",
+    "extract": "Italy, officially the Italian Republic, is a country in Southern and Western Europe. It consists of a peninsula, which extends into the Mediterranean Sea, with the Alps on its northern land border, as well as nearly 800 islands, notably Sicily and Sardinia. Italy shares land borders with France to the west; Switzerland and Austria to the north; Slovenia to the east; and the two enclaves of Vatican City and San Marino. It is the tenth-largest country in Europe by area, covering 301,340 km2 (116,350 sq mi), and the third-most populous member state of the European Union (EU), with nearly 59 million inhabitants. Rome is the capital of Italy; other major cities include Milan, Naples, Turin, Palermo, Bologna, Florence, Genoa, Bari, and Venice.",
+    "url": "https://en.wikipedia.org/wiki/Italy",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "spain-modern": {
+    "title": "Spain",
+    "description": "Country in Southern and Western Europe",
+    "extract": "Spain, officially the Kingdom of Spain, is a country in Southern and Western Europe with territories in North Africa. Featuring the southernmost point of continental Europe, it is the largest country in Southern Europe and the fourth-most populous member state of the European Union (EU), with its respectively 17 and two autonomous communities and cities having a combined area of 506,030 km2 (195,380 sq mi) and a population of nearly 50 million. Spanning the majority of the Iberian Peninsula, its territory also includes the Canary Islands in the Eastern Atlantic Ocean; the Balearic Islands in the Western Mediterranean Sea; and the autonomous cities of Ceuta and Melilla in North Africa. Spain is bordered to the north by France, Andorra, and the Bay of Biscay; to the east and south by the Mediterranean Sea, Gibraltar and Morocco ; and to the west by Portugal and the Atlantic Ocean. Spain's capital and largest city is Madrid; other major urban areas include Barcelona, Valencia, Zaragoza, Seville, Bilbao, Málaga, Murcia, Palma de Mallorca and Las Palmas.",
+    "url": "https://en.wikipedia.org/wiki/Spain",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "poland-modern": {
+    "title": "Poland",
+    "description": "Country in Central Europe",
+    "extract": "Poland, officially the Republic of Poland, is a country in Central Europe. It extends from the Baltic Sea in the north to the Sudetes and Carpathian Mountains in the south, and borders Lithuania and Russia to the northeast; Belarus and Ukraine to the east; Slovakia and the Czech Republic to the south; and Germany to the west. Its territory has a varied landscape, diverse ecosystems, and a temperate climate. Poland is composed of sixteen voivodeships and is the fifth most populous member state of the European Union (EU), with over 37 million people, and the sixth largest by area, covering 312,696 km2 (120,733 sq mi). The capital and largest city is Warsaw; other major cities include Kraków, Wrocław, Łódź, Poznań, Gdańsk, and Szczecin.",
+    "url": "https://en.wikipedia.org/wiki/Poland",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "yugoslavia": {
+    "title": "Yugoslavia",
+    "description": "1918–1992 country in Southeast Europe",
+    "extract": "Yugoslavia was a country in Central Europe and the Balkans that existed from 1918 to 1992. It came into existence following World War I, as the Kingdom of Serbs, Croats and Slovenes, formed through the merger of the Kingdom of Serbia with the provisional State of Slovenes, Croats and Serbs, and constituted the first union of South Slavic peoples as a sovereign state, following centuries of foreign rule over the region under the Ottoman Empire and the Habsburg monarchy.",
+    "url": "https://en.wikipedia.org/wiki/Yugoslavia",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "ukraine-modern": {
+    "title": "Ukraine",
+    "description": "Country in Eastern Europe",
+    "extract": "Ukraine is a country in Eastern Europe. It is the second-largest country in Europe after Russia, which borders it to the east and northeast. Ukraine also borders Belarus to the north; Poland and Slovakia to the west; Hungary, Romania and Moldova to the southwest; and the Black Sea and the Sea of Azov to the south and southeast. Kyiv is Ukraine's capital and largest city, followed by Kharkiv, Odesa, and Dnipro. The official language is Ukrainian. Ukraine covers about 603,628 km2 (230,000 sq mi), with around 32 million people.",
+    "url": "https://en.wikipedia.org/wiki/Ukraine",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "russian-federation": {
+    "title": "Russia",
+    "description": "Country in Eastern Europe and North Asia",
+    "extract": "Russia, or the Russian Federation, is a country in Eastern Europe and North Asia. It is the largest country in the world, spanning eleven time zones and sharing land borders with fourteen countries. With a population of over 140 million, Russia is the most populous country in Europe and the ninth-most populous in the world. It is a highly urbanised country, with three-quarters of its population living in urban areas. Moscow, the most populous metropolitan area in Europe, is the capital and largest city of Russia, while Saint Petersburg is its second-largest city and a major cultural centre.",
+    "url": "https://en.wikipedia.org/wiki/Russia",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "republic-of-turkey": {
+    "title": "Turkey",
+    "description": "Country in Southeastern Europe and West Asia",
+    "extract": "Turkey, officially the Republic of Türkiye, is a country mainly located in Anatolia in West Asia, with a smaller part called East Thrace in Southeast Europe. It borders the Black Sea to the north; Georgia, Armenia, Azerbaijan, and Iran to the east; Iraq, Syria, and the Mediterranean Sea to the south; and the Aegean Sea, Greece, and Bulgaria to the west. Turkey is home to over 86 million people; most are ethnic Turks, while Kurds are the largest ethnic minority. Officially a secular state, Turkey has a Muslim-majority population. Ankara is Turkey's capital and second-largest city. Istanbul is its largest city and economic center. Other major cities include İzmir, Bursa, and Antalya.",
+    "url": "https://en.wikipedia.org/wiki/Turkey",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "iran-modern": {
+    "title": "Iran",
+    "description": "Country in West Asia",
+    "extract": "Iran, officially the Islamic Republic of Iran, and historically known as Persia, is a country in West Asia. It borders Iraq to the west; Turkey, Azerbaijan, and Armenia to the northwest; the Caspian Sea to the north, Turkmenistan to the northeast; Afghanistan to the east; Pakistan to the southeast; and the Gulf of Oman and the Persian Gulf to the south. With a population of over 92 million, Iran ranks 17th globally in both geographic size and population. It is divided into five regions with 31 provinces. Tehran is the nation's capital and largest city and serves as its primary economic center.",
+    "url": "https://en.wikipedia.org/wiki/Iran",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "iraq-modern": {
+    "title": "Iraq",
+    "description": "Country in West Asia",
+    "extract": "Iraq, officially the Republic of Iraq, is a country in West Asia. Located within the Middle East, it is bordered by Saudi Arabia to the south, Turkey to the north, Iran to the east, the Persian Gulf and Kuwait to the southeast, Jordan to the southwest, and Syria to the west. The country covers an area of 438,317 square kilometres (169,235 sq mi) and has a population of over 46 million, making it the 58th largest country by area and the 31st most populous in the world. Baghdad, home to over 8 million people, is the capital city and the largest in the country.",
+    "url": "https://en.wikipedia.org/wiki/Iraq",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "syria-modern": {
+    "title": "Syria",
+    "description": "Country in West Asia",
+    "extract": "Syria, officially the Syrian Arab Republic, is a country in West Asia, located in the Eastern Mediterranean and the Levant. It borders the Mediterranean Sea to the west, Turkey to the north and northwest, Iraq to the east and southeast, Jordan to the south, and Israel and Lebanon to the southwest. Syria is a republic undergoing a political transition under a transitional government and comprises 14 governorates. Damascus is its capital and largest city. With a population of approximately 26 million and an area of 185,180 square kilometres (71,500 sq mi), it is the 56th-most populous and 87th-largest country.",
+    "url": "https://en.wikipedia.org/wiki/Syria",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "israel-modern": {
+    "title": "Israel",
+    "description": "Country in West Asia",
+    "extract": "Israel, officially the State of Israel, is a country in the Southern Levant region of West Asia. It is bordered by Lebanon to the north, Syria to the northeast, Jordan to the east, and Egypt to the southwest. Israel's western coast lies on the Mediterranean Sea, its southern tip reaches the Red Sea, and to the east is Earth's lowest point near the Dead Sea. Jerusalem is the government seat and proclaimed capital, while Tel Aviv is Israel's largest urban area and economic centre.",
+    "url": "https://en.wikipedia.org/wiki/Israel",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "saudi-arabia": {
+    "title": "Saudi Arabia",
+    "description": "Country in West Asia",
+    "extract": "Saudi Arabia, officially the Kingdom of Saudi Arabia (KSA), is the largest country in West Asia and covers most of the Arabian Peninsula. Spanning 2,149,690 square kilometers (830,000 square miles), it is the fifth-largest country in Asia and the twelfth-largest in the world. It is bordered by the Red Sea to the west and the Persian Gulf to the east. On land, it borders Jordan, Iraq, and Kuwait to the north, Qatar and the United Arab Emirates to the east, Oman to the southeast, and Yemen to the south, while Bahrain is connected by a causeway off its eastern coast. Riyadh is the capital and largest city, and other major cities include Jeddah, Dammam, Mecca, and Medina, the latter two being the holiest cities in Islam.",
+    "url": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "egypt-modern": {
+    "title": "Egypt",
+    "description": "Country in North Africa",
+    "extract": "Egypt, officially the Arab Republic of Egypt, is a country spanning the northeast corner of Africa and southwest corner of Asia via the Sinai Peninsula. It is bordered by the Mediterranean Sea to the north, Palestine and Israel to the northeast, the Red Sea to the east, Sudan and the Sahara to the south, and Libya to the west. The Gulf of Aqaba in the northeast separates Egypt from Jordan and Saudi Arabia. Cairo is the capital, largest city, and leading cultural centre, while Alexandria is the second-largest city and an important hub of industry and tourism. With over 107 million inhabitants, Egypt is the most populous country in the Arab world, third-most populous country in Africa, and 15th-most populated in the world.",
+    "url": "https://en.wikipedia.org/wiki/Egypt",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "ethiopia-modern": {
+    "title": "Ethiopia",
+    "description": "Country in East Africa",
+    "extract": "Ethiopia, officially the Federal Democratic Republic of Ethiopia (FDRE), is a landlocked country located in the Horn of Africa region of East Africa. It shares borders with Eritrea to the north, Djibouti to the northeast, Somalia to the southeast, Kenya to the south, South Sudan to the west, and Sudan to the northwest. Ethiopia covers a land area of 1,104,300 km2 (426,400 sq mi). As of 2026, it has around 138 million inhabitants, making it the 10th-most populous country in the world and 2nd most populous country in Africa. The national capital and largest city, Addis Ababa, lies several kilometres west of the East African Rift that splits the country into the African and Somali tectonic plates.",
+    "url": "https://en.wikipedia.org/wiki/Ethiopia",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "sudan-1956": {
+    "title": "Sudan",
+    "description": "Country in Northeast Africa",
+    "extract": "Sudan, officially the Republic of the Sudan, is a country in Northeast Africa. It borders the Central African Republic to the southwest, Chad to the west, Libya to the northwest, Egypt to the north, the Red Sea to the east, Eritrea and Ethiopia to the southeast, and South Sudan to the south. Sudan has a population of 51.8 million people as of 2025 and occupies 1,886,068 square kilometres, making it Africa's third-largest country by area. Sudan's capital and most populous city is Khartoum.",
+    "url": "https://en.wikipedia.org/wiki/Sudan",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "sudan-2011": {
+    "title": "Sudan",
+    "description": "Country in Northeast Africa",
+    "extract": "Sudan, officially the Republic of the Sudan, is a country in Northeast Africa. It borders the Central African Republic to the southwest, Chad to the west, Libya to the northwest, Egypt to the north, the Red Sea to the east, Eritrea and Ethiopia to the southeast, and South Sudan to the south. Sudan has a population of 51.8 million people as of 2025 and occupies 1,886,068 square kilometres, making it Africa's third-largest country by area. Sudan's capital and most populous city is Khartoum.",
+    "url": "https://en.wikipedia.org/wiki/Sudan",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "south-sudan": {
+    "title": "South Sudan",
+    "description": "Country in East Africa",
+    "extract": "South Sudan, officially the Republic of South Sudan (RoSS), is a landlocked country in East Africa. It is bordered by Sudan to the north, Ethiopia to the east, Kenya to the southeast, Uganda to the south, the Democratic Republic of the Congo to the southwest, and the Central African Republic to the west. South Sudan's diverse landscape includes vast plains and plateaus, dry and tropical savannahs, inland floodplains, and forested mountains. The Nile River system is the defining physical feature of the country, running south to north across its centre, which is dominated by a large swamp known as the Sudd. South Sudan has an estimated population of just over 12.7 million in 2024. Juba is the capital and largest city.",
+    "url": "https://en.wikipedia.org/wiki/South_Sudan",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "nigeria-modern": {
+    "title": "Nigeria",
+    "description": "Country in West Africa",
+    "extract": "Nigeria, officially the Federal Republic of Nigeria, is a country in West Africa between the Sahel to the north and the Gulf of Guinea in the Atlantic Ocean to the south. It covers an area of 923,769 square kilometres (356,669 mi2). With a population of more than 242 million, it is the most populous country in Africa, and the world's sixth-most populous country. Nigeria borders Niger in the north, Chad in the northeast, Cameroon in the east, and Benin in the west. Nigeria is a federal republic comprising 36 states and the Federal Capital Territory, where its capital, Abuja, is located. The largest city in Nigeria by population is Lagos, one of the largest metropolitan areas in the world and the second largest in Africa.",
+    "url": "https://en.wikipedia.org/wiki/Nigeria",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "drc-modern": {
+    "title": "Democratic Republic of the Congo",
+    "description": "Country in Central Africa",
+    "extract": "The Democratic Republic of the Congo (DRC), also known as the DR Congo, Congo-Kinshasa, or simply the Congo, and formerly named Zaire, is a country in Central Africa. By land area, it is the second-largest country in Africa and the eleventh-largest in the world. With a population of about 118 million people, the Democratic Republic of the Congo is the fourth-most populous country in Africa and the most populous Francophone country in the world. French is the official and most widely spoken language. There are over 200 indigenous languages, of which Lingala is the most widely spoken. The capital, largest city, and economic center is Kinshasa. The DRC is bordered by the Republic of the Congo, the Cabinda exclave of Angola, and the South Atlantic Ocean to the west; the Central African Republic and South Sudan to the north; Uganda, Rwanda, Burundi, and Tanzania to the east; and Zambia and Angola to the south. Centered on the Congo Basin, most of the DRC's terrain is covered by dense rainforests and is crossed by many rivers. The east and southeast are mountainous.",
+    "url": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "south-africa": {
+    "title": "South Africa",
+    "description": "Country in Southern Africa",
+    "extract": "South Africa, officially the Republic of South Africa (RSA), is the southernmost country in Africa. The country consists of nine provinces, and is bounded to the south by 2,798 kilometres of coastline that stretches along the South Atlantic and Indian Ocean; to the north by the neighbouring countries of Namibia, Botswana, and Zimbabwe; and to the east and northeast by Mozambique and Eswatini. South Africa also encloses Lesotho. Covering an area of 1,221,037 square kilometres, the country has a population of over 63 million people, making it the sixth-most populated country in Africa, and 24th-most in the world. Pretoria is the administrative capital, while Cape Town, as the seat of Parliament, is the legislative capital, and Bloemfontein is regarded as the judicial capital. The largest and most populous city is Johannesburg, followed by Cape Town and Durban.",
+    "url": "https://en.wikipedia.org/wiki/South_Africa",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "afghanistan-modern": {
+    "title": "Afghanistan",
+    "description": "Country in Central and South Asia",
+    "extract": "Afghanistan, officially the Islamic Emirate of Afghanistan, is a landlocked country located at the crossroads of Central and South Asia. It is bordered by Pakistan to the east and south, Iran to the west, Turkmenistan to the northwest, Uzbekistan to the north, Tajikistan to the northeast, and China to the northeast and east. Occupying 652,864 square kilometers (252,072 sq mi) of land, the country is predominantly mountainous with plains in the north and the southwest, which are separated by the Hindu Kush mountain range. Kabul is the country's capital and largest city. Afghanistan's population is estimated to be between 35 and 50 million.",
+    "url": "https://en.wikipedia.org/wiki/Afghanistan",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "pakistan-1947": {
+    "title": "Pakistan",
+    "description": "Country in South Asia",
+    "extract": "Pakistan, officially the Islamic Republic of Pakistan, is a country in South Asia. It is the fifth-most populous country, with a population of over 241.5 million, having the second-largest Muslim population in the world as of 2023. Islamabad is the nation's capital, while Karachi is its largest city and financial centre. Pakistan is the 33rd-largest country by area. Bounded by the Arabian Sea on the south, the Gulf of Oman on the southwest, and the Sir Creek on the southeast, it shares land borders with India to the east; Afghanistan to the west; Iran to the southwest; and China to the northeast. It shares a maritime border with Oman in the Gulf of Oman, and is separated from Tajikistan in the northwest by Afghanistan's narrow Wakhan Corridor.",
+    "url": "https://en.wikipedia.org/wiki/Pakistan",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "pakistan-1971": {
+    "title": "Pakistan",
+    "description": "Country in South Asia",
+    "extract": "Pakistan, officially the Islamic Republic of Pakistan, is a country in South Asia. It is the fifth-most populous country, with a population of over 241.5 million, having the second-largest Muslim population in the world as of 2023. Islamabad is the nation's capital, while Karachi is its largest city and financial centre. Pakistan is the 33rd-largest country by area. Bounded by the Arabian Sea on the south, the Gulf of Oman on the southwest, and the Sir Creek on the southeast, it shares land borders with India to the east; Afghanistan to the west; Iran to the southwest; and China to the northeast. It shares a maritime border with Oman in the Gulf of Oman, and is separated from Tajikistan in the northwest by Afghanistan's narrow Wakhan Corridor.",
+    "url": "https://en.wikipedia.org/wiki/Pakistan",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "republic-of-india": {
+    "title": "India",
+    "description": "Country in South Asia",
+    "extract": "India, officially the Republic of India, is a country in South Asia. It is the world's seventh-largest country by area and its most populous. Bounded by the Indian Ocean on the south, the Arabian Sea on the southwest, and the Bay of Bengal on the southeast, it shares land borders with Pakistan to the west, China, Nepal, and Bhutan to the north, and Bangladesh and Myanmar to the east. In the Indian Ocean, India is near Sri Lanka and the Maldives.",
+    "url": "https://en.wikipedia.org/wiki/India",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "myanmar-modern": {
+    "title": "Myanmar",
+    "description": "Country in Southeast Asia",
+    "extract": "Myanmar, officially the Republic of the Union of Myanmar and also referred to as Burma, is a country in northwest Southeast Asia. It is the largest country by area in Mainland Southeast Asia and had a population of about 51 million at the time of 2024 census. It is bordered by India and Bangladesh to the northwest, China to the northeast, Laos and Thailand to the east and southeast, and the Andaman Sea and the Bay of Bengal to the south and southwest. The country's capital city is Naypyidaw, while its largest city is Yangon.",
+    "url": "https://en.wikipedia.org/wiki/Myanmar",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "republic-of-china-1912": {
+    "title": "Republic of China (1912–1949)",
+    "description": "Mainland period of the Republic of China",
+    "extract": "The Republic of China is a country in East Asia that established its governance over mainland China on 1 January 1912 following the Xinhai Revolution, which overthrew the Manchu-led Qing dynasty and ended China's imperial history. The Beiyang government in Beijing was the internationally recognized government of the ROC from 1912 to 1928, with regional warlords occupying parts of the country after the death of Beiyang leader Yuan Shikai in 1916. In 1926, the Kuomintang (KMT) launched the Northern Expedition, which eventually reunified the country in 1928. The KMT established the Nationalist government and governed the ROC as a one-party state with Nanjing as the capital. In 1949, the KMT was defeated in the Chinese Civil War by the Chinese Communist Party (CCP) and the ROC government retreated to Taiwan, where it remains to date. The ROC is recorded as a founding member of both the League of Nations and the United Nations. It claimed 11.4 million km2 (4.4 million sq mi) of territory, and its population of 541 million in 1949 made it the most populous country in the world.",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_China_(1912%E2%80%931949)",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "peoples-republic-of-china": {
+    "title": "China",
+    "description": "Country in East Asia",
+    "extract": "China, officially the People's Republic of China (PRC), is a country in East Asia. It is divided into 33 province-level divisions, including two special administrative regions. Beijing is the capital, while Shanghai is the most populous city by urban area. Its geography features the Central Plain, major rivers such as the Yangtze and Yellow River, deserts, subtropical and temperate forests, plateaus, and mountain ranges such as the Himalayas. It is the world's second-most populous country after India, with a population exceeding 1.4 billion. Covering 9.6 million square kilometers (3,700,000 sq mi), it is the third largest country by area.",
+    "url": "https://en.wikipedia.org/wiki/China",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "japan-modern": {
+    "title": "Japan",
+    "description": "Country in East Asia",
+    "extract": "Japan is an island country in East Asia. Located in the Pacific Ocean off the northeast coast of the Asian mainland, it is bordered to the west by the Sea of Japan, the Sea of Okhotsk in the north, and the East China Sea in the south. The Japanese archipelago consists of four major islands alongside over 14,000 smaller islands. Japan is divided into 47 administrative prefectures and eight traditional regions. Around 75% of its terrain is mountainous and heavily forested, concentrating its agriculture and highly urbanized population along its eastern coastal plains. With a population of almost 123 million as of 2026, it is the world's 11th most populous country. Tokyo is the country's capital and largest city.",
+    "url": "https://en.wikipedia.org/wiki/Japan",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "north-korea": {
+    "title": "North Korea",
+    "description": "Country in East Asia",
+    "extract": "North Korea, officially the Democratic People's Republic of Korea (DPRK), is a country in East Asia. It constitutes the northern half of the Korean Peninsula and borders China and Russia to the north at the Yalu (Amnok) and Tumen rivers, and South Korea to the south at the Korean Demilitarized Zone (DMZ). The country's western border is formed by the Yellow Sea, while its eastern border is defined by the Sea of Japan. Pyongyang is the capital and largest city.",
+    "url": "https://en.wikipedia.org/wiki/North_Korea",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "south-korea": {
+    "title": "South Korea",
+    "description": "Country in East Asia",
+    "extract": "South Korea, officially the Republic of Korea (ROK), is a country in East Asia. It extends over the southern half of the Korean Peninsula and includes the adjacent islands. It borders North Korea to its north along the Korean Demilitarized Zone, with the Yellow Sea to the west and the Sea of Japan to the east. It has a population of about 52 million, of which half live in the Seoul metropolitan area, the world's ninth most populous metropolitan area; its other major cities are Busan, Daegu, and Incheon.",
+    "url": "https://en.wikipedia.org/wiki/South_Korea",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "north-vietnam": {
+    "title": "North Vietnam",
+    "description": "Country in Southeast Asia (1945–1976)",
+    "extract": "The Democratic Republic of Vietnam was a state in Southeast Asia from 1945 to 1976, with sovereignty recognized in July 1954, after which it became commonly known as North Vietnam. A member of the communist Eastern Bloc, it opposed the anti-communist, French-associated State of Vietnam and later its successor, the Western-allied Republic of Vietnam. North Vietnam launched a successful military offensive against South Vietnam in 1975 and was formally reunified with the South the following year to form the Socialist Republic of Vietnam.",
+    "url": "https://en.wikipedia.org/wiki/North_Vietnam",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "south-vietnam": {
+    "title": "South Vietnam",
+    "description": "Country in Southeast Asia (1955–1975)",
+    "extract": "The Republic of Vietnam, commonly known as South Vietnam, was a country in Southeast Asia that existed from 1955 to 1975. It first garnered recognition in 1949 as the associated State of Vietnam within the French Union, with its capital at Saigon. Since 1950, it was a member of the Western Bloc during the Cold War. Following the 1954 partition of Vietnam, it became known as South Vietnam and was established as a republic in 1955. Although South Vietnam failed to gain admission into the United Nations as a result of a Soviet veto in 1957, its sovereignty was recognized by 95 countries as of January 1975. It was succeeded by the communist-controlled Republic of South Vietnam in 1975. In 1976, North Vietnam and the Republic of South Vietnam merged to form the Socialist Republic of Vietnam.",
+    "url": "https://en.wikipedia.org/wiki/South_Vietnam",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "vietnam-modern": {
+    "title": "Vietnam",
+    "description": "Country in Southeast Asia",
+    "extract": "Vietnam, officially the Socialist Republic of Viet Nam (SRV), is a country at the eastern edge of Mainland Southeast Asia. With an area of about 331,000 square kilometres and a population of over 102 million, it is the world's 16th-most populous country. One of two communist states in Southeast Asia, Vietnam is bordered by China to the north, and Laos and Cambodia to the west; it lies along the Gulf of Thailand to the southwest and the South China Sea to the east, where it has shared and disputed maritime borders with other countries. Its capital is Hanoi, while its largest city is Ho Chi Minh City.",
+    "url": "https://en.wikipedia.org/wiki/Vietnam",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "indonesia-modern": {
+    "title": "Indonesia",
+    "description": "Country in Southeast Asia and Oceania",
+    "extract": "Indonesia, officially the Republic of Indonesia, is a country in Southeast Asia and Oceania, between the Indian and Pacific oceans. Comprising more than 17,000 islands—including Sumatra, Java, Sulawesi, and parts of Borneo and New Guinea—it is the world's largest archipelagic state and the 14th-largest country by area. Indonesia has extensive tropical forests and marine ecosystems that support some of the world's highest levels of biodiversity.",
+    "url": "https://en.wikipedia.org/wiki/Indonesia",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
+  },
+  "australia-modern": {
+    "title": "Australia",
+    "description": "Country mostly on the Australian continent",
+    "extract": "Australia, officially the Commonwealth of Australia, is a country comprising the mainland of the Australian continent, the island of Tasmania and numerous smaller islands. It has a land area of 7,688,287 km2 (2,968,464 sq mi), making it the sixth-largest country in the world. The Australian mainland is the world's flattest and driest inhabited continent. It is a megadiverse country, and its size gives it a wide variety of landscapes and climates, including large deserts in the interior and tropical rainforests along the coast.",
+    "url": "https://en.wikipedia.org/wiki/Australia",
+    "fetchedAt": "2026-12-26",
+    "license": "CC BY-SA 4.0"
   }
 }
