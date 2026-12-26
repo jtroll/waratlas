@@ -29,16 +29,21 @@ not all under MIT and carry their own licenses, summarized below. See
 /sources (or app/sources/page.tsx) for the live, user-facing version.
 
   - data/conflicts.json — Editorial summaries draw from English Wikipedia
-    article leads (CC BY-SA 4.0) and from secondary sources cited per record.
-    Wikipedia attributions are preserved in each conflict's `wikipediaUrl`.
-    Casualty figures and "importance" rankings are editorial; treat them
-    accordingly.
+    article leads (CC BY-SA 4.0), HCED (Miller & Bakar, 2023; built on Tony
+    Jaques's Dictionary of Battles and Sieges), UCDP (CC BY 4.0), Wikidata
+    (CC0 1.0), and secondary sources cited per record. Wikipedia attributions
+    are preserved in each conflict's `wikipediaUrl`. Casualty figures and
+    "importance" rankings are editorial; treat them accordingly.
 
   - data/empires.json — Polygon geometry is a mix of:
-      • aourednik / historical-basemaps (CC BY-SA 4.0)
+      • aourednik / historical-basemaps (GPL-3.0)
         https://github.com/aourednik/historical-basemaps
+      • Cliopatria / Seshat Global History Databank (CC BY 4.0)
+        https://doi.org/10.5281/zenodo.13363121
       • Natural Earth 10m cultural vectors (public domain)
       • Hand-constructed polygons drawn from scholarly atlases.
+    Note: portions derived from aourednik / historical-basemaps remain
+    subject to the GPL-3.0 license.
 
   - data/empire-wikipedia.json — Empire summaries fetched from English
     Wikipedia via the public REST API. Reused under CC BY-SA 4.0 with
@@ -50,5 +55,6 @@ not all under MIT and carry their own licenses, summarized below. See
     Mapbox terms of service and the OpenStreetMap ODbL.
 
 If you redistribute any of the bundled JSON files, retain the relevant
-upstream attribution. Contributions to this repository are accepted under
-the MIT license for code and CC BY-SA 4.0 for editorial / textual content.
+upstream attribution and license terms. Contributions to this repository are
+accepted under the MIT license for code and CC BY-SA 4.0 for editorial /
+textual content.

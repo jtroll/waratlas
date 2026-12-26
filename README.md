@@ -109,12 +109,13 @@ import { DATA_URLS } from '@/lib/data-urls';
 fetch(DATA_URLS.conflictsCore);
 ```
 
-**Geometry is emitted at full precision.** The build only strips whitespace:
-no coordinate rounding, no simplification, no vertex dropping. The script
-re-parses the emitted empires file and asserts every coordinate array is
-value-identical to `data/empires.json` (and that every conflict record
-reassembles exactly from core + text) before writing anything; the same check
-runs in `tests/data.test.ts`.
+**Every vertex is preserved.** `data/empires.json` keeps full source precision on
+disk. When emitting the served file under `public/data/`, `build-data.mjs` drops
+zero vertices (no Douglas-Peucker or polygon simplification) and rounds
+coordinates to 4 decimal places (~11 m at the equator, <0.15 px at max zoom 12),
+cutting the download roughly in half. Both `build-data.mjs` and
+`tests/data.test.ts` assert that every feature, ring, and vertex survives intact
+and that every conflict record reassembles exactly from core + text.
 
 The build also writes `lib/generated/stats.json` (headline counts used by the
 UI copy and metadata) and `lib/generated/id-redirects.json` (mirror of
@@ -153,11 +154,13 @@ title.
 ## Attribution and licensing
 
 - Application code: MIT (see `LICENSE`).
-- Bundled data: Wikipedia content under CC BY-SA 4.0; Natural Earth (public
-  domain); historical-basemaps (CC BY-SA 4.0); curated editorial summaries
-  (CC BY-SA 4.0). Full breakdown in `LICENSE` and at `/sources` in the app.
+- Bundled data: Wikipedia content under CC BY-SA 4.0; HCED (Miller & Bakar,
+  2023); UCDP (CC BY 4.0); Wikidata (CC0 1.0); Cliopatria / Seshat (CC BY 4.0);
+  Natural Earth (public domain); `aourednik/historical-basemaps` (GPL-3.0);
+  curated editorial summaries (CC BY-SA 4.0). Full breakdown in `LICENSE` and
+  at `/sources` in the app.
 - Map basemap: © Mapbox, © OpenStreetMap contributors. The map keeps the
   required attribution control visible.
 
 If you redistribute any of the bundled JSON files, retain the relevant
-upstream attribution.
+upstream attribution and license terms.

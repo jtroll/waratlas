@@ -1144,6 +1144,13 @@ export default function Home() {
     () => empireIndex.map((e) => e.id).filter((id): id is string => typeof id === "string" && id.length > 0),
     [empireIndex],
   );
+  const empireNameMap = useMemo(() => {
+    const m = new Map<string, string>();
+    for (const e of empireIndex) {
+      if (e.id && e.name && !m.has(e.id)) m.set(e.id, e.name);
+    }
+    return m;
+  }, [empireIndex]);
   const handleTourSelectConflict = useCallback((id: string) => {
     const c = conflictById.get(resolveConflictId(id));
     if (c) handleConflictClick(c, { pan: false });
@@ -1453,6 +1460,8 @@ export default function Home() {
             allConflicts={conflicts}
             relations={relations}
             onConflictClick={handleConflictNavigate}
+            empireNames={empireNameMap}
+            onEmpireClick={handleTourSelectEmpire}
           />
         </div>
       )}

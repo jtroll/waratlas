@@ -311,10 +311,10 @@ export default function SourcesPage() {
             anchor-point selection rules, validation thresholds, and the
             affine-transform method for tracing raster maps, is documented
             in{' '}
-            <a href="https://github.com/jtroll/waratlas/blob/main/BORDER_TRACING_PROCESS.md" target="_blank" rel="noopener noreferrer">
-              BORDER_TRACING_PROCESS.md
+            <a href="https://github.com/jtroll/waratlas/blob/main/docs/reports/BORDER_TRACING_PROCESS.md" target="_blank" rel="noopener noreferrer">
+              docs/reports/BORDER_TRACING_PROCESS.md
             </a>{' '}
-            in the repository root.
+            in the repository.
           </p>
           <p>
             <strong>Not used as sources, despite occasional temptation:</strong>{' '}
@@ -572,10 +572,11 @@ export default function SourcesPage() {
               sums the active conflicts. It is a reading aid, not a statistic:
               real death rates are anything but even; conflicts with an
               unrecorded toll (<Code>casualties: null</Code>) contribute nothing,
-              so pre-modern years run low; and where a war and its
-              sub-conflicts both carry figures (World War II and the Eastern
-              Front, say) the same deaths can be counted twice. The per-conflict
-              ranges in the sidebar are the numbers to cite.
+              so pre-modern years run low; sub-conflicts linked via{' '}
+              <Code>partOf</Code> to a parent war that already carries a toll are
+              excluded to avoid double counting, though unlinked overlapping
+              records can still inflate totals. The per-conflict ranges in the
+              sidebar are the numbers to cite.
             </li>
             <li>
               <strong>Deaths vs. displacement.</strong> Events whose defining
@@ -595,20 +596,14 @@ export default function SourcesPage() {
               debt, not a feature, and welcome corrections that close it.
             </li>
             <li>
-              <strong>Importance ratings (1–5)</strong> are editorial and were
-              originally seeded from a Eurasian-centric weighting that
-              over-rated European wars relative to comparable conflicts
-              elsewhere. We&apos;re actively recalibrating; if a rating looks
-              wrong, file an issue with a specific case rather than a general
-              complaint, since the specific cases are what we can actually
-              correct.
-            </li>
-            <li>
-              <strong>Importance ratings</strong> (1–5) are editorial. They
-              determine visual prominence on the map and are weighted by
-              casualties, duration, geographic scope, and downstream
-              significance. They are not a value judgment about which lives
-              mattered.
+              <strong>Importance ratings (1–5)</strong> are editorial and
+              determine visual prominence on the map and timeline. They are
+              weighted by casualties, duration, geographic scope, and downstream
+              significance — never a value judgment about which lives mattered.
+              Because they were originally seeded from a Eurasian-centric
+              weighting that over-rated European wars relative to comparable
+              conflicts elsewhere, we are actively recalibrating them; if a
+              rating looks wrong, please file an issue with a specific case.
             </li>
             <li>
               <strong>Ongoing conflicts</strong> — figures for active wars
@@ -694,7 +689,7 @@ export default function SourcesPage() {
         <footer
           className="mt-14 pt-6 font-mono"
           style={{
-            borderTop: '1px solid var(--rule))',
+            borderTop: '1px solid var(--rule)',
             fontSize: 11,
             letterSpacing: '0.06em',
             color: 'var(--ink-faint)',

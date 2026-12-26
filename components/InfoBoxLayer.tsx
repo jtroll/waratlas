@@ -533,7 +533,7 @@ function InfoBoxLayer({
                       className="block font-ui truncate"
                       style={{ fontSize: 11, lineHeight: '14px', color: 'var(--ink-muted)' }}
                     >
-                      {box.conflict.countries.slice(0, 3).join(' vs ')}
+                      {box.conflict.countries.slice(0, 3).join(' · ')}
                       {box.conflict.countries.length > 3
                         ? ` +${box.conflict.countries.length - 3}`
                         : ''}

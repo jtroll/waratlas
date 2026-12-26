@@ -1,6 +1,6 @@
 import { Conflict, ActiveConflict, ConflictTextMap } from './types';
 import { formatYear, formatCasualties, formatYearRange } from './format';
-import { casualtyRatePerYear, casualtySpan } from './casualty-rate';
+import { buildSubsumedCasualtySet, casualtyRatePerYear, casualtySpan } from './casualty-rate';
 
 // Re-exported for compatibility — the canonical implementations live in
 // lib/format.ts.
@@ -117,6 +117,8 @@ export function buildYearIndex(conflicts: readonly Conflict[]): YearIndex {
     arr[hi] -= v;
   };
 
+  const subsumedCasualties = buildSubsumedCasualtySet(conflicts);
+
   for (let i = 0; i < conflicts.length; i++) {
     const c = conflicts[i];
     const s = c.startYear - minYear;
@@ -146,14 +148,17 @@ export function buildYearIndex(conflicts: readonly Conflict[]): YearIndex {
     for (let k = a; k <= b; k++) candCount[k]++;
 
     // Casualty share per active calendar year (open ends run to thisYear).
-    const rate = casualtyRatePerYear(c, thisYear);
-    if (rate > 0) {
-      const span = casualtySpan(c, thisYear);
-      const lo = clamp(span.start - minYear);
-      const hi = clamp(span.end - minYear + 1);
-      if (hi > lo) {
-        dDeaths[lo] += rate;
-        dDeaths[hi] -= rate;
+    // Skip child conflicts whose `partOf` ancestor already has a recorded toll.
+    if (!subsumedCasualties.has(c.id)) {
+      const rate = casualtyRatePerYear(c, thisYear);
+      if (rate > 0) {
+        const span = casualtySpan(c, thisYear);
+        const lo = clamp(span.start - minYear);
+        const hi = clamp(span.end - minYear + 1);
+        if (hi > lo) {
+          dDeaths[lo] += rate;
+          dDeaths[hi] -= rate;
+        }
       }
     }
   }

@@ -135,6 +135,32 @@ export function deriveStats({ conflicts, empires, cities }) {
   };
 }
 
+const COORD_DECIMALS = 4;
+const COORD_SCALE = 10 ** COORD_DECIMALS;
+
+/** Round nested GeoJSON coordinate arrays to COORD_DECIMALS (~11 m at equator)
+ *  without dropping a single vertex. Keeps data/empires.json untouched on disk
+ *  while cutting the served file size roughly in half. */
+export function roundCoords(coords) {
+  if (!Array.isArray(coords)) return coords;
+  if (coords.length > 0 && typeof coords[0] === 'number') {
+    return coords.map((v) => Math.round(v * COORD_SCALE) / COORD_SCALE);
+  }
+  return coords.map(roundCoords);
+}
+
+export function roundEmpireCollection(empires) {
+  return {
+    ...empires,
+    features: empires.features.map((f) => ({
+      ...f,
+      geometry: f.geometry
+        ? { ...f.geometry, coordinates: roundCoords(f.geometry.coordinates) }
+        : f.geometry,
+    })),
+  };
+}
+
 /**
  * Compute every output in memory. Returns
  *   { files: { key: { name, content } }, manifest, stats, redirects }
@@ -152,10 +178,12 @@ export function deriveOutputs(sources) {
     text[c.id] = split.text;
   }
 
+  const emittedEmpires = roundEmpireCollection(empires);
+
   const bodies = {
     conflictsCore: ['conflicts-core', JSON.stringify(core)],
     conflictsText: ['conflicts-text', JSON.stringify(text)],
-    empires: ['empires', JSON.stringify(empires)],
+    empires: ['empires', JSON.stringify(emittedEmpires)],
     empiresIndex: ['empires-index', JSON.stringify(deriveEmpiresIndex(empires))],
     cities: ['cities', JSON.stringify(cities)],
     empireWikipedia: ['empire-wikipedia', JSON.stringify(empireWikipedia)],
@@ -174,24 +202,28 @@ export function deriveOutputs(sources) {
 
 // ------------------------------------------------------------------ verify
 
-function coordsEqual(a, b, path) {
-  if (Array.isArray(a)) {
-    if (!Array.isArray(b) || a.length !== b.length) {
+function coordsMatchRounded(src, out, path) {
+  if (Array.isArray(src)) {
+    if (!Array.isArray(out) || src.length !== out.length) {
       throw new Error(`coordinate shape mismatch at ${path}`);
     }
-    for (let i = 0; i < a.length; i++) coordsEqual(a[i], b[i], `${path}[${i}]`);
+    for (let i = 0; i < src.length; i++) coordsMatchRounded(src[i], out[i], `${path}[${i}]`);
     return;
   }
-  if (typeof a !== 'number' || typeof b !== 'number' || !Object.is(a, b)) {
-    throw new Error(`coordinate value mismatch at ${path}: ${a} vs ${b}`);
+  if (typeof src !== 'number' || typeof out !== 'number') {
+    throw new Error(`coordinate type mismatch at ${path}: ${src} vs ${out}`);
+  }
+  const expected = Math.round(src * COORD_SCALE) / COORD_SCALE;
+  if (!Object.is(expected, out) || Math.abs(src - out) > 0.5 / COORD_SCALE + 1e-12) {
+    throw new Error(`coordinate value mismatch at ${path}: ${src} -> ${out} (expected ${expected})`);
   }
 }
 
 /**
- * Re-parse the emitted files and assert they carry exactly the source data:
- * every empire feature's geometry type and coordinate arrays are deep-equal to
- * the source (exact double comparison, no tolerance), and every conflict
- * record is present in core + text with no field lost.
+ * Re-parse the emitted files and assert they carry every source vertex and
+ * conflict record: zero vertices dropped, every coordinate rounded to 4
+ * decimals (≤ 0.00005° ≈ 5.5 m), and every conflict reassembles exactly from
+ * core + text with no field lost.
  */
 export function verifyOutputs(sources, derived) {
   const emittedEmpires = JSON.parse(derived.files.empires.content);
@@ -204,7 +236,7 @@ export function verifyOutputs(sources, derived) {
     const a = src[i].geometry;
     const b = emittedEmpires.features[i].geometry;
     if ((a?.type ?? null) !== (b?.type ?? null)) throw new Error(`empires[${i}]: geometry type changed`);
-    if (a) coordsEqual(a.coordinates, b.coordinates, `empires[${i}].geometry.coordinates`);
+    if (a) coordsMatchRounded(a.coordinates, b.coordinates, `empires[${i}].geometry.coordinates`);
     vertices += countVertices(a?.coordinates);
     if (JSON.stringify(src[i].properties) !== JSON.stringify(emittedEmpires.features[i].properties)) {
       throw new Error(`empires[${i}]: properties changed`);

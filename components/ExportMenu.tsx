@@ -90,7 +90,10 @@ function ExportMenu({ conflicts, currentYear }: Props) {
             className="font-display italic px-3 py-2 text-wars-muted"
             style={{ fontSize: 11.5, borderTop: '1px solid var(--rule)' }}
           >
-            CC-BY citation appreciated
+            CC BY-SA 4.0 ·{' '}
+            <a href="/sources" className="hover:text-wars-text" style={{ color: 'inherit', textDecoration: 'underline' }}>
+              sources &amp; license
+            </a>
           </div>
         </div>
       )}

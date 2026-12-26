@@ -66,13 +66,14 @@ const nextConfig = {
   reactStrictMode: true,
   compress: true,
 
-  // The /c/[id] permalink page and the sitemap read data/conflicts.json with
-  // fs at request time; make sure the file is traced into the serverless
-  // bundle on Vercel even though nothing imports it.
+  // The /c/[id], /e/[id] permalink pages and the sitemap read data/*.json
+  // with fs at request time; make sure every file they touch is traced into
+  // the serverless bundle on Vercel even though nothing statically imports it.
   experimental: {
     outputFileTracingIncludes: {
-      '/c/[id]': ['./data/conflicts.json'],
-      '/sitemap.xml': ['./data/conflicts.json'],
+      '/c/[id]': ['./data/conflicts.json', './data/empires.json'],
+      '/e/[id]': ['./data/conflicts.json', './data/empires.json', './data/empire-wikipedia.json'],
+      '/sitemap.xml': ['./data/conflicts.json', './data/empires.json'],
     },
   },
 

@@ -64,22 +64,71 @@ function slotFor(index: YearIndex, year: number): number {
   return k - index.minYear;
 }
 
+/**
+ * Identify conflicts whose deaths are already rolled into a parent conflict's
+ * headline figure via `partOf`. Walking up to 8 ancestor hops avoids cycles
+ * while catching transitive chains (battle → theater → world war).
+ */
+export function buildSubsumedCasualtySet(conflicts: readonly Conflict[]): Set<string> {
+  const byRef = new Map<string, Conflict>();
+  for (const c of conflicts) {
+    if (!byRef.has(c.id)) byRef.set(c.id, c);
+    if (!byRef.has(c.name)) byRef.set(c.name, c);
+  }
+  const hasTollAncestor = (start: Conflict): boolean => {
+    const queue = [...(start.partOf ?? [])];
+    const visited = new Set<string>([start.id, start.name]);
+    let depth = 0;
+    while (queue.length > 0 && depth < 8) {
+      const levelSize = queue.length;
+      for (let i = 0; i < levelSize; i++) {
+        const ref = queue.shift()!;
+        if (visited.has(ref)) continue;
+        visited.add(ref);
+        const parent = byRef.get(ref);
+        if (!parent) continue;
+        if (parent.casualties != null && parent.casualties > 0) return true;
+        if (parent.partOf?.length) {
+          for (const gp of parent.partOf) {
+            if (!visited.has(gp)) queue.push(gp);
+          }
+        }
+      }
+      depth++;
+    }
+    return false;
+  };
+  const subsumed = new Set<string>();
+  for (const c of conflicts) {
+    if (c.casualties != null && c.casualties > 0 && c.partOf?.length && hasTollAncestor(c)) {
+      subsumed.add(c.id);
+    }
+  }
+  return subsumed;
+}
+
 /** Sum of every active conflict's per-year share at `year`. O(1) with the
- *  YearIndex, O(n) with a plain array. */
+ *  YearIndex, O(n) with a plain array. Excludes child conflicts whose
+ *  `partOf` ancestor already carries a casualty toll. */
 export function deathsInYear(year: number, source: readonly Conflict[] | YearIndex): number {
   if (isYearIndex(source)) {
     const slot = slotFor(source, year);
     if (slot >= 0) return source.atDeaths[slot];
     return deathsInYear(year, source.conflicts);
   }
+  const subsumed = buildSubsumedCasualtySet(source);
   let sum = 0;
-  for (const c of source) sum += perYearDeaths(c, year);
+  for (const c of source) {
+    if (subsumed.has(c.id)) continue;
+    sum += perYearDeaths(c, year);
+  }
   return sum;
 }
 
 /** Running total of per-year shares from the first recorded year through
  *  `year` (inclusive). Years before the index start read 0; years past its
- *  end read the grand total. O(1) with the YearIndex. */
+ *  end read the grand total. O(1) with the YearIndex. Excludes child
+ *  conflicts whose `partOf` ancestor already carries a casualty toll. */
 export function cumulativeDeathsThrough(year: number, source: readonly Conflict[] | YearIndex): number {
   if (isYearIndex(source)) {
     const y = Math.floor(year);
@@ -87,9 +136,11 @@ export function cumulativeDeathsThrough(year: number, source: readonly Conflict[
     const slot = slotFor(source, Math.min(y, source.maxYear));
     return slot >= 0 ? source.cumDeaths[slot] : 0;
   }
+  const subsumed = buildSubsumedCasualtySet(source);
   const y = Math.floor(year);
   let sum = 0;
   for (const c of source) {
+    if (subsumed.has(c.id)) continue;
     const rate = casualtyRatePerYear(c);
     if (rate === 0) continue;
     const { start, end } = casualtySpan(c);

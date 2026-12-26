@@ -187,12 +187,15 @@ export default function AboutModal({ open, onClose }: AboutModalProps) {
           <Section heading="Where the data comes from">
             <ul>
               <li>
-                <strong>Conflict facts</strong>: Wikipedia (linked per conflict, ~91% have URLs;
-                content reused under{' '}
+                <strong>Conflict records</strong>: Major wars and narratives draw on English
+                Wikipedia (linked on nearly all major wars and ~26% of all records; reused under{' '}
                 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>),
                 cross-referenced with Clodfelter&apos;s <em>Warfare and Armed Conflicts</em>,
-                Rummel&apos;s <em>Death by Government</em>, and the Uppsala Conflict Data Program for
-                post-1945 data.
+                Rummel&apos;s <em>Death by Government</em>, Wikidata (CC0), and the Uppsala Conflict
+                Data Program (UCDP, CC BY 4.0) for post-1945 tracking. Battle-level coverage
+                (~73% of records) comes from the peer-reviewed{' '}
+                <a href="https://doi.org/10.7910/DVN/6ZFC0V" target="_blank" rel="noopener noreferrer">Historical Conflict Event Dataset (HCED)</a>{' '}
+                by Miller &amp; Bakar (2023), built on Tony Jaques&apos;s <em>Dictionary of Battles and Sieges</em>.
               </li>
               <li>
                 <strong>Empire summaries</strong>: Lead paragraphs from English Wikipedia, fetched
@@ -206,9 +209,11 @@ export default function AboutModal({ open, onClose }: AboutModalProps) {
               <li>
                 <strong>Historical empire boundaries</strong>: Combination of{' '}
                 <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener noreferrer">aourednik / historical-basemaps</a>{' '}
-                (GPL-3.0), modern country unions where they approximate the empire (e.g., the
-                Mongol Empire as a union of modern Eurasian countries), and hand-constructed
-                polygons from scholarly atlases — always marked dashed where extent is approximate.
+                (GPL-3.0),{' '}
+                <a href="https://doi.org/10.5281/zenodo.13363121" target="_blank" rel="noopener noreferrer">Cliopatria / Seshat</a>{' '}
+                (CC BY 4.0), modern country unions where they approximate the empire, and
+                hand-constructed polygons from scholarly atlases — always marked dashed where
+                extent is approximate or the polity lacked fixed frontiers.
               </li>
               <li>
                 <strong>Basemap tiles &amp; styling</strong>:{' '}
@@ -307,9 +312,10 @@ export default function AboutModal({ open, onClose }: AboutModalProps) {
                 improving but still thinner than European/Mediterranean coverage.
               </li>
               <li>
-                <strong>Border resolution</strong>: Polygons are simplified to ~2 km tolerance for
-                most empires, ~5–11 km for globe-spanning ones (British Empire, Russian Empire). At
-                that resolution, individual peninsulas and small islands may be approximated.
+                <strong>Border resolution</strong>: Polygons preserve the full coordinate precision
+                of their underlying sources (historical-basemaps, Natural Earth 10m, Cliopatria,
+                and hand-traced atlases). Because historical frontiers themselves are reconstructed
+                at regional scale, small islands and narrow peninsulas may still be approximated.
               </li>
               <li>
                 <strong>Disputed territories</strong>: Modern borders come from Mapbox&apos;s

@@ -100,6 +100,32 @@ describe('deathsInYear / cumulativeDeathsThrough', () => {
     expect(cumulativeDeathsThrough(1066, data)).toBeCloseTo(150_000);
     expect(cumulativeDeathsThrough(-5000, index)).toBe(0);
   });
+
+  it('excludes child conflicts whose partOf ancestor already carries a casualty toll', () => {
+    const nested: Conflict[] = [
+      conflict({ id: 'ww2', name: 'World War II', startYear: 1939, endYear: 1945, casualties: 70_000_000 }),
+      conflict({ id: 'stalingrad', startYear: 1942, endYear: 1943, casualties: 2_000_000, partOf: ['ww2'] }),
+      // Transitive chain: parent has no toll, grandparent does
+      conflict({ id: 'eastern-front', startYear: 1941, endYear: 1945, casualties: null, partOf: ['World War II'] }),
+      conflict({ id: 'kursk', startYear: 1943, endYear: 1943, casualties: 400_000, partOf: ['eastern-front'] }),
+      // Child whose parent has NO toll should still be counted
+      conflict({ id: 'parent-no-toll', startYear: 1950, endYear: 1952, casualties: null }),
+      conflict({ id: 'child-counted', startYear: 1951, endYear: 1951, casualties: 50_000, partOf: ['parent-no-toll'] }),
+    ];
+    const nestedIndex = buildYearIndex(nested);
+    // 1942: only ww2's share (70M / 7 = 10M), not stalingrad
+    expect(deathsInYear(1942, nestedIndex)).toBeCloseTo(10_000_000);
+    expect(deathsInYear(1942, nested)).toBeCloseTo(10_000_000);
+    // 1943: still only ww2's share, not stalingrad or kursk
+    expect(deathsInYear(1943, nestedIndex)).toBeCloseTo(10_000_000);
+    expect(deathsInYear(1943, nested)).toBeCloseTo(10_000_000);
+    // 1951: child-counted IS included because parent-no-toll has null casualties
+    expect(deathsInYear(1951, nestedIndex)).toBeCloseTo(50_000);
+    expect(deathsInYear(1951, nested)).toBeCloseTo(50_000);
+    // Cumulative total equals ww2 + child-counted only
+    expect(cumulativeDeathsThrough(1960, nestedIndex)).toBeCloseTo(70_050_000);
+    expect(cumulativeDeathsThrough(1960, nested)).toBeCloseTo(70_050_000);
+  });
 });
 
 describe('getYearEvents', () => {

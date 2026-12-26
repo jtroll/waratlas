@@ -32,6 +32,10 @@ interface SidebarProps {
   /** Parent/child index built once per dataset (lib/conflicts.ts). When
    *  omitted it is derived from allConflicts here. */
   relations?: ConflictRelations | null;
+  /** Map of empire id → display name for clickable `polityIds` links. */
+  empireNames?: ReadonlyMap<string, string>;
+  /** Open a linked polity on the map when clicked from the belligerents section. */
+  onEmpireClick?: (empireId: string) => void;
 }
 
 /* ─────────────────────────────────────────────────────────────
@@ -65,6 +69,8 @@ function Sidebar({
   allConflicts,
   onConflictClick,
   relations,
+  empireNames,
+  onEmpireClick,
 }: SidebarProps) {
   const c = conflict;
   const rel = useMemo(
@@ -295,6 +301,39 @@ function Sidebar({
                 {showAllBelligerents ? 'Show fewer' : `+${hiddenBelligerents} more`}
               </DisclosureButton>
             )}
+            {c.polityIds && c.polityIds.length > 0 && empireNames && onEmpireClick && (() => {
+              const linked = c.polityIds
+                .map((id) => ({ id, name: empireNames.get(id) }))
+                .filter((p): p is { id: string; name: string } => !!p.name);
+              if (linked.length === 0) return null;
+              return (
+                <div className="mt-3 pt-2.5 flex flex-wrap items-baseline gap-x-2 gap-y-1" style={{ borderTop: '1px dotted var(--rule)' }}>
+                  <span className="font-mono text-mono text-wars-muted uppercase" style={{ letterSpacing: '0.04em' }}>
+                    On the map
+                  </span>
+                  {linked.map((p, i) => (
+                    <span key={p.id} className="inline-flex items-baseline gap-2">
+                      {i > 0 && <span className="text-wars-faint" aria-hidden>·</span>}
+                      <button
+                        type="button"
+                        onClick={() => onEmpireClick(p.id)}
+                        className="font-display text-body-s text-wars-text-2 hover:text-wars-text transition-colors"
+                        style={{
+                          background: 'transparent',
+                          border: 'none',
+                          padding: 0,
+                          cursor: 'pointer',
+                          borderBottom: '1px solid var(--rule-strong)',
+                        }}
+                        title={`Inspect ${p.name} on the map`}
+                      >
+                        {p.name}
+                      </button>
+                    </span>
+                  ))}
+                </div>
+              );
+            })()}
           </section>
         )}
 

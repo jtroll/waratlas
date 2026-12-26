@@ -165,18 +165,35 @@ describe('build-data pipeline', () => {
     expect(coreRecord.casualtyRange).toEqual(withRange!.casualtyRange);
   });
 
-  it('emits empires with every coordinate value identical to the source', () => {
+  it('emits empires with every vertex preserved and coordinates rounded to 4 decimals', () => {
     const emitted = JSON.parse(derived.files.empires.content);
     expect(emitted.features).toHaveLength(sources.empires.features.length);
+    const checkRounded = (src: unknown, out: unknown): number => {
+      if (Array.isArray(src)) {
+        expect(Array.isArray(out)).toBe(true);
+        const o = out as unknown[];
+        expect(o.length).toBe(src.length);
+        if (src.length > 0 && typeof src[0] === 'number') {
+          for (let i = 0; i < src.length; i++) {
+            const s = src[i] as number;
+            const e = Math.round(s * 1e4) / 1e4;
+            expect(o[i]).toBe(e);
+            expect(Math.abs(s - (o[i] as number))).toBeLessThanOrEqual(0.00005 + 1e-12);
+          }
+          return 1;
+        }
+        let sum = 0;
+        for (let i = 0; i < src.length; i++) sum += checkRounded(src[i], o[i]);
+        return sum;
+      }
+      return 0;
+    };
     let vertices = 0;
     for (let i = 0; i < emitted.features.length; i++) {
       const a = sources.empires.features[i].geometry;
       const b = emitted.features[i].geometry;
       expect(b.type).toBe(a.type);
-      // toEqual on nested number arrays is an exact (Object.is) comparison —
-      // no tolerance, no rounding.
-      expect(b.coordinates).toEqual(a.coordinates);
-      vertices += JSON.stringify(a.coordinates).split('],[').length;
+      vertices += checkRounded(a.coordinates, b.coordinates);
     }
     expect(vertices).toBeGreaterThan(100_000);
     // Minified only: no pretty-print whitespace survives.

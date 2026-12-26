@@ -68,7 +68,7 @@ const PRESSED: React.CSSProperties = {
 
 const METHOD_NOTE =
   'Method: each conflict’s headline casualty figure is spread evenly across the calendar years it was active. ' +
-  'Conflicts with no recorded toll are excluded. Overlapping records (a campaign and the war it belongs to) may double count. ' +
+  'Conflicts with no recorded toll are excluded, and sub-conflicts linked to a parent war with its own toll are excluded to avoid double counting. ' +
   'Estimates only — see each conflict’s casualty range and sources.';
 
 function Tally({

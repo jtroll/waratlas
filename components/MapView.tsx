@@ -2,6 +2,7 @@
 
 import { useRef, useEffect, useState, forwardRef, useImperativeHandle, memo } from 'react';
 import mapboxgl from 'mapbox-gl';
+import 'mapbox-gl/dist/mapbox-gl.css';
 import { ActiveConflict, Conflict, ScreenPosition } from '@/lib/types';
 import { DATA_URLS } from '@/lib/data-urls';
 import type { CameraState } from '@/lib/hash';
@@ -587,6 +588,34 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
 
     m.addControl(new mapboxgl.NavigationControl({ showCompass: false }), 'top-right');
 
+    // Kick off cities + empires download immediately in parallel with the
+    // Mapbox style fetch so historical layers don't wait on style load.
+    const fetchHistoricalData = async (): Promise<{
+      citiesData: GeoJSON.FeatureCollection;
+      empiresData: GeoJSON.FeatureCollection;
+    }> => {
+      const [citiesRes, empiresRes] = await Promise.all([
+        fetch(DATA_URLS.cities),
+        fetch(DATA_URLS.empires),
+      ]);
+      if (!citiesRes.ok) throw new Error(`cities: HTTP ${citiesRes.status}`);
+      if (!empiresRes.ok) throw new Error(`empires: HTTP ${empiresRes.status}`);
+      const [citiesData, empiresData] = await Promise.all([
+        citiesRes.json() as Promise<GeoJSON.FeatureCollection>,
+        empiresRes.json() as Promise<GeoJSON.FeatureCollection>,
+      ]);
+      if (!Array.isArray(citiesData?.features) || !Array.isArray(empiresData?.features)) {
+        throw new Error('malformed GeoJSON');
+      }
+      return { citiesData, empiresData };
+    };
+    let prefetchedHistorical: Promise<{
+      citiesData: GeoJSON.FeatureCollection;
+      empiresData: GeoJSON.FeatureCollection;
+    }> | null = fetchHistoricalData();
+    // Prevent unhandled rejection if the map unmounts before load settles.
+    prefetchedHistorical.catch(() => {});
+
     // Historical cities + empire borders. Split out so a failed fetch
     // (offline, 5xx, malformed JSON) can't take the conflict layers down
     // with it, and so the notice's Retry can re-run just this part.
@@ -595,19 +624,9 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
       let citiesData: GeoJSON.FeatureCollection;
       let empiresData: GeoJSON.FeatureCollection;
       try {
-        const [citiesRes, empiresRes] = await Promise.all([
-          fetch(DATA_URLS.cities),
-          fetch(DATA_URLS.empires),
-        ]);
-        if (!citiesRes.ok) throw new Error(`cities: HTTP ${citiesRes.status}`);
-        if (!empiresRes.ok) throw new Error(`empires: HTTP ${empiresRes.status}`);
-        [citiesData, empiresData] = await Promise.all([
-          citiesRes.json() as Promise<GeoJSON.FeatureCollection>,
-          empiresRes.json() as Promise<GeoJSON.FeatureCollection>,
-        ]);
-        if (!Array.isArray(citiesData?.features) || !Array.isArray(empiresData?.features)) {
-          throw new Error('malformed GeoJSON');
-        }
+        const pending = prefetchedHistorical ?? fetchHistoricalData();
+        prefetchedHistorical = null;
+        ({ citiesData, empiresData } = await pending);
       } catch (err) {
         // eslint-disable-next-line no-console
         console.error('War Atlas: historical borders failed to load', err);
