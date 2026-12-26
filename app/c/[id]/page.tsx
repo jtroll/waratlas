@@ -18,6 +18,7 @@ import {
   importanceLabel,
 } from '@/lib/format';
 import { getSiteUrl } from '@/lib/site-url';
+import { formatWorldPopShare } from '@/lib/population';
 import { Wordmark } from '@/components/LoadingScreen';
 
 // ISR: the conflict dataset changes on deploy, not per request. Cache each
@@ -70,13 +71,11 @@ export async function generateMetadata({ params }: RouteProps): Promise<Metadata
       type: 'article',
       siteName: 'War Atlas',
       url: canonical,
-      images: ['/og-card.png'],
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
-      images: ['/og-card.png'],
     },
   };
 }
@@ -253,6 +252,15 @@ export default function ConflictPage({ params }: RouteProps) {
                     {hasRange ? 'estimated dead' : 'single estimate · no range published'}
                   </span>
                 </p>
+                {(() => {
+                  const popShare = formatWorldPopShare(conflict.casualties, conflict.startYear, conflict.casualtyRange);
+                  return popShare ? (
+                    <p className="font-mono" style={{ margin: '6px 0 0', fontSize: 11.5, color: 'var(--amber)' }}>
+                      {popShare}{' '}
+                      <span style={{ color: 'var(--ink-faint)' }}>· HYDE 3.3</span>
+                    </p>
+                  ) : null;
+                })()}
                 {hasRange && conflict.casualties != null && (
                   <p className="font-mono" style={{ margin: '6px 0 0', fontSize: 11, color: 'var(--ink-faint)' }}>
                     <span style={{ color: 'var(--ink-muted)', marginRight: 6 }}>HEADLINE</span>

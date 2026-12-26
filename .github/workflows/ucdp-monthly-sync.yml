@@ -1,0 +1,55 @@
+name: Monthly UCDP Conflict Refresh
+
+on:
+  schedule:
+    # Run on the 15th of each month at 06:00 UTC (after UCDP Candidate monthly release)
+    - cron: '0 6 15 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync-ucdp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NEXT_PUBLIC_MAPBOX_TOKEN: pk.ci-dummy-token-000000000000
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Sync ongoing conflicts from UCDP BRD + Candidate
+        run: python3 scripts/sync_ucdp.py
+
+      - name: Rebuild hashed data & verify invariants
+        run: |
+          npm run validate
+          npm run data
+          npm test
+
+      - name: Open Pull Request if data changed
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: 'data: monthly UCDP ongoing conflict refresh'
+          branch: automated/ucdp-monthly-sync
+          delete-branch: true
+          title: 'Monthly UCDP ongoing conflict refresh'
+          body: |
+            Automated refresh of ongoing armed conflict casualty ranges and active status from the official [Uppsala Conflict Data Program (UCDP)](https://ucdp.uu.se/downloads/) BRD and monthly Candidate datasets.
+
+            - Re-ran `npm run validate`, `npm run data`, and `npm test` cleanly.
+            - Review the diff in `data/conflicts.json` and `lib/generated/ucdp-sync.json`, then merge to publish.

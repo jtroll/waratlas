@@ -71,13 +71,11 @@ export async function generateMetadata({ params }: RouteProps): Promise<Metadata
       type: 'article',
       siteName: 'War Atlas',
       url: canonical,
-      images: ['/og-card.png'],
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
-      images: ['/og-card.png'],
     },
   };
 }

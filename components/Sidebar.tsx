@@ -217,7 +217,7 @@ function Sidebar({
             should never sit below the fold. Absence is stated, not hidden. */}
         <section className="py-5 hairline-b" aria-labelledby="sb-casualties">
           <h3 id="sb-casualties" className="eyebrow mb-1 m-0">Estimated casualties</h3>
-          <CasualtyRange casualties={c.casualties} range={c.casualtyRange} />
+          <CasualtyRange casualties={c.casualties} range={c.casualtyRange} year={c.startYear} />
         </section>
 
         {/* NARRATIVE */}

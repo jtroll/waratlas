@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import stats from '@/lib/generated/stats.json';
+import ucdpSync from '@/lib/generated/ucdp-sync.json';
 import { VERSION_LABEL } from '@/lib/version';
 import { useFocusTrap } from '@/lib/focus-trap';
 import { MAP_SHORTCUTS } from '@/lib/shortcuts';
@@ -118,9 +119,11 @@ export default function AboutModal({ open, onClose }: AboutModalProps) {
             <Aside>
               <strong>Version:</strong> {VERSION_LABEL} (see the{' '}
               <a href="/changelog" style={{ color: 'var(--indigo)' }}>changelog</a>).
-              Casualty figures for ongoing conflicts (Russo-Ukrainian War, Israel-Hamas War, Sudan
-              Conflict, Yemeni Civil War, Myanmar Civil War, and others) are point-in-time snapshots
-              and should be cross-checked against current reporting.
+              Ongoing conflicts (Russo-Ukrainian War, Gaza War, Sudan, Yemen, Myanmar, Amhara,
+              Sahel, and others) are refreshed monthly from official{' '}
+              <strong>UCDP v{ucdpSync.brdVersion}</strong>
+              {ucdpSync.candidateThrough ? ` + Candidate (through ${ucdpSync.candidateThrough})` : ''}.
+              Verify breaking events against current reporting before citing.
             </Aside>
           </Section>
 

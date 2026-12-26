@@ -54423,7 +54423,19 @@
     "casualties": 70000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kashmir_conflict",
     "importance": 4,
-    "description": "Ongoing insurgency in Indian-administered Kashmir involving separatist and militant groups since 1989."
+    "description": "Ongoing insurgency in Indian-administered Kashmir involving separatist and militant groups since 1989.",
+    "casualtyRange": {
+      "low": 19815,
+      "high": 70000,
+      "source": "Scholarly / UN estimates; UCDP v26.1 + Candidate (2026-11)",
+      "notes": "UCDP verified battle-related deaths since 1989. UCDP verified battle deaths (1989–2026): 20,235 (19,815–25,789)."
+    },
+    "sources": [
+      {
+        "label": "Uppsala Conflict Data Program (UCDP v26.1 + Candidate (2026-11))",
+        "url": "https://ucdp.uu.se/"
+      }
+    ]
   },
   {
     "id": "panama-invasion",
@@ -54810,7 +54822,19 @@
     "casualties": 500000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Somali_civil_war",
     "importance": 3,
-    "description": "Long-running civil war destabilizing Horn of Africa with failed state resulting."
+    "description": "Long-running civil war destabilizing Horn of Africa with failed state resulting.",
+    "casualtyRange": {
+      "low": 48385,
+      "high": 500000,
+      "source": "Scholarly / UN estimates; UCDP v26.1 + Candidate (2026-11)",
+      "notes": "UCDP verified state-based battle deaths since 1991; total toll including 1991–92 and 2011 famines is far higher. UCDP verified battle deaths (1991–2026): 52,578 (48,385–76,481)."
+    },
+    "sources": [
+      {
+        "label": "Uppsala Conflict Data Program (UCDP v26.1 + Candidate (2026-11))",
+        "url": "https://ucdp.uu.se/"
+      }
+    ]
   },
   {
     "name": "Djibouti Civil War",
@@ -57692,7 +57716,19 @@
     "description": "Ongoing Islamist insurgency in West Africa claiming thousands of lives through bombings, massacres, and abductions, particularly notable for the kidnapping of Chibok schoolgirls.",
     "hook": "Boko Haram's insurgency (2009-present) in northern Nigeria killed 40,000+, displaced 2+ million, and destabilized West Africa.",
     "narrative": "Boko Haram, an Islamic extremist group, emerged in northern Nigeria (2009) opposing Western education and demanding Islamic governance. The group conducted bombings, massacres, and kidnappings (notably 276 schoolgirls in 2014). Nigerian military response was brutal, with alleged extrajudicial killings. The conflict spread to Niger, Chad, and Cameroon. By 2023, Boko Haram fractured into splinter groups. Estimates: 40,000+ killed; 2+ million displaced; thousands of schoolchildren abducted.",
-    "significance": "Boko Haram showed how extremist ideologies could mobilize populations in economically marginalized regions. The group's kidnapping of schoolgirls created international outcry (Bring Back Our Girls movement). The conflict demonstrated state military's difficulty combating asymmetric terrorism in ungoverned spaces. The conflict destabilized the Sahel and fueled extremism across West Africa. Modern West Africa faces ongoing terrorism and state fragmentation linked to Boko Haram's conflicts."
+    "significance": "Boko Haram showed how extremist ideologies could mobilize populations in economically marginalized regions. The group's kidnapping of schoolgirls created international outcry (Bring Back Our Girls movement). The conflict demonstrated state military's difficulty combating asymmetric terrorism in ungoverned spaces. The conflict destabilized the Sahel and fueled extremism across West Africa. Modern West Africa faces ongoing terrorism and state fragmentation linked to Boko Haram's conflicts.",
+    "casualtyRange": {
+      "low": 30040,
+      "high": 350000,
+      "source": "Scholarly / UN estimates; UCDP v26.1 + Candidate (2026-11)",
+      "notes": "UCDP verified state-based battle deaths (JAS/Boko Haram & ISWAP); broader estimates including famine and displacement run higher. UCDP verified battle deaths (2009–2026): 32,618 (30,040–41,621)."
+    },
+    "sources": [
+      {
+        "label": "Uppsala Conflict Data Program (UCDP v26.1 + Candidate (2026-11))",
+        "url": "https://ucdp.uu.se/"
+      }
+    ]
   },
   {
     "name": "Lake Chad Crisis",
@@ -57998,14 +58034,20 @@
     "importance": 4,
     "description": "Ongoing civil war with international involvement resulting in humanitarian crisis and regional instability.",
     "casualtyRange": {
-      "low": 350000,
+      "low": 277367,
       "high": 620000,
-      "source": "Wikipedia: Syrian Civil War; SOHR",
-      "notes": "SOHR ~617,000 (2024); UN ~350,000 documented by 2021"
+      "source": "Wikipedia: Syrian Civil War; SOHR; UCDP v26.1 + Candidate (2026-11)",
+      "notes": "UCDP verified state-based battle deaths since 2011; broader SOHR/UN estimates including detention and non-state violence exceed 500,000. UCDP verified battle deaths (2011–2026): 287,894 (277,367–304,549)."
     },
     "hook": "Syrian uprising (2011) became a devastating civil war, killing 500,000+, displacing 13 million, and destabilizing the entire region.",
     "narrative": "Arab Spring protests reached Syria (March 2011) against President Bashar al-Assad's authoritarian rule. Assad's forces brutally suppressed protests, sparking armed rebellion. Civil war escalated into complex multi-sided conflict: government forces, various rebel factions, ISIS, Kurdish forces, and foreign interventions (Russia, Iran, US). The war devastated Syria: entire cities were destroyed, chemical weapons were used against civilians, civilians faced starvation, and millions fled as refugees. By 2023, the war continues with no resolution. Estimates: 500,000-600,000 dead; 13+ million displaced (refugees and internally displaced).",
-    "significance": "The Syrian civil war is the 21st century's deadliest conflict and shows how sectarian, geopolitical, and foreign interventions can escalate civil conflict. The war demonstrated Russia's willingness to militarily support autocratic allies. The war's refugee crisis (5+ million to Turkey, Lebanon, Jordan) destabilized neighboring countries and influenced European politics (resurgent right-wing movements blamed refugees). The war showed how barrel bombs, chemical weapons, and starvation can be used as weapons of war without international intervention. The humanitarian toll is catastrophic; reconstruction will take decades. The war's unresolved status (Assad nominally victorious but Syria fractured) shows that military victory doesn't restore state capacity or resolve underlying conflicts. Modern Syria remains a failed state."
+    "significance": "The Syrian civil war is the 21st century's deadliest conflict and shows how sectarian, geopolitical, and foreign interventions can escalate civil conflict. The war demonstrated Russia's willingness to militarily support autocratic allies. The war's refugee crisis (5+ million to Turkey, Lebanon, Jordan) destabilized neighboring countries and influenced European politics (resurgent right-wing movements blamed refugees). The war showed how barrel bombs, chemical weapons, and starvation can be used as weapons of war without international intervention. The humanitarian toll is catastrophic; reconstruction will take decades. The war's unresolved status (Assad nominally victorious but Syria fractured) shows that military victory doesn't restore state capacity or resolve underlying conflicts. Modern Syria remains a failed state.",
+    "sources": [
+      {
+        "label": "Uppsala Conflict Data Program (UCDP v26.1 + Candidate (2026-11))",
+        "url": "https://ucdp.uu.se/"
+      }
+    ]
   },
   {
     "id": "libyan-civil-war-2011",
@@ -58275,10 +58317,22 @@
       "Islamists"
     ],
     "partOf": [],
-    "casualties": 80000,
+    "casualties": 8399,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Mali_War",
     "importance": 5,
-    "description": "Ongoing conflict in Mali involving Tuareg separatists and Islamist insurgents, causing displacement and humanitarian crisis in Sahel region."
+    "description": "Ongoing conflict in Mali involving Tuareg separatists and Islamist insurgents, causing displacement and humanitarian crisis in Sahel region.",
+    "casualtyRange": {
+      "low": 8194,
+      "high": 11010,
+      "source": "UCDP v26.1 + Candidate (2026-11)",
+      "notes": "UCDP verified state-based battle-related deaths in Mali since 2012."
+    },
+    "sources": [
+      {
+        "label": "Uppsala Conflict Data Program (UCDP v26.1 + Candidate (2026-11))",
+        "url": "https://ucdp.uu.se/"
+      }
+    ]
   },
   {
     "id": "operation-pillar-defense",
@@ -58961,11 +59015,17 @@
     "importance": 3,
     "description": "Ongoing conflict with regional involvement creating humanitarian crisis in Middle East.",
     "casualtyRange": {
-      "low": 300000,
+      "low": 56057,
       "high": 500000,
-      "source": "Wikipedia: Yemeni Civil War (2014-present)",
-      "notes": "Direct deaths ~100k; indirect (famine, disease, infrastructure collapse) 200-400k. Ongoing humanitarian catastrophe."
-    }
+      "source": "Wikipedia: Yemeni Civil War (2014-present); UCDP v26.1 + Candidate (2026-11)",
+      "notes": "UCDP verified battle deaths since 2014; UN estimates including war-induced famine and disease exceed 375,000. UCDP verified battle deaths (2014–2026): 65,313 (56,057–96,999)."
+    },
+    "sources": [
+      {
+        "label": "Uppsala Conflict Data Program (UCDP v26.1 + Candidate (2026-11))",
+        "url": "https://ucdp.uu.se/"
+      }
+    ]
   },
   {
     "id": "libyan-civil-war-2014",
@@ -59071,10 +59131,22 @@
       "ISGS"
     ],
     "partOf": [],
-    "casualties": null,
+    "casualties": 14226,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Jihadist_insurgency_in_Burkina_Faso",
     "importance": 4,
-    "description": "JNIM and ISGS insurgency that has displaced millions and now controls large parts of rural Burkina Faso."
+    "description": "JNIM and ISGS insurgency that has displaced millions and now controls large parts of rural Burkina Faso.",
+    "casualtyRange": {
+      "low": 13461,
+      "high": 18628,
+      "source": "UCDP v26.1 + Candidate (2026-11)",
+      "notes": "UCDP verified state-based battle-related deaths in Burkina Faso."
+    },
+    "sources": [
+      {
+        "label": "Uppsala Conflict Data Program (UCDP v26.1 + Candidate (2026-11))",
+        "url": "https://ucdp.uu.se/"
+      }
+    ]
   },
   {
     "id": "diffa-insurgency",
@@ -59922,10 +59994,22 @@
       "Myanmar"
     ],
     "partOf": [],
-    "casualties": 10000,
+    "casualties": 12136,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/2021_Myanmar_coup_d%27%C3%A9tat_and_protests",
     "importance": 3,
-    "description": "Armed conflict following military coup against democratically elected government."
+    "description": "Armed conflict following military coup against democratically elected government.",
+    "casualtyRange": {
+      "low": 11521,
+      "high": 34024,
+      "source": "UCDP v26.1 + Candidate (2026-11)",
+      "notes": "UCDP verified state-based battle-related deaths across Myanmar's post-2021 civil war fronts."
+    },
+    "sources": [
+      {
+        "label": "Uppsala Conflict Data Program (UCDP v26.1 + Candidate (2026-11))",
+        "url": "https://ucdp.uu.se/"
+      }
+    ]
   },
   {
     "id": "operation-alula",
@@ -60035,15 +60119,15 @@
       "Russia"
     ],
     "partOf": [],
-    "casualties": 350000,
+    "casualties": 447998,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_War",
     "importance": 4,
     "description": "War between Russia and Ukraine that began with the annexation of Crimea and the war in Donbas in 2014 and escalated into the full-scale invasion of 2022.",
     "casualtyRange": {
-      "low": 250000,
-      "high": 450000,
-      "source": "UK Ministry of Defence & CSIS (2025); Mediazona/Meduza; UN OHCHR; President Zelensky (Dec 2024)",
-      "notes": "Ongoing since 2022 (conflict roots to 2014). Deaths, not total casualties. Military deaths: Russia ~150,000-250,000; Ukraine ~45,000-100,000 (contested, Zelensky cited ~43,000 killed in Dec 2024). Total casualties including the wounded exceed 1M for Russia and several hundred thousand for Ukraine. UN-verified civilian deaths ~14,000, believed to be an undercount. All figures are estimates and disputed."
+      "low": 385491,
+      "high": 670055,
+      "source": "UCDP v26.1 + Candidate (2026-11)",
+      "notes": "UCDP verified battle-related deaths since Feb 2022 (excluding unconfirmed losses and pre-2022 Donbas casualties)."
     },
     "hook": "Russia's 2022 invasion of Ukraine has killed hundreds of thousands of soldiers on both sides, displaced 8+ million people, and triggered the largest European war since 1945.",
     "narrative": "Russia invaded Ukraine (Feb 2022) seeking regime change and territorial control. Ukraine resisted fiercely; President Zelensky became a symbol of defiance. Atrocities emerged: Bucha massacre, Irpin killings, sexual violence. Russia withdrew from Kiev (March 2022) but consolidated control in Donbas. Artillery-heavy war of attrition followed. NATO supplied weapons; Ukraine received military aid worth tens of billions. By 2025, the war continued with no resolution. Casualty figures are contested, but every credible estimate finds Russian losses substantially higher than Ukrainian. Military deaths (distinct from total casualties, which also count the wounded) are put at roughly 150,000-250,000 for Russia (UK Ministry of Defence and CSIS, 2025) against roughly 45,000-100,000 for Ukraine (President Zelensky cited about 43,000 killed in December 2024; several Western estimates run higher). Counting the wounded, total casualties exceed one million for Russia and several hundred thousand for Ukraine. The UN has verified about 14,000 civilian deaths, with the true toll believed to be considerably higher. More than 8 million Ukrainians were displaced.",
@@ -60052,6 +60136,10 @@
       {
         "label": "Derived from HCED child battles; see Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_War"
+      },
+      {
+        "label": "Uppsala Conflict Data Program (UCDP v26.1 + Candidate (2026-11))",
+        "url": "https://ucdp.uu.se/"
       }
     ]
   },
@@ -60117,7 +60205,19 @@
     "casualties": 100000,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/2023_Sudan_conflict",
     "importance": 3,
-    "description": "Armed conflict between Sudanese Armed Forces and paramilitary Rapid Support Forces."
+    "description": "Armed conflict between Sudanese Armed Forces and paramilitary Rapid Support Forces.",
+    "casualtyRange": {
+      "low": 31948,
+      "high": 100000,
+      "source": "Scholarly / UN estimates; UCDP v26.1 + Candidate (2026-11)",
+      "notes": "UCDP verified battle-related deaths since Apr 2023; broader UN/academic estimates including famine and indirect deaths are substantially higher. UCDP verified battle deaths (2023–2026): 33,007 (31,948–39,573)."
+    },
+    "sources": [
+      {
+        "label": "Uppsala Conflict Data Program (UCDP v26.1 + Candidate (2026-11))",
+        "url": "https://ucdp.uu.se/"
+      }
+    ]
   },
   {
     "id": "war-in-amhara",
@@ -60138,10 +60238,22 @@
       "Fano militia"
     ],
     "partOf": [],
-    "casualties": null,
+    "casualties": 9397,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/War_in_Amhara",
     "importance": 4,
-    "description": "Insurgency by Amhara Fano militias against the federal government after the 2023 dissolution of regional special forces."
+    "description": "Insurgency by Amhara Fano militias against the federal government after the 2023 dissolution of regional special forces.",
+    "casualtyRange": {
+      "low": 7390,
+      "high": 28122,
+      "source": "UCDP v26.1 + Candidate (2026-11)",
+      "notes": "UCDP verified battle-related deaths in the Ethiopian federal–Fano conflict in Amhara."
+    },
+    "sources": [
+      {
+        "label": "Uppsala Conflict Data Program (UCDP v26.1 + Candidate (2026-11))",
+        "url": "https://ucdp.uu.se/"
+      }
+    ]
   },
   {
     "id": "gaza-war-2023",
@@ -60163,13 +60275,25 @@
       "Palestine"
     ],
     "partOf": [],
-    "casualties": 46000,
+    "casualties": 64276,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/2023_Israel%E2%80%93Hamas_war",
     "importance": 4,
     "description": "Major conflict triggered by Hamas attack on Israel and subsequent Israeli military campaign in Gaza, causing significant casualties and humanitarian crisis.",
     "hook": "Israel's 2023 war in Gaza following Hamas attack killed 40,000+ Palestinians, destroyed cities, and created humanitarian catastrophe.",
     "narrative": "Hamas launched surprise attack on Israel (Oct 7, 2023), killing 1,200 Israelis and taking hostages. Israel responded with massive airstrikes on Gaza, killing Palestinian civilians indiscriminately. Ground invasion followed; Israel conquered Gaza territory. The war devastated Gaza: 40,000+ Palestinians killed (mostly civilians); 2+ million displaced; cities destroyed; humanitarian system collapsed. International condemnation increased; ceasefire negotiations were prolonged.",
-    "significance": "The Gaza War showed the human cost of modern urban warfare. The conflict's death toll and humanitarian crisis created international outcry. Israel-Hamas conflict remains unresolved; Gaza's future status is contested. The war influenced global politics (protests, political divisions) and Israeli-Palestinian stalemate seems permanent. The war showed how occupied populations' desperate rebellion sparks disproportionate military response."
+    "significance": "The Gaza War showed the human cost of modern urban warfare. The conflict's death toll and humanitarian crisis created international outcry. Israel-Hamas conflict remains unresolved; Gaza's future status is contested. The war influenced global politics (protests, political divisions) and Israeli-Palestinian stalemate seems permanent. The war showed how occupied populations' desperate rebellion sparks disproportionate military response.",
+    "casualtyRange": {
+      "low": 63437,
+      "high": 65371,
+      "source": "UCDP v26.1 + Candidate (2026-11)",
+      "notes": "UCDP verified battle-related deaths since Oct 2023 (conservative floor relative to broader excess-mortality studies)."
+    },
+    "sources": [
+      {
+        "label": "Uppsala Conflict Data Program (UCDP v26.1 + Candidate (2026-11))",
+        "url": "https://ucdp.uu.se/"
+      }
+    ]
   },
   {
     "id": "venezuela-guyana-essequibo",
@@ -60237,19 +60361,31 @@
       "United States"
     ],
     "partOf": [],
-    "casualties": 5000,
+    "casualties": 3864,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Iran%E2%80%93Israel_conflict_(2024%E2%80%93present)",
     "importance": 4,
     "description": "Escalation of longstanding Iran-Israel tensions into direct military confrontation, including missile strikes and proxy warfare across the Middle East.",
     "hook": "Iran-Israel conflict (2024) escalated tensions between regional powers; Iran's missile attacks and Israeli retaliation raised nuclear war fears.",
     "narrative": "Following Hamas' October 2023 attack on Israel and Israel's Gaza invasion, Iran (Hamas supporter) and Israel entered direct conflict (April 2024). Iran launched 300+ drones and missiles at Israel; most were intercepted. Israel struck Iranian military targets. Escalation raised fears of wider regional war and nuclear confrontation. As of 2024, tensions remain high with ongoing threats of further attacks. Limited direct combat deaths but enormous symbolic significance.",
-    "significance": "The 2024 conflict marked Iran-Israel tensions' escalation from proxy wars to direct military exchanges. It demonstrated international weapons systems' sophistication (air defenses). The conflict raised fears of wider Middle Eastern war involving US, Israel, Iran, and potentially nuclear weapons. The conflict's resolution remains uncertain; de-escalation is unclear. Modern Middle East geopolitics are shaped by Iran-Israel antagonism; nuclear weapons make direct conflict catastrophic."
+    "significance": "The 2024 conflict marked Iran-Israel tensions' escalation from proxy wars to direct military exchanges. It demonstrated international weapons systems' sophistication (air defenses). The conflict raised fears of wider Middle Eastern war involving US, Israel, Iran, and potentially nuclear weapons. The conflict's resolution remains uncertain; de-escalation is unclear. Modern Middle East geopolitics are shaped by Iran-Israel antagonism; nuclear weapons make direct conflict catastrophic.",
+    "casualtyRange": {
+      "low": 3850,
+      "high": 4183,
+      "source": "UCDP v26.1 + Candidate (2026-11)",
+      "notes": "UCDP verified battle-related deaths in direct Iran–Israel / regional hostilities."
+    },
+    "sources": [
+      {
+        "label": "Uppsala Conflict Data Program (UCDP v26.1 + Candidate (2026-11))",
+        "url": "https://ucdp.uu.se/"
+      }
+    ]
   },
   {
     "id": "second-lebanon-war-2024",
     "name": "Israel-Lebanon War (2024)",
     "startYear": 2024,
-    "endYear": 2024,
+    "endYear": null,
     "coordinates": [
       35.5,
       33.85
@@ -60264,10 +60400,22 @@
       "Lebanon"
     ],
     "partOf": [],
-    "casualties": 4000,
+    "casualties": 9301,
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Israel%E2%80%93Hezbollah_conflict_(2023%E2%80%932024)",
     "importance": 3,
-    "description": "Israeli military campaign against Hezbollah in Lebanon following cross-border escalation."
+    "description": "Israeli military campaign against Hezbollah in Lebanon following cross-border escalation.",
+    "casualtyRange": {
+      "low": 8943,
+      "high": 10180,
+      "source": "UCDP v26.1 + Candidate (2026-11)",
+      "notes": "UCDP verified Israel–Hezbollah battle-related deaths since 2024."
+    },
+    "sources": [
+      {
+        "label": "Uppsala Conflict Data Program (UCDP v26.1 + Candidate (2026-11))",
+        "url": "https://ucdp.uu.se/"
+      }
+    ]
   },
   {
     "id": "battle-of-ndondakusuka",

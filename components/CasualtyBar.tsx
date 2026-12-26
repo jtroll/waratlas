@@ -2,6 +2,7 @@
 
 import { Conflict } from '@/lib/types';
 import { formatCasualties as fmt } from '@/lib/format';
+import { formatWorldPopShare } from '@/lib/population';
 
 /**
  * CasualtyRange — bespoke microvisualization.
@@ -30,6 +31,9 @@ interface CasualtyRangeProps {
     source?: string;
     notes?: string;
   };
+  /** Start year of the conflict — when provided, displays deaths as a share
+   *  of contemporary global population (HYDE 3.3) when ≥ 0.01%. */
+  year?: number;
   /** Render the big formatted lo–hi label above the chart? Off by default
    *  in compact contexts (e.g. mobile cards) where the parent already shows
    *  the casualty headline. */
@@ -68,6 +72,7 @@ const WHISKER = 'color-mix(in oklch, var(--vermilion) 90%, transparent)';
 export function CasualtyRange({
   casualties,
   range,
+  year,
   showHeadline = true,
 }: CasualtyRangeProps) {
   if (casualties == null && !range) {
@@ -85,26 +90,39 @@ export function CasualtyRange({
   const hasRange = !!range && hi > lo;
   const point = casualties ?? (!hasRange ? lo : null);
   const pointPct = point != null && point > 0 ? pct(point) : null;
+  const popShare = year !== undefined ? formatWorldPopShare(casualties, year, range) : null;
 
   return (
     <div className="pt-1">
       {showHeadline && (
-        <div className="flex items-baseline gap-2 mb-3.5">
-          <div
-            className="font-display tabular-nums text-wars-text"
-            style={{ fontSize: 28, lineHeight: 1, letterSpacing: '-0.018em' }}
-          >
-            {hasRange ? (
-              <>
-                {fmt(lo)}
-                <span className="text-wars-muted mx-1.5" style={{ fontWeight: 300 }}>–</span>
-                {fmt(hi)}
-              </>
-            ) : (
-              fmt(point ?? lo)
-            )}
+        <div className="mb-3.5">
+          <div className="flex items-baseline gap-2">
+            <div
+              className="font-display tabular-nums text-wars-text"
+              style={{ fontSize: 28, lineHeight: 1, letterSpacing: '-0.018em' }}
+            >
+              {hasRange ? (
+                <>
+                  {fmt(lo)}
+                  <span className="text-wars-muted mx-1.5" style={{ fontWeight: 300 }}>–</span>
+                  {fmt(hi)}
+                </>
+              ) : (
+                fmt(point ?? lo)
+              )}
+            </div>
+            <span className="eyebrow ml-auto">{hasRange ? 'published range' : 'single estimate'}</span>
           </div>
-          <span className="eyebrow ml-auto">{hasRange ? 'published range' : 'single estimate'}</span>
+          {popShare && (
+            <p
+              className="font-mono text-mono m-0 mt-1.5"
+              style={{ color: 'var(--amber)' }}
+              title="Share of estimated contemporary global population (HYDE 3.3 / UN WPP)"
+            >
+              {popShare}
+              <span className="text-wars-faint ml-2">HYDE 3.3</span>
+            </p>
+          )}
         </div>
       )}
 
