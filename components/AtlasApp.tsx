@@ -221,7 +221,7 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
           const targetId = resolveConflictId(initialHash.conflictId);
           const target = list.find(c => c.id === targetId);
           if (target) {
-            initialYear = target.startYear;
+            if (initialHash.year === null) initialYear = target.startYear;
             setSelectedEmpire(null);
             setSelectedConflict(target);
             setSidebarOpen(true);
@@ -1446,19 +1446,21 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
           />
 
           {/* Embed pop-out chip — lets iframe readers jump straight to the
-              full atlas preserving the current sanitized hash state. */}
-          {embed && !previousSelection && (
+              full atlas preserving the current sanitized hash state. Placed to
+              the left of the Filter pill on desktop (so it never collides with
+              EraPanel on the top-left) and hidden while a side panel is open. */}
+          {embed && !previousSelection && !panelOpen && (
             <div data-avoid="wrap" style={{ display: 'contents' }}>
               <a
                 href={`/${buildHash(
                   renderYear,
                   selectedConflict?.id ?? null,
-                  selectedConflict ? null : selectedEmpire?.id ?? null,
+                  null,
                   { exhibitId: exhibitForHash, camera: cameraRef.current },
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-ui inline-flex absolute top-[62px] left-6 z-20 items-center gap-1.5 h-8 px-3 hover:text-wars-text transition-colors"
+                className="font-ui inline-flex absolute top-[60px] left-3 sm:top-[62px] sm:left-auto sm:right-[330px] z-30 items-center gap-1.5 h-8 px-3 hover:text-wars-text transition-colors"
                 style={{
                   fontSize: 11,
                   letterSpacing: '0.04em',
@@ -1565,6 +1567,7 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
         // edge as the chrome cluster shrinks to zero.
         chromeHidden={chromeHidden}
         tourOpen={tourOpen}
+        panelOpen={panelOpen}
       />
 
       {/* On-map conflict callouts. Suppressed in hidden-chrome mode (`t` key)

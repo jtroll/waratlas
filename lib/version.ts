@@ -9,6 +9,6 @@ import pkg from '../package.json';
  * - RELEASE_DATE is the human-readable month of the current release.
  */
 export const ATLAS_VERSION: string = pkg.version;
-export const DATA_REVISION = 'r16';
+export const DATA_REVISION = 'r17';
 export const RELEASE_DATE = 'December 2026';
 export const VERSION_LABEL = `v${ATLAS_VERSION} · ${DATA_REVISION} · ${RELEASE_DATE}`;

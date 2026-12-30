@@ -132,8 +132,12 @@ function YearLedger({ year, events, onConflictClick, onShowAll, bottom, left = 2
       // (the page measures it) and stop short of the Export button, or of
       // the open side panel.
       ref={wrapRef}
-      className={`ledger-wrap absolute z-30 pointer-events-none right-3 ${panelOpen ? 'sm:right-[484px]' : ''}`}
-      style={{ bottom, left, ...(panelOpen ? {} : { ['--ledger-right' as string]: `${right}px` }) }}
+      className="ledger-wrap absolute z-30 pointer-events-none right-3"
+      style={{
+        bottom,
+        left,
+        ['--ledger-right' as string]: `${panelOpen ? Math.max(right, 484) : right}px`,
+      }}
     >
       <style>{`
         @keyframes ledger-fade { from { opacity: 0; } to { opacity: 1; } }

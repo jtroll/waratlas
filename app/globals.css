@@ -363,11 +363,11 @@ input, button, select, [data-mono], .mono, .tabular {
   margin: 0 24px 0 0 !important;
 }
 @media (max-width: 639px) {
-  /* Mobile: ExportMenu is hidden (md:block), so the chip only needs
-   * to clear the Timeline (~120px) + tab dock (46px) + safe-area.
-   * Editorial right margin on mobile is right-3 (12px). */
+  /* Mobile: clear the Timeline + speed row + tab dock + safe-area cleanly
+   * so the (i) attribution button is visible and tappable. */
   .mapboxgl-ctrl-bottom-right {
-    bottom: calc(170px + env(safe-area-inset-bottom, 0px)) !important;
+    bottom: calc(216px + env(safe-area-inset-bottom, 0px)) !important;
+    z-index: 25 !important;
   }
   .mapboxgl-ctrl-bottom-right .mapboxgl-ctrl {
     margin: 0 12px 0 0 !important;

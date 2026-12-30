@@ -1290,9 +1290,11 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
     if (year === lastEmpireYearRef.current) return;
     lastEmpireYearRef.current = year;
 
-    // Filter empires to only show ones active at the current year
-    // Each empire fades in/out over ~20 year transitions
-    const FADE = 20;
+    // Era-scaled fade window: ancient empires fade gracefully over 20 years,
+    // early modern over 5 years, and from 1900 onward borders snap cleanly to
+    // exact historical years so postwar states (e.g. Pakistan 1947, Israel 1948)
+    // never bleed into 1942 and colonial borders never linger after decolonization.
+    const FADE = year >= 1900 ? 0 : year >= 1500 ? 5 : 20;
 
     // We use a filter + opacity approach: filter to empires that overlap
     // the current year (with fade buffer), and set opacity based on how
@@ -1335,25 +1337,21 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
     if (m.getLayer('empire-border-selected')) m.setFilter('empire-border-selected', filter);
 
     // Opacity: full (1.0) within the empire's actual span, fading in/out
-    // for FADE years before/after. This way an empire of duration 3 still
-    // shows at full opacity throughout its actual existence.
-    //
-    // - year < startYear - FADE: not visible (filtered out)
-    // - startYear - FADE <= year < startYear: fading in (0 → 1)
-    // - startYear <= year <= endYear: full opacity (1)
-    // - endYear < year <= endYear + FADE: fading out (1 → 0)
-    // - year > endYear + FADE: not visible (filtered out)
-    const opacityExpr: mapboxgl.ExpressionSpecification = [
-      'case',
-      // Fade in: year is in (startYear-FADE, startYear)
-      ['<', year, ['get', 'startYear']],
-        ['max', 0, ['/', ['-', year, ['-', ['get', 'startYear'], FADE]], FADE]],
-      // Fade out: year is in (endYear, endYear+FADE)
-      ['>', year, ['get', 'endYear']],
-        ['max', 0, ['/', ['-', ['+', ['get', 'endYear'], FADE], year], FADE]],
-      // Default: within the empire's span — full opacity
-      1,
-    ];
+    // for FADE years before/after (or exact step when FADE === 0).
+    const opacityExpr: mapboxgl.ExpressionSpecification | null = FADE > 0
+      ? [
+          'case',
+          ['<', year, ['get', 'startYear']],
+            ['max', 0, ['/', ['-', year, ['-', ['get', 'startYear'], FADE]], FADE]],
+          ['>', year, ['get', 'endYear']],
+            ['max', 0, ['/', ['-', ['+', ['get', 'endYear'], FADE], year], FADE]],
+          1,
+        ]
+      : null;
+    const withFade = (
+      expr: mapboxgl.ExpressionSpecification | number,
+    ): mapboxgl.ExpressionSpecification | number =>
+      opacityExpr ? ['*', opacityExpr, expr] : expr;
 
     // Editorial fill opacity (step 7) — 28% base, bumped to 40% on hover and
     // 44% on selected. Hover/selected boost is via feature-state, which only
@@ -1392,17 +1390,18 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
       1.2,
     ];
 
-    m.setPaintProperty('empire-fill', 'fill-opacity', ['*', opacityExpr, hoverBoost]);
-    m.setPaintProperty('empire-border-solid', 'line-opacity', ['*', opacityExpr, lineHoverBoost]);
+    m.setPaintProperty('empire-fill', 'fill-opacity', withFade(hoverBoost));
+    m.setPaintProperty('empire-border-solid', 'line-opacity', withFade(lineHoverBoost));
     m.setPaintProperty('empire-border-solid', 'line-width', lineWidthBoost);
-    m.setPaintProperty('empire-border-dashed', 'line-opacity', ['*', opacityExpr, dashedHoverBoost]);
+    m.setPaintProperty('empire-border-dashed', 'line-opacity', withFade(dashedHoverBoost));
     m.setPaintProperty('empire-border-dashed', 'line-width', dashedWidthBoost);
-    m.setPaintProperty('empire-label', 'text-opacity', ['*', opacityExpr, 0.8]);
+    m.setPaintProperty('empire-label', 'text-opacity', withFade(0.8));
     if (m.getLayer('empire-border-selected')) {
-      m.setPaintProperty('empire-border-selected', 'line-opacity', [
-        '*', opacityExpr,
-        ['case', ['boolean', ['feature-state', 'selected'], false], 0.6, 0],
-      ]);
+      m.setPaintProperty(
+        'empire-border-selected',
+        'line-opacity',
+        withFade(['case', ['boolean', ['feature-state', 'selected'], false], 0.6, 0]),
+      );
     }
     }
 

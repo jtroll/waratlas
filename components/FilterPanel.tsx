@@ -185,7 +185,7 @@ function FilterPanel({
       // stacking context, so while the mobile sheet is open it is raised
       // above the Timeline (z-30) and the map chrome; the dock (z-30) is
       // left uncovered by the scrim.
-      className={`absolute top-2 right-[100px] sm:top-[62px] sm:right-[74px] ${open ? 'z-50' : 'z-30'} sm:z-20 pointer-events-auto`}
+      className={`absolute top-2 right-[100px] sm:top-[62px] sm:right-[74px] ${open ? 'z-50' : 'z-40'} sm:z-20 pointer-events-auto`}
       style={{ width: 'auto' }}
     >
       {/* Range-input styling can't be done inline (pseudo-elements). */}

@@ -179,7 +179,7 @@ export function CasualtyRange({
         {/* point estimate notch + value label */}
         {pointPct != null && point != null && (
           <div
-            className="absolute top-[14px] h-8 w-px bg-wars-text"
+            className="absolute top-[14px] h-5 w-px bg-wars-text"
             style={{ left: `${pointPct}%` }}
           >
             <div

@@ -78,6 +78,40 @@ export default function ChangelogPage() {
 
         {/* ───── Entries (newest first) ───── */}
 
+        <Entry date="30 Dec 2026" tag="v0.3.2 · r17 · border accuracy & visual craft">
+          <p>
+            Six historical empire border upgrades from the Seshat / Cliopatria
+            dataset and a visual craft polish pass across desktop, mobile, and
+            embedded views.
+          </p>
+          <ul>
+            <li>
+              <strong>Higher-accuracy historical borders (r17).</strong>{' '}
+              Upgraded six polities from approximate dashed outlines to
+              scholarly Cliopatria / Seshat solid borders — Qin Dynasty,
+              Western Roman Empire, Neo-Assyrian Empire, Neo-Babylonian Empire,
+              Majapahit Empire, and Durrani Empire (bringing the atlas to 220
+              solid-bordered polities, with zero vertex-dropping simplification).
+            </li>
+            <li>
+              <strong>No anachronistic modern states.</strong> Scaled border
+              fade windows by era (20 years before 1500, 5 years for 1500–1899,
+              and exact year boundaries from 1900 onward) so 20th-century states
+              no longer appear before independence or linger after dissolution.
+            </li>
+            <li>
+              <strong>Clean sidebar, top bar, and mobile spacing.</strong>{' '}
+              Shifted the top bar and year ledger clear of the open side panel,
+              deepened the top header gradient so tallies stay legible over
+              bright borders, moved the <code>/embed</code> pop-out link clear
+              of the era caption, fixed the mobile Filter button tap target and
+              Mapbox attribution clearance, tightened the casualty scale stem,
+              and honored explicit <code>#year=</code> deep links alongside{' '}
+              <code>#conflict=</code>.
+            </li>
+          </ul>
+        </Entry>
+
         <Entry date="26 Dec 2026" tag="v0.3.1 · security hardening">
           <p>
             A security and AI-threat hardening pass across dependencies, HTTP

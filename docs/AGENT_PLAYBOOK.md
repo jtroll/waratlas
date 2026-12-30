@@ -20,6 +20,10 @@ Every automated, scheduled, or long-running agent working on `jtroll/waratlas` *
   - For **empire border changes**: include side-by-side optical map renders (before vs. after, plus zoomed seam detail if relevant) so the maintainer can verify visual accuracy before approving.
   - For **copy / data changes**: include a short plain-English summary of what changed and why, with citations.
 
+### Reporting to the Maintainer
+- **The maintainer is a design director, not an engineer.** Write every report, PR summary, and check-in in **short, natural everyday English**—no internal code identifiers, file paths, or engineering jargon unless essential.
+- **Keep it scannable and visual-first:** Lead with images/screenshots and brief bullets so suggestions can be reviewed quickly without dropping crucial context.
+
 ### Cartographic Integrity (Borders)
 - **Zero vertex-dropping simplification:** NEVER run Douglas-Peucker, Visvalingam, Mapshaper `-simplify`, or any vertex-dropping pass on `data/empires.json`. Keep source polygons at full vertex precision on disk (`scripts/build-data.mjs` already performs verified lossless-vertex 4-decimal rounding on emitted `public/data/empires.*.json`).
 - **Solid vs. dashed honesty:** Only `accurate: true && polityType === 'state'` earns `borderStyle: 'solid'`. Tributary networks, confederations, cultures, nomadic ranges, chiefdoms, and approximate shapes stay `dashed`.

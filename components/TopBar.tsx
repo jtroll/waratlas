@@ -39,6 +39,10 @@ interface TopBarProps {
   /** While the guided tour is open the `?` shortcut is ignored so the tour's
    *  own keyboard handling isn't fought over. */
   tourOpen?: boolean;
+  /** A right-side panel (conflict sidebar or empire panel, 460px on desktop)
+   *  is open: shift the top bar's right edge clear of it so tallies and chrome
+   *  buttons never clip underneath. */
+  panelOpen?: boolean;
 }
 
 /* ─────────────────────────────────────────────────────────────
@@ -133,6 +137,7 @@ function TopBar({
   minYear,
   chromeHidden = false,
   tourOpen = false,
+  panelOpen = false,
 }: TopBarProps) {
   const isLive = Math.round(currentYear) >= new Date().getFullYear() - 1;
   const [showInfo, setShowInfo] = useState(false);
@@ -215,17 +220,18 @@ function TopBar({
   return (
     <div
       data-avoid
-      className="absolute top-0 left-0 right-0 z-30 pointer-events-none"
+      className={`absolute top-0 left-0 ${panelOpen ? 'right-0 sm:right-[460px]' : 'right-0'} z-30 pointer-events-none transition-[right] duration-200`}
       style={{
         background:
-          'linear-gradient(to bottom, oklch(0.16 0.012 250 / 0.85), oklch(0.16 0.012 250 / 0))',
+          'linear-gradient(to bottom, rgba(6, 9, 15, 0.94) 0%, rgba(6, 9, 15, 0.78) 65%, rgba(6, 9, 15, 0) 100%)',
+        paddingBottom: 14,
       }}
     >
       <div className="flex items-center justify-between px-3 sm:px-6 py-2 sm:py-3.5 gap-3 sm:gap-4">
         {/* ─ Wordmark + tagline ─ */}
         <div className="pointer-events-auto flex items-center sm:items-baseline gap-2 sm:gap-3.5 min-w-0 flex-1">
           <h1
-            className="font-display"
+            className="font-display flex-shrink-0"
             style={{
               margin: 0,
               fontSize: 22,
@@ -242,12 +248,12 @@ function TopBar({
 
           <span
             aria-hidden
-            className="hidden sm:inline-block"
+            className={panelOpen ? 'hidden 2xl:inline-block' : 'hidden sm:inline-block'}
             style={{ height: 14, width: 1, background: 'var(--rule-strong)' }}
           />
 
           <span
-            className="font-display italic text-wars-muted hidden md:inline truncate"
+            className={`font-display italic text-wars-muted truncate ${panelOpen ? 'hidden 2xl:inline' : 'hidden md:inline'}`}
             style={{ fontSize: 12, letterSpacing: '0.005em' }}
           >
             An interactive cartography of thousands of named wars across human history
@@ -276,11 +282,11 @@ function TopBar({
         </div>
 
         {/* ─ Stats + chrome ─ */}
-        <div className="pointer-events-auto flex items-center gap-5 sm:gap-6 flex-shrink-0">
+        <div className="pointer-events-auto flex items-center gap-4 sm:gap-5 flex-shrink-0">
           {/* Active conflicts — rendered at 0 too ("0 active") so the list
               panel's quiet-moment empty state stays reachable. */}
           <Tally
-            className="hidden sm:flex"
+            className={panelOpen ? 'hidden lg:flex' : 'hidden sm:flex'}
             value={String(activeCount)}
             label="active"
             color={activeCount > 0 ? 'var(--vermilion)' : 'var(--ink-faint)'}
@@ -288,13 +294,17 @@ function TopBar({
             onClick={onShowAllConflicts}
           />
 
-          <Tally className="hidden md:flex" value={totalCount.toLocaleString()} label="mapped" />
+          <Tally
+            className={panelOpen ? 'hidden lg:flex' : 'hidden md:flex'}
+            value={totalCount.toLocaleString()}
+            label="mapped"
+          />
 
           {/* Deaths this year — a per-year share, not the summed totals of
               everything active (which made 1939–45 all read ~170M). */}
           {thisYearFigure && (
             <Tally
-              className="hidden lg:flex"
+              className={panelOpen ? 'hidden xl:flex' : 'hidden lg:flex'}
               value={thisYearFigure}
               label="deaths this year"
               title={`Deaths attributed to ${formatYear(currentYear)}. ${METHOD_NOTE}`}
@@ -303,7 +313,7 @@ function TopBar({
 
           {cumulativeFigure && (
             <Tally
-              className="hidden xl:flex"
+              className={panelOpen ? 'hidden 2xl:flex' : 'hidden xl:flex'}
               value={cumulativeFigure}
               label={`cumulative · ${sinceLabel}`}
               title={`Running total of attributed deaths from ${formatYear(minYear)} through ${formatYear(currentYear)}. ${METHOD_NOTE}`}
