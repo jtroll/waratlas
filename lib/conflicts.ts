@@ -322,7 +322,9 @@ function toActive(c: Conflict, currentYear: number, fadeDimming: number): Active
   const span = (c.endYear ?? currentYear) - c.startYear;
   const importanceScore = span > ERA_SCALE_YEARS
     ? c.importance * 20 - 40
-    : c.importance * 20;
+    : span > 100
+      ? c.importance * 20 - 15
+      : c.importance * 20;
 
   // Active conflicts get a large priority boost so they always render on top
   const displayPriority =

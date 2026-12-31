@@ -26,6 +26,10 @@ interface Props {
   onSelectConflict?: (conflictId: string) => void;
   /** Open an empire's panel when a stop carries `empireId`. Optional. */
   onSelectEmpire?: (empireId: string) => void;
+  /** External pause signal (incremented when the user drags/zooms the map
+   *  or scrubs the timeline) so the tour never yanks the camera or year out
+   *  from under active exploration. */
+  userInteractNonce?: number;
 }
 
 /* ─────────────────────────────────────────────────────────────
@@ -52,6 +56,7 @@ function OpeningTour({
   onFlyToBbox,
   onSelectConflict,
   onSelectEmpire,
+  userInteractNonce = 0,
 }: Props) {
   const exhibit = getExhibit(exhibitId) ?? getExhibit(DEFAULT_EXHIBIT_ID)!;
   const STOPS = exhibit.stops;
@@ -67,6 +72,7 @@ function OpeningTour({
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const cardRef = useRef<HTMLDivElement | null>(null);
   const nextRef = useRef<HTMLButtonElement | null>(null);
+  const prevInteractNonceRef = useRef(userInteractNonce);
 
   // Restart from the first stop when the tour opens or switches exhibit.
   useEffect(() => {
@@ -74,6 +80,14 @@ function OpeningTour({
     setIndex(0);
     setPaused(false);
   }, [open, exhibit.id]);
+
+  // If the user manually interacts with the map or timeline while the tour
+  // is open, pause auto-advance so the 12s timer never hijacks their focus.
+  useEffect(() => {
+    if (userInteractNonce === prevInteractNonceRef.current) return;
+    prevInteractNonceRef.current = userInteractNonce;
+    if (open) setPaused(true);
+  }, [open, userInteractNonce]);
 
   // Seek to current stop's year whenever we change stops. The intro stop's
   // year is null (sentinel) — don't move the timeline for that one so the

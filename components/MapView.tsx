@@ -40,10 +40,21 @@ interface MapViewProps {
   /** Camera the map is CREATED with (a `lat/lon/zoom` deep link). Read once
    *  at construction, so it lands before any conflict / empire fly-to. */
   initialCamera?: CameraState | null;
+  /** When true, lock the camera against accidental scroll-wheel/double-click
+   *  zooming and automatic fly-to transitions so users can watch one region
+   *  undisturbed over centuries. */
+  viewLocked?: boolean;
+  /** Fires on user-initiated map drag or zoom (not programmatic easeTo), so
+   *  the page can pause any active tour auto-advance. */
+  onUserInteract?: () => void;
+  /** Fires when the user clicks empty map space (no conflict dot, city dot,
+   *  or empire polygon hit). Used to dismiss dot-selected callouts. */
+  onEmptyClick?: () => void;
 }
 
 export interface FlyToOptions {
-  /** Target zoom. Default: max(current zoom, 4). */
+  /** Target zoom. Default: preserve current zoom when already zoomed in,
+   *  or ease to 4 from world view. */
   zoom?: number;
   /** Animation length in ms (default 900). */
   duration?: number;
@@ -56,6 +67,8 @@ export interface FlyToConflictOptions extends FlyToOptions {
   /** When true, always fly. When false (default) only fly if the point is
    *  outside the visible viewport (`inset` shrinks that viewport). */
   pan?: boolean;
+  /** Preserve the user's current zoom level (pan only, never zoom in/out). */
+  preserveZoom?: boolean;
   /** Viewport insets in px (panels covering the map) used for the
    *  visibility check and to offset the target. */
   inset?: { top?: number; right?: number; bottom?: number; left?: number };
@@ -82,6 +95,10 @@ export interface MapViewHandle {
   flyToConflict: (conflict: Conflict, opts?: FlyToConflictOptions) => boolean;
   /** Is the point inside the (inset) visible viewport? */
   isInView: (lngLat: [number, number], inset?: FlyToConflictOptions['inset']) => boolean;
+  /** Does a geographic [minLon, minLat, maxLon, maxLat] bbox overlap the
+   *  current visible map bounds? Used to avoid zooming out to world view
+   *  when inspecting a global empire already visible in the user's region. */
+  bboxIntersectsView: (bbox: [number, number, number, number]) => boolean;
   /** Full-geometry bbox of an empire (available once empires.json loaded). */
   getEmpireBbox: (id: string) => [number, number, number, number] | undefined;
   /** Feature properties of an empire by id (for selecting from a deep link). */
@@ -324,6 +341,9 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
     selectedEmpireId,
     onHistoricalLoad,
     initialCamera,
+    viewLocked = false,
+    onUserInteract,
+    onEmptyClick,
   },
   ref
 ) {
@@ -341,6 +361,12 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
   useEffect(() => { onConflictStackClickRef.current = onConflictStackClick; }, [onConflictStackClick]);
   const onMapMoveRef = useRef(onMapMove);
   useEffect(() => { onMapMoveRef.current = onMapMove; }, [onMapMove]);
+  const onUserInteractRef = useRef(onUserInteract);
+  useEffect(() => { onUserInteractRef.current = onUserInteract; }, [onUserInteract]);
+  const onEmptyClickRef = useRef(onEmptyClick);
+  useEffect(() => { onEmptyClickRef.current = onEmptyClick; }, [onEmptyClick]);
+  const viewLockedRef = useRef(viewLocked);
+  viewLockedRef.current = viewLocked;
   // Non-blocking notices. bordersError: cities/empires fetch failed (the
   // conflict dots still render); tileError: Mapbox rejected the token.
   const [bordersError, setBordersError] = useState<string | null>(null);
@@ -396,6 +422,25 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
     currentYearRef.current = currentYear;
   }, [currentYear]);
 
+  // Toggle Mapbox's wheel/double-click/box/pinch zoom handlers when viewLocked
+  // changes so users watching one region over centuries aren't knocked off
+  // their framing by stray trackpad scrolls or rapid clicks.
+  useEffect(() => {
+    const m = map.current;
+    if (!m) return;
+    if (viewLocked) {
+      m.scrollZoom.disable();
+      m.doubleClickZoom.disable();
+      m.boxZoom.disable();
+      m.touchZoomRotate.disable();
+    } else {
+      m.scrollZoom.enable();
+      m.doubleClickZoom.enable();
+      m.boxZoom.enable();
+      m.touchZoomRotate.enable();
+    }
+  }, [viewLocked, mapLoaded]);
+
   useImperativeHandle(ref, () => ({
     project: (lngLat: [number, number]) => {
       if (!map.current) return null;
@@ -415,7 +460,7 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
     },
     flyToBbox: (bbox, opts) => {
       const m = map.current;
-      if (!m) return;
+      if (!m || viewLockedRef.current) return;
       const isMobile = typeof window !== 'undefined' && window.innerWidth < 640;
       // Default padding pushes the focal region above the bottom-anchored
       // tour card. Mobile uses a lighter bottom padding than before — heavy
@@ -439,6 +484,7 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
         window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
       );
       const run = () => {
+        if (viewLockedRef.current) return;
         try {
           const cam = m.cameraForBounds(bounds, { padding, maxZoom });
           if (cam) {
@@ -463,12 +509,14 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
     },
     flyTo: (lngLat, opts) => {
       const m = map.current;
-      if (!m) return;
+      if (!m || viewLockedRef.current) return;
       const run = () => {
+        if (viewLockedRef.current) return;
         try {
+          const current = m.getZoom();
           m.easeTo({
             center: lngLat,
-            zoom: opts?.zoom ?? Math.max(m.getZoom(), 4),
+            zoom: opts?.zoom ?? (current >= 2.8 ? current : 4),
             duration: REDUCED_MOTION() ? 0 : opts?.duration ?? 900,
             offset: opts?.offset ?? [0, 0],
             essential: false,
@@ -482,9 +530,26 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
       else m.once('idle', run);
     },
     isInView: (lngLat, inset) => isInView(map.current, lngLat, inset),
-    flyToConflict: (conflict, opts) => {
+    bboxIntersectsView: (bbox) => {
       const m = map.current;
       if (!m) return false;
+      try {
+        const b = m.getBounds();
+        if (!b) return false;
+        const [minLon, minLat, maxLon, maxLat] = bbox;
+        return (
+          maxLon >= b.getWest() &&
+          minLon <= b.getEast() &&
+          maxLat >= b.getSouth() &&
+          minLat <= b.getNorth()
+        );
+      } catch {
+        return false;
+      }
+    },
+    flyToConflict: (conflict, opts) => {
+      const m = map.current;
+      if (!m || viewLockedRef.current) return false;
       const inset = opts?.inset ?? {};
       const visible = isInView(m, conflict.coordinates, inset);
       if (!opts?.pan && visible) return false;
@@ -495,10 +560,13 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
         ((inset.top ?? 0) - (inset.bottom ?? 0)) / 2,
       ];
       const current = m.getZoom();
-      // Never zoom out below the current zoom; an off-screen point is
-      // simply centred at the current zoom (or 4, whichever is larger).
-      const zoom = opts?.zoom ?? Math.max(current, 4);
+      // Preserve the user's chosen zoom level when nudging an on-map click
+      // clear of the sidebar (or whenever they've already zoomed into a
+      // region, >= 2.8). Only zoom in to 4 when navigating from world view.
+      const keepZoom = opts?.preserveZoom ?? (!opts?.pan || current >= 2.8);
+      const zoom = opts?.zoom ?? (keepZoom ? current : Math.max(current, 4));
       const run = () => {
+        if (viewLockedRef.current) return;
         try {
           m.easeTo({
             center: conflict.coordinates,
@@ -1157,6 +1225,9 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
       };
       for (const layerId of conflictMarkerLayers) {
         m.on('click', layerId, handleMarkerClick);
+        m.on('dblclick', layerId, (e) => {
+          e.preventDefault();
+        });
         m.on('mouseenter', layerId, () => {
           m.getCanvas().style.cursor = 'pointer';
         });
@@ -1164,6 +1235,22 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
           m.getCanvas().style.cursor = '';
         });
       }
+
+      // Clicking empty canvas (not a conflict marker, city dot, or empire
+      // polygon) clears dot-selected callouts and stacked-dot popovers.
+      m.on('click', (e) => {
+        if (!onEmptyClickRef.current) return;
+        const interactiveLayers = [
+          ...conflictMarkerLayers,
+          ...(m.getLayer('city-hit') ? ['city-hit'] : []),
+          ...(m.getLayer('empire-fill') ? ['empire-fill'] : []),
+        ].filter((id) => !!m.getLayer(id));
+        if (interactiveLayers.length > 0) {
+          const hits = m.queryRenderedFeatures(e.point, { layers: interactiveLayers });
+          if (hits.length > 0) return;
+        }
+        onEmptyClickRef.current();
+      });
 
       setMapLoaded(true);
       // Subscribers (callout layer) may have projected before the map
@@ -1188,6 +1275,14 @@ const MapView = forwardRef<MapViewHandle, MapViewProps>(function MapView(
         setTileError('Map tiles failed to load (Mapbox token rejected)');
       }
     });
+
+    // User-initiated drag or zoom (has originalEvent) notifies the page so an
+    // open tour pauses auto-advance instead of yanking the camera away.
+    const onUserCameraStart = (ev: object) => {
+      if ('originalEvent' in ev && ev.originalEvent) onUserInteractRef.current?.();
+    };
+    m.on('dragstart', onUserCameraStart);
+    m.on('zoomstart', onUserCameraStart);
 
     m.on('move', () => {
       notifyMove();

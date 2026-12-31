@@ -3,6 +3,7 @@ import {
   AXIS_SEGMENTS,
   conflictWeight,
   createAxis,
+  createLinearAxis,
   densityHeight,
   formatBucketRange,
 } from '@/lib/timeline-axis';
@@ -308,5 +309,40 @@ describe('helpers', () => {
     expect(formatBucketRange(-100, 0)).toBe('100–1 BCE');
     expect(formatBucketRange(0, 100)).toBe('1 BCE–100 CE');
     expect(formatBucketRange(900, 1000)).toBe('900 CE–1000');
+  });
+});
+
+describe('createLinearAxis (focused time windows)', () => {
+  const axis = createLinearAxis(1600, 1950);
+
+  it('maps uniformly with zero axis breaks', () => {
+    expect(axis.axisBreaks()).toHaveLength(0);
+    expect(axis.yearToPos(1600)).toBe(0);
+    expect(axis.yearToPos(1775)).toBeCloseTo(0.5, 12);
+    expect(axis.yearToPos(1950)).toBe(1);
+    expect(axis.posToYear(0.5)).toBeCloseTo(1775, 9);
+  });
+
+  it('pins start and end labels and keeps ticks non-overlapping', () => {
+    const ticks = axis.ticks(900);
+    const labeled = ticks.filter((t) => t.label);
+    expect(labeled[0].label).toBe('1600');
+    expect(labeled[0].align).toBe('start');
+    expect(labeled[labeled.length - 1].label).toBe('1950');
+    expect(labeled[labeled.length - 1].align).toBe('end');
+  });
+
+  it('excludes conflicts outside the focused window from histogram buckets', () => {
+    const sample = [
+      fakeConflict(1, 1250, 4),
+      fakeConflict(2, 1680, 4),
+      fakeConflict(3, 1757, 4),
+      fakeConflict(4, 1995, 3),
+    ];
+    const buckets = axis.densityBuckets(sample);
+    const total = buckets.reduce((a, b) => a + b.count, 0);
+    expect(total).toBe(2);
+    expect(buckets[0].startYear).toBe(1600);
+    expect(buckets[buckets.length - 1].endYear).toBe(1950);
   });
 });

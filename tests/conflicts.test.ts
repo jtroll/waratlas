@@ -72,6 +72,13 @@ describe('getActiveConflicts', () => {
     const ids = getActiveConflicts(1911, [ended, live]).map((c) => c.id);
     expect(ids).toEqual(['live', 'ended']);
   });
+
+  it('ranks acute major wars above century-long umbrella conflicts of equal importance', () => {
+    const umbrella = conflict({ id: 'maratha-general', startYear: 1680, endYear: 1818, importance: 4 });
+    const acute = conflict({ id: 'plassey', startYear: 1757, endYear: 1757, importance: 4 });
+    const ids = getActiveConflicts(1757, [umbrella, acute]).map((c) => c.id);
+    expect(ids).toEqual(['plassey', 'maratha-general']);
+  });
 });
 
 describe('getAutoSpeed', () => {

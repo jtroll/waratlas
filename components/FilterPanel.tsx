@@ -68,6 +68,10 @@ interface Props {
    *  search box only filters the conflicts active this year; this renders
    *  the hand-off hint / button. */
   onOpenSearch?: () => void;
+  /** Toggle floating on-map conflict callout labels (surfaced in the mobile
+   *  filter sheet; desktop has a dedicated chrome button beside Filter). */
+  showCallouts?: boolean;
+  onToggleCallouts?: () => void;
 }
 
 const REGIONS: { key: ConflictFilters['region']; label: string; bbox?: [number, number, number, number] }[] = [
@@ -133,6 +137,8 @@ function FilterPanel({
   exportConflicts,
   currentYear = 0,
   onOpenSearch,
+  showCallouts = true,
+  onToggleCallouts,
 }: Props) {
   const [openState, setOpenState] = useState(false);
   const open = openProp ?? openState;
@@ -578,8 +584,33 @@ function FilterPanel({
               </button>
             )}
 
-            {/* Mobile-only: the legend and export have no other home on
-                phones (BorderLegend and ExportMenu are desktop-only). */}
+            {/* Mobile-only: map labels toggle, legend, and export have no
+                other home on phones (desktop renders separate controls). */}
+            {onToggleCallouts && (
+              <div className="sm:hidden mt-3 pt-3" style={{ borderTop: '1px solid var(--rule)' }}>
+                <button
+                  type="button"
+                  onClick={onToggleCallouts}
+                  aria-pressed={showCallouts}
+                  className="font-ui w-full min-h-[44px] flex items-center justify-between px-3 transition-colors hover:text-wars-text"
+                  style={{
+                    fontSize: 12,
+                    letterSpacing: '0.04em',
+                    textTransform: 'uppercase',
+                    background: FIELD_BG,
+                    border: `1px solid ${showCallouts ? 'var(--rule-strong)' : 'var(--amber)'}`,
+                    borderRadius: 0,
+                    color: showCallouts ? 'var(--ink-text-2)' : 'var(--amber)',
+                    cursor: 'pointer',
+                  }}
+                >
+                  <span>Conflict labels</span>
+                  <span className="font-mono" style={{ fontSize: 11 }}>
+                    {showCallouts ? 'On' : 'Hidden'}
+                  </span>
+                </button>
+              </div>
+            )}
             <div className="sm:hidden mt-3 pt-3" style={{ borderTop: '1px solid var(--rule)' }}>
               <BorderLegend variant="inline" year={currentYear} />
             </div>

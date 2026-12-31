@@ -125,6 +125,7 @@ html, body {
   padding: 0;
   height: 100%;
   overflow: hidden;
+  overscroll-behavior: none;
   background: var(--ink-0);
   color: var(--ink-text);
   font-family: var(--font-ui);

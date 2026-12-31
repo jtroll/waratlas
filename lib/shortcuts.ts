@@ -24,6 +24,14 @@ export const MAP_SHORTCUTS: readonly Shortcut[] = [
     description: 'Pan the map when the map has focus (Tab to the map first); otherwise ← → scrub the timeline',
   },
   {
+    keys: 'c',
+    description: 'Hide or show floating conflict callout labels on the map',
+  },
+  {
+    keys: 'v',
+    description: 'Lock or unlock the map view (prevents accidental scroll zoom and auto-pan)',
+  },
+  {
     keys: 't',
     description: 'Hide or show the chrome (legend, filters, ledger, callouts) to see the bare map',
   },
