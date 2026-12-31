@@ -22,7 +22,7 @@ import type { EmpireSearchEntry, CitySearchFeature } from '@/lib/search';
 import { playbackStore } from '@/lib/playback-store';
 import idRedirects from '@/lib/generated/id-redirects.json';
 import MapView, { type MapViewHandle, type FlyToConflictOptions } from '@/components/MapView';
-import Timeline from '@/components/Timeline';
+import Timeline, { type TimeWindow } from '@/components/Timeline';
 import Sidebar from '@/components/Sidebar';
 import InfoBoxLayer from '@/components/InfoBoxLayer';
 import TopBar from '@/components/TopBar';
@@ -176,6 +176,22 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
   // tallies (active / mapped) stay visible and naturally shift to the
   // right edge because the chrome to their right disappears.
   const [chromeHidden, setChromeHidden] = useState(false);
+  // Lock map zoom & automatic camera flies so users watching one region
+  // (e.g. India 1600–1950) aren't shifted off focus by stray scroll events.
+  const [viewLocked, setViewLocked] = useState(false);
+  // Floating conflict callout cards — can be toggled off visibly (`Labels`
+  // button or `c` key) without hiding the rest of the chrome.
+  const [showCallouts, setShowCallouts] = useState(true);
+  // Individually dismissed callout card ids (clicking `×` on a box). Clicking
+  // the dot on the map restores it.
+  const [dismissedCalloutIds, setDismissedCalloutIds] = useState<Set<string>>(() => new Set());
+  // Optional zoomed timeline window (e.g. { start: 1600, end: 1950 }).
+  const [timeWindow, setTimeWindow] = useState<TimeWindow | null>(null);
+  const timeWindowRef = useRef<TimeWindow | null>(null);
+  timeWindowRef.current = timeWindow;
+  // Incremented when the user manually moves the map or scrubs the timeline
+  // while a guided tour is open, so the tour pauses auto-advance.
+  const [tourInteractNonce, setTourInteractNonce] = useState(0);
   const [cityClickCoords, setCityClickCoords] = useState<[number, number] | null>(null);
   const [citiesData, setCitiesData] = useState<CityCollection | null>(null);
   // Empire detail flyout — mutually exclusive with the conflict sidebar.
@@ -558,7 +574,9 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
     if (lastSelectionKeyRef.current === null || key !== lastSelectionKeyRef.current) {
       const first = lastSelectionKeyRef.current === null;
       lastSelectionKeyRef.current = key;
-      if (first || fromPop) window.history.replaceState(state, '', hash);
+      // Never push history entries while a guided tour is cycling stops, so
+      // browser Back doesn't yank the timeline back to an exhibit stop's year.
+      if (first || fromPop || tourOpen) window.history.replaceState(state, '', hash);
       else window.history.pushState(state, '', hash);
       return;
     }
@@ -566,7 +584,7 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
       if (window.location.hash !== hash) window.history.replaceState(state, '', hash);
     }, 300);
     return () => clearTimeout(timeout);
-  }, [dataLoaded, timeline.currentYear, selectedConflict, selectedEmpire, exhibitForHash]);
+  }, [dataLoaded, timeline.currentYear, selectedConflict, selectedEmpire, exhibitForHash, tourOpen]);
 
   // Camera deep link: after the map settles (`moveend`), rewrite the hash
   // with lat/lon/zoom — debounced 500 ms, replaceState only, so panning
@@ -683,10 +701,12 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
         : st.playbackSpeed;
 
       const newYear = year + speed * delta;
-      if (newYear >= st.maxYear) {
-        playYearRef.current = st.maxYear;
-        playbackStore.setYear(st.maxYear);
-        setTimeline(prev => ({ ...prev, currentYear: prev.maxYear, isPlaying: false }));
+      const win = timeWindowRef.current;
+      const maxBound = win ? Math.min(st.maxYear, win.end) : st.maxYear;
+      if (newYear >= maxBound) {
+        playYearRef.current = maxBound;
+        playbackStore.setYear(maxBound);
+        setTimeline(prev => ({ ...prev, currentYear: maxBound, isPlaying: false }));
         return;
       }
       playYearRef.current = newYear;
@@ -720,13 +740,15 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
       // If the user is manually pausing, drop the auto-resume intent so a
       // subsequent close doesn't override their explicit pause.
       if (!next) wasPlayingRef.current = false;
-      // Play at the end of the timeline restarts from the beginning instead
-      // of flickering the icon and stopping on the first tick.
-      const restart = next && prev.currentYear >= prev.maxYear;
+      // Respect the active time window when restarting from the end.
+      const win = timeWindowRef.current;
+      const minBound = win ? Math.max(prev.minYear, win.start) : prev.minYear;
+      const maxBound = win ? Math.min(prev.maxYear, win.end) : prev.maxYear;
+      const restart = next && (prev.currentYear >= maxBound || prev.currentYear < minBound);
       return {
         ...prev,
         isPlaying: next,
-        currentYear: restart ? prev.minYear : prev.currentYear,
+        currentYear: restart ? minBound : prev.currentYear,
       };
     });
   }, []);
@@ -735,8 +757,56 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
     // A scrub is an explicit pause — don't resume when a panel closes later.
     wasPlayingRef.current = false;
     setStackedConflicts(null);
+    // If the user scrubs manually while a tour is open, pause the tour and
+    // forget the pre-tour return year so skipping later never yanks them back.
+    tourReturnYearRef.current = null;
+    setTourInteractNonce((n) => n + 1);
+    const win = timeWindowRef.current;
+    if (win && (year < win.start || year > win.end)) {
+      setTimeWindow(null);
+    }
     setTimeline(prev => ({ ...prev, currentYear: year, isPlaying: false }));
   }, []);
+
+  const handleTimeWindowChange = useCallback((win: TimeWindow | null) => {
+    wasPlayingRef.current = false;
+    setTimeWindow(win);
+    if (!win) return;
+    setTimeline((prev) => {
+      const lo = Math.max(prev.minYear, win.start);
+      const hi = Math.min(prev.maxYear, win.end);
+      const cur = prev.currentYear;
+      const clamped = cur < lo ? lo : cur > hi ? hi : cur;
+      return { ...prev, currentYear: clamped, isPlaying: false };
+    });
+  }, []);
+
+  const handleUserMapInteract = useCallback(() => {
+    setTourInteractNonce((n) => n + 1);
+  }, []);
+
+  const handleDismissCallout = useCallback((id: string) => {
+    setDismissedCalloutIds((prev) => {
+      const next = new Set(prev);
+      next.add(id);
+      return next;
+    });
+    setSelectedConflict((prev) => (prev && prev.id === id && !sidebarOpen ? null : prev));
+  }, [sidebarOpen]);
+
+  const handleToggleCallouts = useCallback(() => {
+    setShowCallouts((prev) => {
+      const next = !prev;
+      // Turning labels back on also restores any individually dismissed cards.
+      if (next) setDismissedCalloutIds(new Set());
+      return next;
+    });
+  }, []);
+
+  const handleEmptyMapClick = useCallback(() => {
+    setStackedConflicts(null);
+    if (!sidebarOpen) setSelectedConflict(null);
+  }, [sidebarOpen]);
 
   const handleSpeedChange = useCallback((speed: number) => {
     setTimeline(prev => ({ ...prev, playbackSpeed: speed }));
@@ -765,6 +835,10 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
       const year = pan && !isConflictActiveAt(conflict, Math.round(prev.currentYear))
         ? Math.max(prev.minYear, Math.min(MAX_YEAR, conflict.startYear))
         : prev.currentYear;
+      const win = timeWindowRef.current;
+      if (win && (year < win.start || year > win.end)) {
+        setTimeWindow(null);
+      }
       return { ...prev, isPlaying: false, currentYear: year };
     });
     setSelectedEmpire(null);
@@ -782,15 +856,27 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
     if (previousSelection) handleConflictClick(previousSelection, { pan: true });
   }, [previousSelection, handleConflictClick]);
 
-  // Click a dot on the map → select it (show its info box) but don't open sidebar
+  // Click a dot on the map → restore its callout if dismissed; when labels
+  // are hidden, open the sidebar directly (without moving the camera) so
+  // dots remain directly inspectable.
   const handleConflictDotClick = useCallback((conflict: Conflict) => {
     setStackedConflicts(null);
+    setDismissedCalloutIds((prev) => {
+      if (!prev.has(conflict.id)) return prev;
+      const next = new Set(prev);
+      next.delete(conflict.id);
+      return next;
+    });
     setTimeline(prev => {
       if (prev.isPlaying) wasPlayingRef.current = true;
       return { ...prev, isPlaying: false };
     });
     setSelectedConflict(conflict);
-  }, []);
+    if (!showCallouts) {
+      setSelectedEmpire(null);
+      setSidebarOpen(true);
+    }
+  }, [showCallouts]);
 
   // Click overlapping dots at the same location → pause and open a picker popover
   const handleConflictStackClick = useCallback((hits: Conflict[], screen: ScreenPosition) => {
@@ -835,6 +921,9 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
   const handleJumpToLive = useCallback(() => {
     wasPlayingRef.current = false;
     setStackedConflicts(null);
+    if (timeWindowRef.current && timeWindowRef.current.end < MAX_YEAR) {
+      setTimeWindow(null);
+    }
     setTimeline(prev => ({
       ...prev,
       currentYear: MAX_YEAR,
@@ -922,24 +1011,34 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
           e.preventDefault();
           handlePlay();
           break;
-        case 'ArrowRight':
+        case 'ArrowRight': {
           e.preventDefault();
           wasPlayingRef.current = false;
-          setTimeline(prev => ({
-            ...prev,
-            currentYear: Math.min(prev.maxYear, prev.currentYear + (e.shiftKey ? 100 : 10)),
-            isPlaying: false,
-          }));
+          const win = timeWindowRef.current;
+          setTimeline(prev => {
+            const maxBound = win ? Math.min(prev.maxYear, win.end) : prev.maxYear;
+            return {
+              ...prev,
+              currentYear: Math.min(maxBound, prev.currentYear + (e.shiftKey ? 100 : 10)),
+              isPlaying: false,
+            };
+          });
           break;
-        case 'ArrowLeft':
+        }
+        case 'ArrowLeft': {
           e.preventDefault();
           wasPlayingRef.current = false;
-          setTimeline(prev => ({
-            ...prev,
-            currentYear: Math.max(prev.minYear, prev.currentYear - (e.shiftKey ? 100 : 10)),
-            isPlaying: false,
-          }));
+          const win = timeWindowRef.current;
+          setTimeline(prev => {
+            const minBound = win ? Math.max(prev.minYear, win.start) : prev.minYear;
+            return {
+              ...prev,
+              currentYear: Math.max(minBound, prev.currentYear - (e.shiftKey ? 100 : 10)),
+              isPlaying: false,
+            };
+          });
           break;
+        }
         case 'Escape':
           if (stackedConflicts) {
             setStackedConflicts(null);
@@ -960,7 +1059,20 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
           break;
         case 'l':
         case 'L':
+          if (e.ctrlKey || e.metaKey || e.altKey) break;
           handleJumpToLive();
+          break;
+        case 'c':
+        case 'C':
+          // Toggle floating conflict callout cards without hiding other chrome.
+          if (e.ctrlKey || e.metaKey || e.altKey) break;
+          handleToggleCallouts();
+          break;
+        case 'v':
+        case 'V':
+          // Lock/unlock map view (zoom + auto-pan).
+          if (e.ctrlKey || e.metaKey || e.altKey) break;
+          setViewLocked((v) => !v);
           break;
         case 't':
         case 'T':
@@ -979,6 +1091,7 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
     handleCloseSidebar,
     handleCloseEmpire,
     handleJumpToLive,
+    handleToggleCallouts,
     sidebarOpen,
     listPanelOpen,
     filterOpen,
@@ -1158,34 +1271,49 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
   // first year. If the empire layer is still loading, the pending id is
   // picked up by the effect below once it arrives.
   const pendingEmpireRef = useRef<string | null>(null);
-  const selectEmpireById = useCallback((id: string, seekTo: number | null) => {
-    const empire = mapRef.current?.getEmpire(id);
-    if (!empire) return false;
-    setTimeline((prev) => {
-      if (prev.isPlaying) wasPlayingRef.current = true;
-      const yearNow = Math.round(prev.currentYear);
-      const activeNow = yearNow >= empire.startYear && yearNow <= (empire.endYear ?? MAX_YEAR);
-      const target = activeNow ? prev.currentYear : (seekTo ?? empire.startYear);
-      return { ...prev, isPlaying: false, currentYear: Math.max(prev.minYear, Math.min(MAX_YEAR, target)) };
-    });
-    setSidebarOpen(false);
-    setSelectedConflict(null);
-    setSelectedEmpire(empire);
-    if (empire.bbox) {
-      mapRef.current?.flyToBbox(empire.bbox, { padding: empireFlyPadding(), maxZoom: 5 });
-    }
-    return true;
-  }, []);
+  const selectEmpireById = useCallback(
+    (id: string, seekTo: number | null, opts?: { preserveYear?: boolean; onlyFlyIfOffscreen?: boolean }) => {
+      const empire = mapRef.current?.getEmpire(id);
+      if (!empire) return false;
+      setTimeline((prev) => {
+        if (prev.isPlaying) wasPlayingRef.current = true;
+        if (opts?.preserveYear) return { ...prev, isPlaying: false };
+        const yearNow = Math.round(prev.currentYear);
+        const activeNow = yearNow >= empire.startYear && yearNow <= (empire.endYear ?? MAX_YEAR);
+        const target = activeNow ? prev.currentYear : (seekTo ?? empire.startYear);
+        const clamped = Math.max(prev.minYear, Math.min(MAX_YEAR, target));
+        const win = timeWindowRef.current;
+        if (win && (clamped < win.start || clamped > win.end)) {
+          setTimeWindow(null);
+        }
+        return { ...prev, isPlaying: false, currentYear: clamped };
+      });
+      setSidebarOpen(false);
+      setSelectedConflict(null);
+      setSelectedEmpire(empire);
+      if (empire.bbox) {
+        const alreadyVisible = opts?.onlyFlyIfOffscreen && mapRef.current?.bboxIntersectsView(empire.bbox);
+        if (!alreadyVisible) {
+          mapRef.current?.flyToBbox(empire.bbox, { padding: empireFlyPadding(), maxZoom: 5 });
+        }
+      }
+      return true;
+    },
+    [],
+  );
   const handlePaletteEmpire = useCallback((e: EmpireIndexEntry) => {
     if (!e.id) return;
     if (!selectEmpireById(e.id, e.startYear)) {
       pendingEmpireRef.current = e.id;
       // Seek now so the timeline reflects the choice while the layer loads.
-      setTimeline((prev) => ({
-        ...prev,
-        isPlaying: false,
-        currentYear: Math.max(prev.minYear, Math.min(MAX_YEAR, e.startYear)),
-      }));
+      setTimeline((prev) => {
+        const clamped = Math.max(prev.minYear, Math.min(MAX_YEAR, e.startYear));
+        const win = timeWindowRef.current;
+        if (win && (clamped < win.start || clamped > win.end)) {
+          setTimeWindow(null);
+        }
+        return { ...prev, isPlaying: false, currentYear: clamped };
+      });
     }
   }, [selectEmpireById]);
 
@@ -1209,6 +1337,21 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
   const handleTourSelectEmpire = useCallback((id: string) => {
     if (!selectEmpireById(id, null)) pendingEmpireRef.current = id;
   }, [selectEmpireById]);
+  // Clicking a linked polity ("On the map") inside a conflict sidebar should
+  // keep the user's current year and avoid zooming out to world view when the
+  // empire is already visible in their region (e.g. British Empire over India).
+  const handleSidebarEmpireClick = useCallback((id: string) => {
+    const yearNow = Math.round(currentYearRef.current);
+    const siblings = empireFamilyIds(id, empireIndexIds);
+    const activeSibling = siblings.find((sid) => {
+      const emp = mapRef.current?.getEmpire(sid);
+      return emp && yearNow >= emp.startYear && yearNow <= (emp.endYear ?? MAX_YEAR);
+    });
+    const targetId = activeSibling ?? id;
+    if (!selectEmpireById(targetId, null, { preserveYear: true, onlyFlyIfOffscreen: true })) {
+      pendingEmpireRef.current = targetId;
+    }
+  }, [empireIndexIds, selectEmpireById]);
   useEffect(() => {
     if (!empiresReady || !pendingEmpireRef.current) return;
     const id = pendingEmpireRef.current;
@@ -1344,6 +1487,9 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
         selectedEmpireId={selectedEmpire?.id ?? null}
         onHistoricalLoad={handleHistoricalLoad}
         initialCamera={initialHash.camera}
+        viewLocked={viewLocked}
+        onUserInteract={handleUserMapInteract}
+        onEmptyClick={handleEmptyMapClick}
       />
 
       {/* Stacked-dot picker — when multiple conflicts overlap at the clicked point */}
@@ -1443,12 +1589,88 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
             exportConflicts={filteredActiveNow}
             currentYear={renderYear}
             onOpenSearch={handleOpenPalette}
+            showCallouts={showCallouts}
+            onToggleCallouts={handleToggleCallouts}
           />
+
+          {/* Conflict callout labels toggle — sits directly left of Filter on
+              desktop so users can hide all floating boxes in one click. */}
+          <button
+            type="button"
+            data-avoid
+            onClick={handleToggleCallouts}
+            aria-pressed={showCallouts}
+            aria-label={showCallouts ? 'Hide conflict callout labels (C)' : 'Show conflict callout labels (C)'}
+            title={showCallouts ? 'Hide floating conflict boxes (C)' : 'Show floating conflict boxes (C)'}
+            className="font-ui hidden sm:inline-flex items-center gap-1.5 absolute top-[62px] right-[326px] z-20 h-8 px-2.5 transition-colors hover:text-wars-text"
+            style={{
+              fontSize: 11,
+              letterSpacing: '0.04em',
+              textTransform: 'uppercase',
+              borderRadius: 0,
+              background: !showCallouts
+                ? 'oklch(0.78 0.14 78 / 0.10)'
+                : 'var(--surface-chrome, oklch(0.20 0.014 250 / 0.85))',
+              border: `1px solid ${!showCallouts ? 'var(--amber)' : 'var(--rule-strong)'}`,
+              color: !showCallouts ? 'var(--amber)' : 'var(--ink-text-2)',
+              backdropFilter: 'blur(var(--blur-chrome, 8px))',
+              WebkitBackdropFilter: 'blur(var(--blur-chrome, 8px))',
+              cursor: 'pointer',
+              lineHeight: 1,
+            }}
+          >
+            <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+              <rect x="1.5" y="2" width="9" height="6.5" fill="none" stroke="currentColor" strokeWidth="1.1" />
+              <path d="M4 8.5 L3 10.8 L6 8.5" fill="none" stroke="currentColor" strokeWidth="1.1" strokeLinejoin="round" />
+              {!showCallouts && <path d="M1.5 10.5 L10.5 1.5" stroke="currentColor" strokeWidth="1.2" />}
+            </svg>
+            <span>{showCallouts ? 'Labels' : 'Labels off'}</span>
+          </button>
+
+          {/* Map view lock — tucked directly below the Mapbox +/- zoom stack on
+              desktop. Prevents accidental scroll-zoom and auto-pan transitions. */}
+          <button
+            type="button"
+            data-avoid
+            onClick={() => setViewLocked((v) => !v)}
+            aria-pressed={viewLocked}
+            aria-label={viewLocked ? 'Unlock map zoom and focus (V)' : 'Lock map zoom and focus (V)'}
+            title={
+              viewLocked
+                ? 'Map view locked — click to unlock scroll zoom and auto-pan (V)'
+                : 'Lock map view — prevent accidental zoom shifts and auto-pan (V)'
+            }
+            className="hidden sm:inline-flex items-center justify-center absolute top-[135px] right-6 z-20 w-[34px] h-[34px] transition-colors hover:text-wars-text"
+            style={{
+              borderRadius: 0,
+              background: viewLocked
+                ? 'oklch(0.78 0.14 78 / 0.12)'
+                : 'var(--surface-chrome, oklch(0.20 0.014 250 / 0.85))',
+              border: `1px solid ${viewLocked ? 'var(--amber)' : 'var(--rule-strong)'}`,
+              color: viewLocked ? 'var(--amber)' : 'var(--ink-text-2)',
+              backdropFilter: 'blur(var(--blur-chrome, 8px))',
+              WebkitBackdropFilter: 'blur(var(--blur-chrome, 8px))',
+              cursor: 'pointer',
+            }}
+          >
+            {viewLocked ? (
+              <svg width="13" height="14" viewBox="0 0 13 14" aria-hidden="true">
+                <rect x="2" y="6.2" width="9" height="6.3" fill="none" stroke="currentColor" strokeWidth="1.2" />
+                <path d="M4 6.2 V4.2 A2.5 2.5 0 0 1 9 4.2 V6.2" fill="none" stroke="currentColor" strokeWidth="1.2" />
+              </svg>
+            ) : (
+              <svg width="13" height="14" viewBox="0 0 13 14" aria-hidden="true">
+                <rect x="2" y="6.2" width="9" height="6.3" fill="none" stroke="currentColor" strokeWidth="1.2" />
+                <path d="M4 6.2 V4.2 A2.5 2.5 0 0 1 8.8 3.2" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
+              </svg>
+            )}
+          </button>
 
           {/* Embed pop-out chip — lets iframe readers jump straight to the
               full atlas preserving the current sanitized hash state. Placed to
-              the left of the Filter pill on desktop (so it never collides with
-              EraPanel on the top-left) and hidden while a side panel is open. */}
+              the left of the Labels + Filter pills on desktop (so it never
+              collides with EraPanel on the top-left) and hidden while a side
+              panel is open. */}
           {embed && !previousSelection && !panelOpen && (
             <div data-avoid="wrap" style={{ display: 'contents' }}>
               <a
@@ -1460,7 +1682,7 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-ui inline-flex absolute top-[60px] left-3 sm:top-[62px] sm:left-auto sm:right-[330px] z-30 items-center gap-1.5 h-8 px-3 hover:text-wars-text transition-colors"
+                className="font-ui inline-flex absolute top-[60px] left-3 sm:top-[62px] sm:left-auto sm:right-[426px] z-30 items-center gap-1.5 h-8 px-3 hover:text-wars-text transition-colors"
                 style={{
                   fontSize: 11,
                   letterSpacing: '0.04em',
@@ -1544,6 +1766,7 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
         onFlyToBbox={handleTourFlyToBbox}
         onSelectConflict={handleTourSelectConflict}
         onSelectEmpire={handleTourSelectEmpire}
+        userInteractNonce={tourInteractNonce}
       />
 
       <TopBar
@@ -1571,9 +1794,9 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
       />
 
       {/* On-map conflict callouts. Suppressed in hidden-chrome mode (`t` key)
-          so users who find the text boxes distracting have a way to clear
-          them and see the bare map. */}
-      {!chromeHidden && (
+          or when the user toggles Labels off (`c` key / Labels chip). Individual
+          boxes can also be dismissed with their `×` button. */}
+      {!chromeHidden && showCallouts && (
         <InfoBoxLayer
           conflicts={filteredActiveConflicts}
           mapRef={mapRef}
@@ -1581,6 +1804,9 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
           selectedId={selectedConflictId}
           avoidRects={avoidRects}
           compact={panelOpen}
+          hideSelected={sidebarOpen}
+          dismissedIds={dismissedCalloutIds}
+          onDismiss={handleDismissCallout}
           onShowNearby={handleShowAllConflicts}
         />
       )}
@@ -1610,6 +1836,8 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
           onSpeedModeChange={handleSpeedModeChange}
           showPlayPrompt={showPlayPrompt}
           selectedSpan={selectedSpan}
+          timeWindow={timeWindow}
+          onTimeWindowChange={handleTimeWindowChange}
         />
       </div>
 
@@ -1622,7 +1850,7 @@ export default function AtlasApp({ embed = false }: AtlasAppProps = {}) {
             relations={relations}
             onConflictClick={handleConflictNavigate}
             empireNames={empireNameMap}
-            onEmpireClick={handleTourSelectEmpire}
+            onEmpireClick={handleSidebarEmpireClick}
           />
         </div>
       )}

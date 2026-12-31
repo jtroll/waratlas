@@ -27,6 +27,14 @@ interface InfoBoxLayerProps {
   /** A side panel is open — show at most two callouts (the selection plus
    *  the top-priority conflict); the panel carries the detail. */
   compact?: boolean;
+  /** When true (the conflict sidebar is open for `selectedId`), omit the
+   *  floating callout card for the already-open conflict so it doesn't cover
+   *  the area being inspected (its highlighted dot remains on the map). */
+  hideSelected?: boolean;
+  /** Conflict ids the user explicitly dismissed with `×` on a callout card. */
+  dismissedIds?: ReadonlySet<string>;
+  /** Dismiss a single conflict callout card. */
+  onDismiss?: (conflictId: string) => void;
   /** "+N nearby" was pressed — open the conflict list. */
   onShowNearby?: () => void;
 }
@@ -145,9 +153,18 @@ function placeBoxes(
   screenH: number,
   avoid: readonly Rect[],
   compact: boolean,
+  dismissedIds?: ReadonlySet<string>,
+  hideSelected = false,
 ): PositionedBox[] {
   const zoom = map.getZoom();
-  const active = conflicts.filter(c => c.isActive && c.opacity > 0.5);
+  const effectiveSelectedId = hideSelected ? null : selectedId;
+  const active = conflicts.filter(
+    (c) =>
+      c.isActive &&
+      c.opacity > 0.5 &&
+      !dismissedIds?.has(c.id) &&
+      !(hideSelected && c.id === selectedId),
+  );
 
   // Project all active conflicts to screen coords. Dots hidden under a
   // panel (avoid rect) get no callout — except the selection, which the
@@ -156,7 +173,7 @@ function placeBoxes(
   for (const c of active) {
     const pos = map.project(c.coordinates);
     if (pos && pos.x > -50 && pos.x < screenW + 50 && pos.y > -50 && pos.y < screenH + 50) {
-      if (c.id !== selectedId && pointInRects(pos.x, pos.y, avoid)) continue;
+      if (c.id !== effectiveSelectedId && pointInRects(pos.x, pos.y, avoid)) continue;
       projected.push({ conflict: c, screen: pos });
     }
   }
@@ -184,8 +201,8 @@ function placeBoxes(
     }
 
     // If selected conflict is in this cluster, swap it to primary
-    if (selectedId) {
-      const selItem = projected.find(p => p.conflict.id === selectedId && !clusters.some(cl => cl.primary.id === p.conflict.id));
+    if (effectiveSelectedId) {
+      const selItem = projected.find(p => p.conflict.id === effectiveSelectedId && !clusters.some(cl => cl.primary.id === p.conflict.id));
       if (selItem) {
         const dx = item.screen.x - selItem.screen.x;
         const dy = item.screen.y - selItem.screen.y;
@@ -212,20 +229,20 @@ function placeBoxes(
       : zoom > 5 ? 12 : zoom > 3 ? 8 : 6;
   const visibleClusters = clusters.slice(0, maxBoxes);
 
-  // If a conflict is selected but didn't make the cut, force-add it.
-  if (selectedId) {
-    const selectedInVisible = visibleClusters.some(cl => cl.primary.id === selectedId);
+  // If a conflict is selected (and not suppressed/dismissed) but didn't make the cut, force-add it.
+  if (effectiveSelectedId && !dismissedIds?.has(effectiveSelectedId)) {
+    const selectedInVisible = visibleClusters.some(cl => cl.primary.id === effectiveSelectedId);
     if (!selectedInVisible) {
       if (compact && visibleClusters.length >= maxBoxes) visibleClusters.pop();
-      const selectedCluster = clusters.find(cl => cl.primary.id === selectedId);
+      const selectedCluster = clusters.find(cl => cl.primary.id === effectiveSelectedId);
       if (selectedCluster) {
         visibleClusters.push(selectedCluster);
       } else {
-        const selProj = projected.find(p => p.conflict.id === selectedId);
+        const selProj = projected.find(p => p.conflict.id === effectiveSelectedId);
         if (selProj) {
           visibleClusters.push({ primary: selProj.conflict, count: 1, screen: selProj.screen });
         } else {
-          const selConflict = conflicts.find(c => c.id === selectedId);
+          const selConflict = conflicts.find(c => c.id === effectiveSelectedId);
           if (selConflict) {
             const pos = map.project(selConflict.coordinates);
             if (pos && pos.x > -50 && pos.x < screenW + 50 && pos.y > -50 && pos.y < screenH + 50) {
@@ -317,6 +334,9 @@ function InfoBoxLayer({
   selectedId,
   avoidRects = NO_RECTS,
   compact = false,
+  hideSelected = false,
+  dismissedIds,
+  onDismiss,
   onShowNearby,
 }: InfoBoxLayerProps) {
   const [boxes, setBoxes] = useState<RenderedBox[]>([]);
@@ -330,8 +350,8 @@ function InfoBoxLayer({
   const lineEls = useRef<Map<string, SVGLineElement>>(new Map());
   const rafRef = useRef<number | null>(null);
   // Latest inputs for the move handler, which is subscribed once.
-  const inputsRef = useRef({ conflicts, selectedId, avoidRects, compact });
-  inputsRef.current = { conflicts, selectedId, avoidRects, compact };
+  const inputsRef = useRef({ conflicts, selectedId, avoidRects, compact, hideSelected, dismissedIds });
+  inputsRef.current = { conflicts, selectedId, avoidRects, compact, hideSelected, dismissedIds };
 
   const applyPositions = useCallback(() => {
     positionsRef.current.forEach((p, id) => {
@@ -353,12 +373,29 @@ function InfoBoxLayer({
   const compute = useCallback(() => {
     const map = mapRef.current;
     if (!map || typeof window === 'undefined') return;
-    const { conflicts: list, selectedId: sel, avoidRects: rects, compact: cmp } = inputsRef.current;
+    const {
+      conflicts: list,
+      selectedId: sel,
+      avoidRects: rects,
+      compact: cmp,
+      hideSelected: hideSel,
+      dismissedIds: dismissed,
+    } = inputsRef.current;
     const avoid: Rect[] = [];
     for (const r of rects) {
       if (r.width > 0 && r.height > 0) avoid.push({ x: r.left, y: r.top, w: r.width, h: r.height });
     }
-    const placed = placeBoxes(list, map, sel, window.innerWidth, window.innerHeight, avoid, cmp);
+    const placed = placeBoxes(
+      list,
+      map,
+      sel,
+      window.innerWidth,
+      window.innerHeight,
+      avoid,
+      cmp,
+      dismissed,
+      hideSel,
+    );
 
     const positions = new Map<string, BoxPosition>();
     const latest = new Map<string, ActiveConflict>();
@@ -386,10 +423,10 @@ function InfoBoxLayer({
     }
   }, [mapRef, applyPositions]);
 
-  // Inputs changed (new active set, selection) → recompute now.
+  // Inputs changed (new active set, selection, dismissals) → recompute now.
   useEffect(() => {
     compute();
-  }, [compute, conflicts, selectedId, avoidRects, compact]);
+  }, [compute, conflicts, selectedId, avoidRects, compact, hideSelected, dismissedIds]);
 
   // Map moved → recompute at most once per animation frame, outside React.
   useEffect(() => {
@@ -486,8 +523,8 @@ function InfoBoxLayer({
               borderRadius: 0,
             }}
           >
-            {/* The whole card is the button (a11y); "+N nearby" is a
-                sibling control so buttons don't nest. */}
+            {/* The whole card is the button (a11y); dismiss `×` and "+N nearby"
+                are sibling controls so buttons don't nest. */}
             <button
               type="button"
               onClick={() => handleClick(box.conflict.id, box.conflict)}
@@ -499,8 +536,9 @@ function InfoBoxLayer({
                 padding: '8px 10px 7px',
                 cursor: 'pointer',
                 color: 'var(--ink-text)',
-                // Reserve the bottom-right corner for the nearby control.
-                paddingRight: nearby > 0 ? 88 : 10,
+                // Reserve right room for the dismiss button (top-right) and
+                // optional nearby chip (bottom-right).
+                paddingRight: nearby > 0 ? 88 : onDismiss ? 28 : 10,
               }}
               aria-label={`${box.conflict.name}, ${formatYearRange(box.conflict.startYear, box.conflict.endYear)}. Show details`}
             >
@@ -553,6 +591,33 @@ function InfoBoxLayer({
                 </span>
               </span>
             </button>
+            {onDismiss && (
+              <button
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  onDismiss(box.conflict.id);
+                }}
+                className="absolute inline-flex items-center justify-center hover-tint text-wars-muted hover:text-wars-text transition-colors"
+                style={{
+                  top: 3,
+                  right: 3,
+                  width: 22,
+                  height: 22,
+                  background: 'transparent',
+                  border: 'none',
+                  borderRadius: 0,
+                  cursor: 'pointer',
+                  padding: 0,
+                }}
+                aria-label={`Dismiss ${box.conflict.name} label`}
+                title="Dismiss label (click dot to show again)"
+              >
+                <svg width="9" height="9" viewBox="0 0 9 9" aria-hidden="true">
+                  <path d="M1.5 1.5 L7.5 7.5 M7.5 1.5 L1.5 7.5" stroke="currentColor" strokeWidth="1.2" />
+                </svg>
+              </button>
+            )}
             {nearby > 0 && (
               <button
                 type="button"

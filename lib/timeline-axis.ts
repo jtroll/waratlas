@@ -400,3 +400,90 @@ export function formatBucketRange(startYear: number, endYear: number): string {
   if (startYear >= 1000 && endYear >= 1000) return `${startYear}–${endYear}`;
   return `${formatYear(startYear)}–${formatYear(endYear)}`;
 }
+
+/**
+ * Uniform linear timeline axis for a user-focused time window (e.g. 1600–1950).
+ *
+ * Uses a single linear segment (no axis breaks), adaptive tick and histogram
+ * bucket intervals matched to the span width, and labels both window endpoints
+ * when they fit cleanly. Conflicts outside [minYear, maxYear] are excluded from
+ * the histogram so the bars reflect only the chosen window.
+ */
+export function createLinearAxis(minYear: number, maxYear: number): TimelineAxis {
+  const lo = Math.min(minYear, maxYear);
+  const hi = Math.max(lo + 1, maxYear);
+  const span = hi - lo;
+
+  const [tickStep, bucketYears] =
+    span <= 30
+      ? [5, 1]
+      : span <= 80
+        ? [10, 2]
+        : span <= 200
+          ? [25, 5]
+          : span <= 600
+            ? [50, 10]
+            : span <= 1500
+              ? [100, 25]
+              : [250, 50];
+
+  const singleSegment: readonly AxisSegmentSpec[] = [
+    {
+      from: lo,
+      to: hi,
+      share: 1,
+      tickStep,
+      bucketYears,
+      label: `${formatYear(lo)}–${formatYear(hi)}`,
+      short: `${lo}–${hi}`,
+    },
+  ];
+  const base = createAxis(lo, hi, singleSegment);
+
+  const ticks = (trackPx: number, opts: TickOptions = {}): AxisTick[] => {
+    const inner = base.ticks(trackPx, opts);
+    const charPx = opts.charPx ?? 6.2;
+    const labelGap = opts.labelGap ?? 6;
+
+    const startLabel = formatYear(lo);
+    const endLabel = formatYear(hi);
+    const startW = startLabel.length * charPx;
+    const endW = endLabel.length * charPx;
+
+    // Keep inner major ticks whose label won't collide with the pinned start/end labels.
+    const filtered = inner.filter((t) => {
+      if (!t.label) return true;
+      const x = t.pos * trackPx;
+      const w = t.label.length * charPx;
+      const x0 = t.align === 'start' ? x : t.align === 'end' ? x - w : x - w / 2;
+      const x1 = x0 + w;
+      if (x0 < startW + labelGap) return false;
+      if (x1 > trackPx - endW - labelGap) return false;
+      return true;
+    });
+
+    const out: AxisTick[] = [
+      { year: lo, pos: 0, label: startLabel, major: true, isBreak: false, align: 'start' },
+      ...filtered,
+    ];
+    if (trackPx >= startW + endW + labelGap) {
+      out.push({ year: hi, pos: 1, label: endLabel, major: true, isBreak: false, align: 'end' });
+    }
+    out.sort((a, b) => a.year - b.year);
+    return out;
+  };
+
+  const densityBuckets = (
+    conflicts: readonly Conflict[],
+    bucketYearsBySegment?: readonly number[],
+  ): DensityBucket[] => {
+    const inRange = conflicts.filter((c) => c.startYear >= lo && c.startYear <= hi);
+    return base.densityBuckets(inRange, bucketYearsBySegment ?? [bucketYears]);
+  };
+
+  return {
+    ...base,
+    ticks,
+    densityBuckets,
+  };
+}

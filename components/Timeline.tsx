@@ -14,11 +14,17 @@ import { formatYear, formatYearParts } from '@/lib/format';
 import { playbackStore, usePlaybackRate, usePlaybackYear } from '@/lib/playback-store';
 import {
   createAxis,
+  createLinearAxis,
   densityHeight,
   formatBucketRange,
   type DensityBucket,
   type TimelineAxis,
 } from '@/lib/timeline-axis';
+
+export interface TimeWindow {
+  start: number;
+  end: number;
+}
 
 interface TimelineProps {
   timeline: TimelineState;
@@ -35,6 +41,10 @@ interface TimelineProps {
   /** Span of the currently selected conflict or empire, drawn as a bracket
    *  on the track so the timeline is the shared axis of the interface. */
   selectedSpan?: { startYear: number; endYear: number | null; label: string; kind: 'conflict' | 'empire' } | null;
+  /** Focused timeline zoom window (e.g. 1600–1950). When set, the track
+   *  zooms linearly to [start, end] and playback plays/stops within it. */
+  timeWindow?: TimeWindow | null;
+  onTimeWindowChange?: (window: TimeWindow | null) => void;
 }
 
 /* ─────────────────────────────────────────────────────────────
@@ -355,21 +365,309 @@ function SpeedPills({
   );
 }
 
+/* ── Time-window range zoom control ──────────────────────────────── */
+function RangeControl({
+  timeline,
+  timeWindow,
+  onTimeWindowChange,
+  dense,
+}: {
+  timeline: TimelineState;
+  timeWindow: TimeWindow | null;
+  onTimeWindowChange: (w: TimeWindow | null) => void;
+  dense: boolean;
+}) {
+  const [open, setOpen] = useState(false);
+  const [fromStr, setFromStr] = useState('');
+  const [toStr, setToStr] = useState('');
+  const wrapRef = useRef<HTMLDivElement>(null);
+  const fromRef = useRef<HTMLInputElement>(null);
+
+  // Sync draft inputs whenever the popover opens
+  useEffect(() => {
+    if (!open) return;
+    const cur = Math.round(timeline.currentYear);
+    const defaultStart = timeWindow
+      ? timeWindow.start
+      : Math.max(timeline.minYear, Math.floor((cur - 150) / 50) * 50);
+    const defaultEnd = timeWindow
+      ? timeWindow.end
+      : Math.min(timeline.maxYear, Math.max(defaultStart + 100, Math.ceil((cur + 150) / 50) * 50));
+    setFromStr(String(defaultStart));
+    setToStr(String(defaultEnd));
+    const raf = requestAnimationFrame(() => {
+      fromRef.current?.focus();
+      fromRef.current?.select();
+    });
+    return () => cancelAnimationFrame(raf);
+  }, [open, timeWindow, timeline.currentYear, timeline.minYear, timeline.maxYear]);
+
+  // Close on Escape or outside pointer click
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        e.stopPropagation();
+        setOpen(false);
+      }
+    };
+    const onDown = (e: MouseEvent) => {
+      if (wrapRef.current && !wrapRef.current.contains(e.target as Node)) {
+        setOpen(false);
+      }
+    };
+    window.addEventListener('keydown', onKey, true);
+    document.addEventListener('mousedown', onDown);
+    return () => {
+      window.removeEventListener('keydown', onKey, true);
+      document.removeEventListener('mousedown', onDown);
+    };
+  }, [open]);
+
+  const applyRange = (rawStart: number, rawEnd: number) => {
+    if (!Number.isFinite(rawStart) || !Number.isFinite(rawEnd)) return;
+    const a = Math.max(timeline.minYear, Math.min(timeline.maxYear, Math.round(rawStart)));
+    const b = Math.max(timeline.minYear, Math.min(timeline.maxYear, Math.round(rawEnd)));
+    const start = Math.min(a, b);
+    const end = Math.max(a, b);
+    if (end - start < 5) {
+      const clampedEnd = Math.min(timeline.maxYear, start + 5);
+      const clampedStart = Math.max(timeline.minYear, clampedEnd - 5);
+      onTimeWindowChange({ start: clampedStart, end: clampedEnd });
+    } else if (start <= timeline.minYear && end >= timeline.maxYear) {
+      onTimeWindowChange(null);
+    } else {
+      onTimeWindowChange({ start, end });
+    }
+    setOpen(false);
+  };
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    applyRange(parseInt(fromStr, 10), parseInt(toStr, 10));
+  };
+
+  const cur = Math.round(timeline.currentYear);
+  const presets = [
+    {
+      label: '±100 yr',
+      start: Math.max(timeline.minYear, cur - 100),
+      end: Math.min(timeline.maxYear, cur + 100),
+    },
+    { label: '1500–1800', start: 1500, end: 1800 },
+    { label: '1600–1950', start: 1600, end: 1950 },
+    { label: '1900–now', start: 1900, end: timeline.maxYear },
+  ];
+
+  const active = !!timeWindow;
+  const label = timeWindow
+    ? `${formatYear(timeWindow.start)}–${formatYear(timeWindow.end)}`
+    : 'Range';
+
+  return (
+    <div ref={wrapRef} className="relative inline-flex items-center">
+      <button
+        type="button"
+        onClick={() => setOpen((v) => !v)}
+        className="font-mono tabular-nums inline-flex items-center gap-1.5 transition-colors hover:text-wars-text"
+        style={{
+          fontSize: 11,
+          lineHeight: '14px',
+          letterSpacing: '0.04em',
+          padding: dense ? '6px 8px' : '4px 8px',
+          border: '1px solid',
+          borderColor: active ? 'var(--amber)' : open ? 'var(--rule-strong)' : 'var(--rule)',
+          color: active ? 'var(--amber)' : open ? 'var(--ink-text)' : 'var(--ink-muted)',
+          background: active ? 'oklch(0.78 0.14 78 / 0.10)' : open ? 'var(--tint-ivory)' : 'transparent',
+          cursor: 'pointer',
+          whiteSpace: 'nowrap',
+        }}
+        aria-expanded={open}
+        aria-haspopup="dialog"
+        aria-label={active ? `Focused timeline window ${label}. Click to edit.` : 'Zoom timeline to a year range'}
+        title={active ? `Timeline zoomed to ${label} — click to edit` : 'Focus timeline on a specific year range (e.g. 1600–1950)'}
+      >
+        <svg width="11" height="11" viewBox="0 0 11 11" aria-hidden="true">
+          <path
+            d="M1 2 V9 M10 2 V9 M1 5.5 H10"
+            stroke="currentColor"
+            strokeWidth="1.2"
+            fill="none"
+            strokeLinecap="round"
+          />
+        </svg>
+        <span>{label}</span>
+      </button>
+      {active && (
+        <button
+          type="button"
+          onClick={() => {
+            onTimeWindowChange(null);
+            setOpen(false);
+          }}
+          className="font-mono inline-flex items-center justify-center transition-colors hover:text-wars-text"
+          style={{
+            fontSize: 12,
+            lineHeight: '14px',
+            padding: dense ? '6px 7px' : '4px 6px',
+            border: '1px solid var(--amber)',
+            borderLeft: 'none',
+            color: 'var(--amber)',
+            background: 'oklch(0.78 0.14 78 / 0.10)',
+            cursor: 'pointer',
+          }}
+          aria-label="Reset timeline to full history"
+          title="Reset to full 5,000-year timeline"
+        >
+          ×
+        </button>
+      )}
+
+      {open && (
+        <div
+          role="dialog"
+          aria-label="Timeline range"
+          className="surface-panel absolute right-0 z-50"
+          style={{
+            bottom: 'calc(100% + 10px)',
+            width: 256,
+            padding: 12,
+            boxShadow: 'var(--shadow-pop)',
+          }}
+        >
+          <div className="flex items-center justify-between mb-2">
+            <span className="eyebrow" style={{ fontSize: 10.5 }}>Timeline window</span>
+            {active && (
+              <button
+                type="button"
+                onClick={() => {
+                  onTimeWindowChange(null);
+                  setOpen(false);
+                }}
+                className="font-mono text-wars-muted hover:text-wars-text transition-colors"
+                style={{ fontSize: 10.5, background: 'transparent', border: 'none', padding: 0, cursor: 'pointer' }}
+              >
+                Full history
+              </button>
+            )}
+          </div>
+          <form onSubmit={handleSubmit} className="space-y-2.5">
+            <div className="grid grid-cols-2 gap-2">
+              <label className="block">
+                <span className="block font-mono text-wars-muted mb-1" style={{ fontSize: 10, letterSpacing: '0.04em' }}>
+                  FROM
+                </span>
+                <input
+                  ref={fromRef}
+                  type="number"
+                  inputMode="numeric"
+                  min={timeline.minYear}
+                  max={timeline.maxYear}
+                  step={1}
+                  value={fromStr}
+                  onChange={(e) => setFromStr(e.target.value)}
+                  onKeyDown={(e) => e.stopPropagation()}
+                  className="timeline-year-input w-full font-mono tabular-nums text-wars-text"
+                  style={{
+                    fontSize: 13,
+                    padding: '4px 6px',
+                    background: 'oklch(0.16 0.012 250 / 0.85)',
+                    border: '1px solid var(--rule-strong)',
+                    borderRadius: 0,
+                  }}
+                />
+              </label>
+              <label className="block">
+                <span className="block font-mono text-wars-muted mb-1" style={{ fontSize: 10, letterSpacing: '0.04em' }}>
+                  TO
+                </span>
+                <input
+                  type="number"
+                  inputMode="numeric"
+                  min={timeline.minYear}
+                  max={timeline.maxYear}
+                  step={1}
+                  value={toStr}
+                  onChange={(e) => setToStr(e.target.value)}
+                  onKeyDown={(e) => e.stopPropagation()}
+                  className="timeline-year-input w-full font-mono tabular-nums text-wars-text"
+                  style={{
+                    fontSize: 13,
+                    padding: '4px 6px',
+                    background: 'oklch(0.16 0.012 250 / 0.85)',
+                    border: '1px solid var(--rule-strong)',
+                    borderRadius: 0,
+                  }}
+                />
+              </label>
+            </div>
+            <button
+              type="submit"
+              className="font-ui w-full hover:opacity-90 transition-opacity"
+              style={{
+                fontSize: 11,
+                fontWeight: 600,
+                letterSpacing: '0.04em',
+                textTransform: 'uppercase',
+                padding: '6px 10px',
+                background: 'var(--ink-text)',
+                color: 'var(--ink-0)',
+                border: '1px solid var(--ink-text)',
+                cursor: 'pointer',
+              }}
+            >
+              Zoom timeline
+            </button>
+          </form>
+          <div className="mt-2.5 pt-2.5" style={{ borderTop: '1px solid var(--rule)' }}>
+            <div className="grid grid-cols-2 gap-1">
+              {presets.map((p) => (
+                <button
+                  key={p.label}
+                  type="button"
+                  onClick={() => applyRange(p.start, p.end)}
+                  className="font-mono tabular-nums hover-tint transition-colors text-wars-text-2"
+                  style={{
+                    fontSize: 10.5,
+                    padding: '4px 6px',
+                    background: 'transparent',
+                    border: '1px solid var(--rule)',
+                    cursor: 'pointer',
+                  }}
+                >
+                  {p.label}
+                </button>
+              ))}
+            </div>
+            <p className="font-mono text-wars-faint m-0 mt-2" style={{ fontSize: 10, lineHeight: 1.4 }}>
+              BCE as negative · playback stops at To
+            </p>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
 /* ── Play / pause / replay ───────────────────────────────────────── */
 function PlayButton({
   timeline,
+  viewMin,
+  viewMax,
   onPlay,
   showPlayPrompt,
 }: {
   timeline: TimelineState;
+  viewMin: number;
+  viewMax: number;
   onPlay: () => void;
   showPlayPrompt: boolean;
 }) {
-  const atEnd = !timeline.isPlaying && timeline.currentYear >= timeline.maxYear;
+  const atEnd = !timeline.isPlaying && timeline.currentYear >= viewMax;
   const title = timeline.isPlaying
     ? 'Pause (Space)'
     : atEnd
-      ? 'Replay from the start'
+      ? `Replay from ${formatYear(viewMin)}`
       : 'Play (Space)';
   return (
     <div className="relative flex-shrink-0">
@@ -391,7 +689,7 @@ function PlayButton({
           timeline.isPlaying
             ? 'Pause timeline playback'
             : atEnd
-              ? 'Replay timeline from the start'
+              ? `Replay timeline from ${formatYear(viewMin)}`
               : 'Play timeline playback'
         }
         aria-pressed={timeline.isPlaying}
@@ -473,6 +771,8 @@ function Timeline({
   onSpeedModeChange,
   showPlayPrompt = false,
   selectedSpan = null,
+  timeWindow = null,
+  onTimeWindowChange,
 }: TimelineProps) {
   const trackRef = useRef<HTMLDivElement>(null);
   const trackPx = useMeasuredWidth(trackRef);
@@ -488,9 +788,12 @@ function Timeline({
   const chipNamesRef = useRef<HTMLSpanElement>(null);
   const draggingRef = useRef(false);
 
+  const viewMin = timeWindow ? Math.max(timeline.minYear, timeWindow.start) : timeline.minYear;
+  const viewMax = timeWindow ? Math.min(timeline.maxYear, timeWindow.end) : timeline.maxYear;
+
   const axis = useMemo(
-    () => createAxis(timeline.minYear, timeline.maxYear),
-    [timeline.minYear, timeline.maxYear]
+    () => (timeWindow ? createLinearAxis(viewMin, viewMax) : createAxis(timeline.minYear, timeline.maxYear)),
+    [timeWindow, viewMin, viewMax, timeline.minYear, timeline.maxYear]
   );
 
   const buckets = useMemo(() => axis.densityBuckets(allConflicts), [axis, allConflicts]);
@@ -605,10 +908,10 @@ function Timeline({
     const step = e.shiftKey ? 50 : 1;
     const cur = timeline.currentYear;
     let next: number | null = null;
-    if (e.key === 'ArrowLeft') next = Math.max(timeline.minYear, cur - step);
-    else if (e.key === 'ArrowRight') next = Math.min(timeline.maxYear, cur + step);
-    else if (e.key === 'Home') next = timeline.minYear;
-    else if (e.key === 'End') next = timeline.maxYear;
+    if (e.key === 'ArrowLeft') next = Math.max(viewMin, cur - step);
+    else if (e.key === 'ArrowRight') next = Math.min(viewMax, cur + step);
+    else if (e.key === 'Home') next = viewMin;
+    else if (e.key === 'End') next = viewMax;
     if (next === null) return;
     e.preventDefault();
     e.stopPropagation();
@@ -618,8 +921,11 @@ function Timeline({
   /* ── Selected span geometry ── */
   const span = useMemo(() => {
     if (!selectedSpan) return null;
-    const start = Math.max(timeline.minYear, selectedSpan.startYear);
-    const end = Math.min(timeline.maxYear, selectedSpan.endYear ?? timeline.maxYear);
+    const rawEnd = selectedSpan.endYear ?? timeline.maxYear;
+    // Skip drawing a bracket when the selection lies completely outside the zoomed window.
+    if (rawEnd < viewMin || selectedSpan.startYear > viewMax) return null;
+    const start = Math.max(viewMin, selectedSpan.startYear);
+    const end = Math.min(viewMax, rawEnd);
     const p0 = axis.yearToPos(start);
     const p1 = axis.yearToPos(Math.max(end, start));
     return {
@@ -631,7 +937,7 @@ function Timeline({
       // so it stays readable instead of being clipped at the track edge.
       anchorEnd: p0 > 0.66,
     };
-  }, [selectedSpan, axis, timeline.minYear, timeline.maxYear]);
+  }, [selectedSpan, axis, viewMin, viewMax, timeline.maxYear]);
 
   return (
     // Mobile: sit ABOVE the MobileTabDock (~46px + safe-area). Desktop:
@@ -650,7 +956,7 @@ function Timeline({
       />
 
       <div className="px-3 sm:px-6 pb-3 pt-2 hairline-strong-t pointer-events-auto" style={{ background: STRIP_BG }}>
-        {/* Mobile-only top row: year + speed pills. */}
+        {/* Mobile-only top row: year + range/speed pills. */}
         <div className="flex sm:hidden items-start justify-between gap-2 mb-1">
           <YearReadout
             year={timeline.currentYear}
@@ -661,17 +967,33 @@ function Timeline({
             size="s"
             onCommit={onYearChange}
           />
-          <SpeedPills
-            timeline={timeline}
-            onSpeedChange={onSpeedChange}
-            onSpeedModeChange={onSpeedModeChange}
-            dense
-          />
+          <div className="flex items-center gap-1.5 flex-wrap justify-end">
+            {onTimeWindowChange && (
+              <RangeControl
+                timeline={timeline}
+                timeWindow={timeWindow}
+                onTimeWindowChange={onTimeWindowChange}
+                dense
+              />
+            )}
+            <SpeedPills
+              timeline={timeline}
+              onSpeedChange={onSpeedChange}
+              onSpeedModeChange={onSpeedModeChange}
+              dense
+            />
+          </div>
         </div>
 
         <div className="flex items-end gap-3 sm:gap-4">
           <div className="pb-[14px] sm:pb-[15px]">
-            <PlayButton timeline={timeline} onPlay={onPlay} showPlayPrompt={showPlayPrompt} />
+            <PlayButton
+              timeline={timeline}
+              viewMin={viewMin}
+              viewMax={viewMax}
+              onPlay={onPlay}
+              showPlayPrompt={showPlayPrompt}
+            />
           </div>
 
           {/* Track column: era row + track. `relative` so the hover chip
@@ -711,28 +1033,58 @@ function Timeline({
               <span ref={chipNamesRef} style={{ color: 'var(--ink-muted)' }} />
             </div>
 
-            {/* Era labels, laid out inside their segment */}
-            <div className="relative" style={{ height: ERA_H, marginBottom: 2 }} aria-hidden>
-              {eraLabels.map((s) => (
-                <div
-                  key={s.from}
-                  className="absolute flex items-center justify-center overflow-hidden"
-                  style={{ left: `${s.pos0 * 100}%`, width: `${(s.pos1 - s.pos0) * 100}%`, height: ERA_H }}
-                >
-                  {s.text && (
+            {/* Era labels (full history) or focused-window banner (zoomed) */}
+            <div className="relative" style={{ height: ERA_H, marginBottom: 4 }}>
+              {timeWindow ? (
+                <div className="flex items-center justify-between h-full">
+                  <span
+                    className="font-mono uppercase"
+                    style={{ fontSize: 10, lineHeight: `${ERA_H}px`, letterSpacing: '0.08em', color: 'var(--amber)' }}
+                  >
+                    Focused window · {formatYear(viewMin)}–{formatYear(viewMax)}
+                  </span>
+                  {onTimeWindowChange && (
                     <button
                       type="button"
-                      tabIndex={-1}
-                      className="eyebrow timeline-era-btn text-wars-faint whitespace-nowrap"
-                      style={{ fontSize: 10.5, lineHeight: `${ERA_H}px` }}
-                      title={`${s.label}: ${formatYear(s.from)} – ${formatYear(s.to)}. Click to jump to ${formatYear(s.from)}.`}
-                      onClick={() => onYearChange(s.from)}
+                      onClick={() => onTimeWindowChange(null)}
+                      className="font-mono text-wars-muted hover:text-wars-text transition-colors"
+                      style={{
+                        fontSize: 10,
+                        lineHeight: `${ERA_H}px`,
+                        letterSpacing: '0.04em',
+                        background: 'transparent',
+                        border: 'none',
+                        padding: 0,
+                        cursor: 'pointer',
+                      }}
                     >
-                      {s.text}
+                      Reset to full timeline ×
                     </button>
                   )}
                 </div>
-              ))}
+              ) : (
+                eraLabels.map((s) => (
+                  <div
+                    key={s.from}
+                    className="absolute flex items-center justify-center overflow-hidden"
+                    style={{ left: `${s.pos0 * 100}%`, width: `${(s.pos1 - s.pos0) * 100}%`, height: ERA_H }}
+                    aria-hidden
+                  >
+                    {s.text && (
+                      <button
+                        type="button"
+                        tabIndex={-1}
+                        className="eyebrow timeline-era-btn text-wars-faint whitespace-nowrap"
+                        style={{ fontSize: 10.5, lineHeight: `${ERA_H}px` }}
+                        title={`${s.label}: ${formatYear(s.from)} – ${formatYear(s.to)}. Click to jump to ${formatYear(s.from)}.`}
+                        onClick={() => onYearChange(s.from)}
+                      >
+                        {s.text}
+                      </button>
+                    )}
+                  </div>
+                ))
+              )}
             </div>
 
             {/* Track */}
@@ -747,8 +1099,8 @@ function Timeline({
               onPointerLeave={handlePointerLeave}
               role="slider"
               aria-label="Timeline scrubber: select a year"
-              aria-valuemin={timeline.minYear}
-              aria-valuemax={timeline.maxYear}
+              aria-valuemin={viewMin}
+              aria-valuemax={viewMax}
               aria-valuenow={Math.round(timeline.currentYear)}
               aria-valuetext={formatYear(timeline.currentYear)}
               aria-orientation="horizontal"
@@ -945,14 +1297,25 @@ function Timeline({
             />
           </div>
 
-          {/* Speed control — desktop only. */}
-          <div className="hidden sm:flex flex-shrink-0 items-center pb-[22px]">
+          {/* Speed + Range controls — desktop only. */}
+          <div className="hidden sm:flex flex-shrink-0 items-center gap-2 pb-[22px]">
             <SpeedPills
               timeline={timeline}
               onSpeedChange={onSpeedChange}
               onSpeedModeChange={onSpeedModeChange}
               dense={false}
             />
+            {onTimeWindowChange && (
+              <>
+                <span aria-hidden style={{ width: 1, height: 16, background: 'var(--rule)' }} />
+                <RangeControl
+                  timeline={timeline}
+                  timeWindow={timeWindow}
+                  onTimeWindowChange={onTimeWindowChange}
+                  dense={false}
+                />
+              </>
+            )}
           </div>
         </div>
       </div>
