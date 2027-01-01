@@ -29,6 +29,15 @@ Every automated, scheduled, or long-running agent working on `jtroll/waratlas` *
 - **Solid vs. dashed honesty:** Only `accurate: true && polityType === 'state'` earns `borderStyle: 'solid'`. Tributary networks, confederations, cultures, nomadic ranges, chiefdoms, and approximate shapes stay `dashed`.
 - **100% Wikipedia summary coverage:** Whenever a new polity is added to `data/empires.json`, fetch and cache its Wikipedia summary in `data/empire-wikipedia.json` (reused under `CC BY-SA 4.0`).
 
+### When Authoritative Sources Disagree (Tie-Breaker Policy)
+- **Never split the difference on borders:** Do not blend or average conflicting polygons from two datasets—that invents a third border no historian recognizes. Every polygon in `data/empires.json` must trace cleanly to **one cited upstream source** recorded in `source` and `sourceDetail`.
+- **Era-based border hierarchy:**
+  1. **1886–present (modern & colonial states):** **CShapes 2.0** (ETH Zürich, treaty-dated border changes) wins.
+  2. **Pre-1886 states:** **Cliopatria / Seshat** (peer-reviewed time-slices) wins over **`aourednik/historical-basemaps`** (century snapshots), unless `historical-basemaps` has a closer snapshot to the target `borderYear` or Cliopatria lacks the polity.
+  3. **Fallback:** Hand-traced from cited scholarly atlases or named geographic anchors (rivers, mountain passes, frontier cities), never fan cartography. Natural Earth country-clips stay `dashed` as temporary placeholders only.
+- **Same-tier tie-breaker:** Closest documented time-slice to the target `borderYear` without modern-border anachronisms wins; verify visually via side-by-side optical renders before asking for maintainer sign-off.
+- **Conflict dates & death tolls:** Prefer peer-reviewed series (`UCDP` for 1946+, `HCED` / `COW` / `Clodfelter` for earlier eras). When historians disagree on casualties, preserve an explicit low–high `casualtyRange` with source citations rather than silently picking a midpoint.
+
 ### Licensing & Source Authority
 - **War Atlas is non-commercial forever.** Acceptable upstream data licenses:
   - Public Domain / `CC0 1.0` (Natural Earth, Wikidata)

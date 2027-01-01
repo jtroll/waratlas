@@ -254,69 +254,61 @@ export default function SourcesPage() {
         <Section title="Borders, polygons, geometry">
           <p>
             The {STAT_EMPIRES} empire polygons in <Code>data/empires.json</Code> come
-            from several kinds of source, in roughly this order of priority:
+            from several kinds of source, chosen by era and scholarly rigor:
           </p>
           <ul>
             <li>
-              <strong><a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener noreferrer">aourednik / historical-basemaps</a></strong>{' '}
-              (<License href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</License>)
-              — the project&apos;s primary source. Year-keyed GeoJSON files
-              for every century from 10000 BCE to 2000 CE, matched to our
-              empires by name and validated by border-year + bounding-box +
-              area sanity checks. ~186 features sourced this way.
-            </li>
-            <li>
               <strong><a href="https://icr.ethz.ch/data/cshapes/" target="_blank" rel="noopener noreferrer">CShapes 2.0 (ETH Zürich)</a></strong>{' '}
               (<License href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</License>,
-              non-commercial) — historical state boundaries for 1886–2019, used
+              non-commercial) — our primary source for 1886–2019 state and
+              colonial boundaries, treaty-dated to exact border changes. Used
               for 46 Cold War and modern sovereign states (including divided
               Germany, Vietnam, Korea, Yugoslavia, Pakistan 1947–1971, and
               post-1991 successors). Cite: Schvitz, G., Girardin, L., Rüegger,
               S., Weidmann, N. B., Cederman, L.-E., &amp; Gleditsch, K. S.
-              (2022). &quot;Mapping The International System, 1886–2019: The
-              CShapes 2.0 Dataset.&quot; <em>Journal of Conflict Resolution</em>{' '}
+              (2022). &ldquo;Mapping The International System, 1886–2019: The
+              CShapes 2.0 Dataset.&rdquo; <em>Journal of Conflict Resolution</em>{' '}
               66(1): 144–161.
             </li>
             <li>
-              <strong>Hand-traced from Wikipedia article geography.</strong>{' '}
-              Where historical-basemaps lacks a polygon or offers only a
-              low-resolution shape, the boundary is constructed
-              vertex-by-vertex from the territorial-extent prose of the
-              cited Wikipedia article — rivers, mountain ranges, modern
-              country borders, named frontier cities — cross-referenced
-              against modern coastlines. The source field on each such
-              feature records the article URL. ~32 features hand-traced
-              this way.
-            </li>
-            <li>
-              <strong>Hand-crafted from scholarly atlases.</strong> Cambridge
-              and Talessman&apos;s atlases, Pleiades for the ancient
-              Mediterranean, Hämäläinen for Comancheria, similar canonical
-              works for specific regions. ~40 features.
-            </li>
-            <li>
               <strong>Cliopatria (Seshat Global History Databank).</strong>{' '}
-              Time-keyed polity polygons used under{' '}
+              Peer-reviewed time-keyed polity polygons used under{' '}
               <License href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</License>{' '}
-              for indigenous-American polities and verified historical state upgrades
-              (including Afsharid Iran, Zand Dynasty, Ghurid Empire, Sikh Empire,
-              Rattanakosin Siam, Brunei, and Valois Burgundy). Cite: Seshat Global History
-              Databank, <em>Cliopatria</em> (2024–2026),{' '}
+              for pre-1886 state upgrades (including Qin, Western Roman,
+              Neo-Assyrian, Neo-Babylonian, Majapahit, Durrani, Afsharid Iran,
+              Zand, Ghurid, Sikh, Rattanakosin Siam, Brunei, and Valois
+              Burgundy) and indigenous-American states. Cite: Seshat Global
+              History Databank, <em>Cliopatria</em> (2024–2026),{' '}
               <a href="https://doi.org/10.5281/zenodo.13363121" target="_blank" rel="noopener noreferrer">doi:10.5281/zenodo.13363121</a>.
-              The <strong>2026 indigenous-Americas expansion</strong> added ~70
-              pre-Columbian and historic Native American polities (Mesoamerica,
-              Andes, Amazonia, North America), hand-traced from Waldman&apos;s{' '}
-              <em>Atlas of the North American Indian</em>, the Smithsonian{' '}
-              <em>Handbook</em>, Coe &amp; Koontz, D&apos;Altroy, and Martin &amp;
-              Grube; almost all are dashed (approximate) by nature.
+            </li>
+            <li>
+              <strong><a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener noreferrer">aourednik / historical-basemaps</a></strong>{' '}
+              (<License href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</License>)
+              — year-keyed world GeoJSON snapshots from 10000 BCE to 2000 CE,
+              matched to our empires by name and validated by border-year,
+              bounding-box, and area sanity checks. ~180 features sourced this
+              way.
+            </li>
+            <li>
+              <strong>Hand-crafted from scholarly atlases &amp; geography.</strong>{' '}
+              Where GIS datasets lack a polity or offer only a coarse snapshot,
+              boundaries are traced from canonical works — Cambridge and
+              Talessman&apos;s atlases, Pleiades for the ancient Mediterranean,
+              Hämäläinen for Comancheria, Waldman&apos;s <em>Atlas of the North
+              American Indian</em>, the Smithsonian <em>Handbook</em>, Coe &amp;
+              Koontz, D&apos;Altroy, and Martin &amp; Grube — or constructed
+              vertex-by-vertex from named rivers, mountain ranges, and frontier
+              cities in cited Wikipedia geography. Each record cites its source
+              directly.
             </li>
             <li>
               <strong>Natural Earth clip-to-country.</strong>{' '}
               <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a>{' '}
               (public domain) modern country shapes, clipped to plausible
-              union for cases where no era-specific polygon survives. These
-              are explicitly labelled as approximate; the line is the modern
-              coastline, not a historical frontier.
+              union as temporary placeholders where no era-specific polygon
+              survives. These stay dashed and are explicitly labelled as
+              approximate; the line is a modern border, not a historical
+              frontier.
             </li>
           </ul>
           <p>
@@ -337,6 +329,37 @@ export default function SourcesPage() {
             unlicensed atlas scans). A polygon that looks sharp but cites
             nothing checkable would defeat the point.
           </p>
+
+          <h3 style={{fontSize: 16, fontWeight: 500, margin: '20px 0 8px', color: 'var(--ink-text)'}}>When authoritative sources disagree</h3>
+          <p>
+            We never &ldquo;split the difference&rdquo; by averaging two
+            conflicting borders — blending two maps invents a third frontier
+            that no historian recognizes. Instead, every polygon traces back to{' '}
+            <strong>one auditable upstream source</strong> cited in the empire
+            sidebar, chosen by a fixed tie-breaker order:
+          </p>
+          <ul>
+            <li>
+              <strong>Era-based priority:</strong> CShapes 2.0 wins for
+              1886–present states; Cliopatria / Seshat wins over century-level{' '}
+              <Code>historical-basemaps</Code> snapshots for pre-1886 states
+              when both cover the polity cleanly.
+            </li>
+            <li>
+              <strong>Time-slice proximity:</strong> within the same tier, the
+              polygon closest to the polity&apos;s target border year — without
+              modern-border anachronisms — wins, verified via side-by-side
+              optical review before shipping.
+            </li>
+            <li>
+              <strong>Honest uncertainty:</strong> where a frontier is
+              genuinely contested, fluid, or non-state (nomadic ranges,
+              tributary networks, confederations), the border stays{' '}
+              <strong>dashed</strong> rather than pretending to be settled fact.
+              For war death tolls, we likewise keep explicit scholarly low–high
+              ranges instead of picking a silent midpoint.
+            </li>
+          </ul>
 
           <h3 style={{fontSize: 16, fontWeight: 500, margin: '20px 0 8px', color: 'var(--ink-text)'}}>Solid vs. dashed: two questions, not one</h3>
           <p>

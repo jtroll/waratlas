@@ -23,21 +23,23 @@ A feature is flagged for replacement if **any** of:
 
 **Do not** trip the heuristic on the iso metric alone for vertex counts ≥ 25; real compact regions (Chaco Canyon, Tarascan heartland) legitimately score high.
 
-## Source hierarchy
+## Source hierarchy & tie-breaker policy
 
-Use sources in this order. **Stop at the first hit that's substantially better than the current geometry.**
+Never blend or average conflicting polygons from two datasets ("splitting the difference" invents a third border no historian recognizes). Every polygon must trace back to **one cited upstream source**, chosen in this order:
 
-1. **`aourednik/historical-basemaps`** (already the project's primary source). Year-keyed GeoJSON files at `https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_{YEAR}.geojson`. Years available: -10000 through 2000 at 100–500 year steps, plus several specialty years (1492, 1715, 1783, 1815, 1914, 1938, 1945, 1994). Match by `properties.NAME` (case-insensitive substring), then validate by year-distance from the empire's `borderYear` and a bbox-center plausibility check.
+1. **`CShapes 2.0` (ETH Zürich, CC BY-NC-SA 4.0) — for 1886–present states and colonies.** Treaty-dated border changes; canonical for modern and late-colonial sovereign states.
 
-2. **Wikipedia Commons** SVG maps. Look for files like `File:Empire_X_at_its_greatest_extent.svg`. Many include lat/lon grids or are projected over a basemap, so a path's coordinates can be converted to lat/lon with an affine transform from a handful of georeferenced anchor points.
+2. **`Cliopatria` (Seshat Global History Databank, CC BY 4.0) — for pre-1886 states.** Peer-reviewed time-keyed polity polygons (`FromYear..ToYear`), preferred over century-level snapshots whenever Cliopatria cleanly covers the polity and target `borderYear`.
 
-3. **Wikipedia article prose**, used to construct a polygon vertex-by-vertex. Standard pattern: pull the territorial-extent paragraph (bounded by rivers, mountains, modern country names, named cities), convert each named anchor to a well-known lat/lon, walk the boundary clockwise with intermediate vertices filled in for any anchor-to-anchor stretch longer than ~100 km.
+3. **`aourednik/historical-basemaps` (GPL-3.0).** Year-keyed GeoJSON files at `https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_{YEAR}.geojson` (-10000 through 2000 at 100–500 year steps, plus specialty years 1492, 1715, 1783, 1815, 1914, 1938, 1945, 1994). Wins over Cliopatria only if Cliopatria lacks the polity or `historical-basemaps` has a closer, cleaner snapshot to the target `borderYear`.
 
-4. **Natural Earth 1:10m historical admin layers** for ~1800+ colonial-era polities only.
+4. **Published scholarly atlases & cited Wikipedia geography (hand-traced).** Construct vertex-by-vertex from canonical atlases (Cambridge, Talessman, Pleiades, Waldman, Smithsonian) or territorial-extent prose (rivers, mountain passes, frontier cities) when no GIS dataset covers the polity. Cite full reference or article URL.
 
-5. **Published scholarly atlases** as a last resort, cited by full reference (author, title, year, plate number).
+5. **Natural Earth clip-to-country (Public Domain) — temporary dashed placeholder only.** Never mark `accurate: true` or `solid`.
 
-**Not acceptable:** fan-made maps (r/imaginarymaps, Wikipedia user-talk speculation, etc.). These look high-effort but are speculative cartography.
+**Same-tier tie-breaker:** Pick the snapshot closest to the polity's target `borderYear` without modern-border anachronisms, and confirm via side-by-side optical renders before maintainer sign-off. If a frontier is fluid, contested, or non-state (nomadic range, tributary network, confederation, culture), keep it `dashed`.
+
+**Not acceptable:** fan-made maps (r/imaginarymaps, Wikipedia user-talk speculation, unlicensed Pinterest scans). These look high-effort but are speculative cartography.
 
 ## The mechanical process
 
