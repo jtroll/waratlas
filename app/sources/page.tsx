@@ -298,8 +298,10 @@ export default function SourcesPage() {
               <strong>Cliopatria (Seshat Global History Databank).</strong>{' '}
               Time-keyed polity polygons used under{' '}
               <License href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</License>{' '}
-              for several indigenous-American states. Cite: Seshat Global History
-              Databank, <em>Cliopatria</em> (2024),{' '}
+              for indigenous-American polities and verified historical state upgrades
+              (including Afsharid Iran, Zand Dynasty, Ghurid Empire, Sikh Empire,
+              Rattanakosin Siam, Brunei, and Valois Burgundy). Cite: Seshat Global History
+              Databank, <em>Cliopatria</em> (2024–2026),{' '}
               <a href="https://doi.org/10.5281/zenodo.13363121" target="_blank" rel="noopener noreferrer">doi:10.5281/zenodo.13363121</a>.
               The <strong>2026 indigenous-Americas expansion</strong> added ~70
               pre-Columbian and historic Native American polities (Mesoamerica,

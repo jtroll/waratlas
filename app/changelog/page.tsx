@@ -78,6 +78,31 @@ export default function ChangelogPage() {
 
         {/* ───── Entries (newest first) ───── */}
 
+        <Entry date="1 Jan 2027" tag="borders · monthly batch (2027-01)">
+          <p>
+            Upgraded seven high-impact historical state polities from approximate
+            dashed outlines to peer-reviewed Cliopatria (Seshat Global History
+            Databank v0.2.2, CC BY 4.0) solid borders with zero vertex-dropping
+            simplification.
+          </p>
+          <ul>
+            <li>
+              <strong>Seven state border upgrades.</strong> Replaced rough
+              approximations with scholarly time-slice polygons: Afsharid Dynasty
+              (1744–1747 peak, 375 verts), Zand Dynasty (1776–1779, 197 verts),
+              Ghurid Empire (1206–1209, 200 verts), Sikh Empire (1842–1845, 111
+              verts), Siam / Rattanakosin Kingdom (1828–1841, 171 verts), Brunei
+              Sultanate (1512–1520 Bolkiah thalassocracy, 214 verts), and Duchy
+              of Burgundy (1475–1481 Charles the Bold realm, 221 verts).
+            </li>
+            <li>
+              <strong>Cartographic integrity.</strong> Preserved 100% of upstream
+              vertices (+1,065 vertices added, 383,907 total), advancing solid
+              state coverage from 220 to 227 states.
+            </li>
+          </ul>
+        </Entry>
+
         <Entry date="30 Dec 2026" tag="v0.3.2 · r17 · border accuracy & visual craft">
           <p>
             Six historical empire border upgrades from the Seshat / Cliopatria
